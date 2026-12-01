@@ -1433,7 +1433,7 @@ function renderHPTracker() {
     });
     if (maxTeam) hpWins[maxTeam]++;
   }
-  const sorted = TEAMS.map(t => ({ id: t.id, name: t.name, wins: hpWins[t.id], earnings: hpWins[t.id] * MONEY_RULES.weeklyHP }))
+  const sorted = TEAMS.map(t => ({ id: t.id, name: t.name, wins: hpWins[t.id], earnings: (hpWins[t.id] * MONEY_RULES.weeklyHP) + (state.goldenHP.team === t.id ? MONEY_RULES.goldenHP : 0) }))
     .sort((a, b) => b.wins - a.wins);
   sorted.forEach(t => {
     const tr = document.createElement('tr');

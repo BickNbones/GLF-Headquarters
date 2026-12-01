@@ -461,6 +461,48 @@
           "tropics"
         ]
       ]
+    },
+    "12": {
+      "scores": {
+        "tropics": 123.8,
+        "offboys": 110.46,
+        "spartans": 106.4,
+        "mountain": 49.72,
+        "sith": 139.44,
+        "tickle": 91.54,
+        "meth": 138.06,
+        "eskimo": 142.24,
+        "yourmom": 97.62,
+        "thunder": 110.82,
+        "murder": 104.12,
+        "cunt": 145.94
+      },
+      "matchups": [
+        [
+          "tropics",
+          "offboys"
+        ],
+        [
+          "spartans",
+          "mountain"
+        ],
+        [
+          "sith",
+          "tickle"
+        ],
+        [
+          "meth",
+          "eskimo"
+        ],
+        [
+          "yourmom",
+          "thunder"
+        ],
+        [
+          "murder",
+          "cunt"
+        ]
+      ]
     }
   },
   "schedule": {
@@ -1002,424 +1044,422 @@
     "week": 10
   },
   "weeklyExtras": {
-    "week": 11,
-    "tagline": "Week 11 News · Spartan Revenge · West Coast Panic · Three Weeks Left",
-    "kicker": "GFL Insider · Week 11",
-    "headline": "BARTON CAME BACK WITH A VENGEANCE. THE WILD WEST FORGOT HOW TO WIN.",
-    "deck": "One week after scoring 151.66 and getting nothing for it, Barton smashed the league leader with 148.16. Off Boys stole a 1.10-point thriller, Space Cadets mugged the West leader with 78 points, and suddenly three weeks is not nearly enough breathing room.",
+    "week": 12,
+    "tagline": "Week 12 News · Wild West Coup · East Coast Firefight · Two Weeks Left",
+    "kicker": "GFL Insider · Week 12",
+    "headline": "CALIFORNIA TOOK THE WILD WEST. ESKIMO BROTHERS STOLE THE WEEK.",
+    "deck": "California dropped 145.94 on Redwood and grabbed the West by the throat, but Eskimo Brothers walked away with the weekly crown after surviving Sullco 142.24–138.06. Simpson stayed hot, Flint kept swinging, and Medford disappeared into a 49.72-point crater.",
     "story": [
-      "Matt Kitson apparently spent the week angry. After scoring 151.66 in Week 10 and somehow losing, THE Barton Spartans came back with 148.16, the highest score of Week 11, and flattened first-place Turbulent Ticklesh!ts 148.16-87.66. Jonah Coleman erupted for 32.9, Patrick Mahomes added 24.96 and Travis Kelce chipped in 22.4. Barton is only 3-8, but 299.82 points across the last two weeks is the kind of dead-team behavior that ruins somebody else's December.",
-      "The Wild West turned into a bar fight where everybody missed. California entered 8-2 and scored 74.70. Redwood had a chance to capitalize and lost 112.26-111.16 to Off Boys by 1.10. Eskimo Brothers lost to Flint. The only West team that actually improved its position was Kyle O'Connell's Off Boys, now 6-5 after a third straight win. California still leads at 8-3 and Redwood sits 7-4, but the division suddenly has teeth everywhere instead of a clean two-team race.",
-      "Out East, the Beasts kept feeding. Simpson Sith followed the Week 10 nuclear blast with a much quieter 104.26-96.62 win over Your Mom, while Sullco stopped the Medford freight train 105.70-87.74. Danny and Owen both sit 7-4, separated by scoring strength more than record. Simpson owns 1,247.34 PF, second in the league; Sullco sits at 1,192.72. Three weeks left, same record, no room for politeness.",
-      "Flint keeps clawing out of the grave. Stephen started 0-6. The Tropics are now 4-7 after beating Eskimo Brothers 102.04-89.50, with CeeDee Lamb putting up 24.7 and Bucky Irving 17.5. Flint's season has been one long argument between record and performance; the record is finally beginning to lose that argument.",
-      "And Space Cadets produced the week's funniest upset: 78.08 points, second-lowest score in the league, and a win over 8-2 California because Tavis managed only 74.70. James Cook III led Kris with 16.2. It was not beautiful, but beauty does not show up in the standings. At 4-7, Space Cadets found exactly the kind of ugly win that keeps the lights on."
+      "The Wild West finally got its showdown, and California did not arrive to negotiate. Tavis buried Redwood 145.94–104.12, moved to 9-3, and turned a one-game lead into daylight. DeVonta Smith detonated for 37.5, Bijan Robinson added 25.3 and Chris Rodriguez Jr. supplied 21.8. Redwood has now fallen from 7-1 to 7-5, while California looks less like a lucky frontrunner and more like the sheriff who just won the street duel.",
+      "Sean O’Connell stole the actual Week 12 high-point purse with 142.24, edging Sullco’s 138.06 in the week’s best game. Rhamondre Stevenson’s 40.0 carried the heaviest load, and the 4.18-point escape kept Eskimo Brothers alive at 6-6. Owen scored the third-most points in the entire league and still left with a loss. That is not a defeat; that is a mugging with excellent box-office value.",
+      "Simpson Sith keeps building the late-season Death Star. Danny followed 160.94 and 104.26 with 139.44, flattening first-place Ticklesh!ts 139.44–91.54. Chuba Hubbard’s 42.0 led the assault. Simpson is now 8-4, owns the East lead, and has averaged 134.88 over the last three weeks. The Beasts of the East have a new alpha, and everybody else can hear the breathing.",
+      "Flint’s resurrection continued with a 123.80–110.46 win over Off Boys. Stephen is 5-7 after starting 0-6, which means the Tropics have gone 5-1 since the burial. Bucky Irving and Caleb Williams combined for 54.0. The playoff math may still be cruel, but nobody wants the league’s former corpse on the schedule right now.",
+      "At the other end of the Central, Medford produced 49.72, the lowest score of the detailed 2026 archive, while Barton won 106.40–49.72. The Mountain did not cool this week; it vanished beneath the snow. Barton has now won two straight after scoring 151.66 in a loss, then 148.16 and 106.40 in victories. Matt is too late for comfort and perfectly on time to ruin someone else’s season."
     ],
     "awards": [
       {
-        "emoji": "⚔️",
-        "title": "Revenge Tour",
-        "team": "THE Barton Spartans",
-        "detail": "148.16, Week 11 high points, and a 60.50-point demolition of first-place Ticklesh!ts. Matt followed the cruelest loss of the season by kicking in the front door."
+        "emoji": "🏆",
+        "title": "High-Point Heist",
+        "team": "Eskimo Brothers",
+        "detail": "142.24 and a 4.18-point win over Sullco. Sean took the weekly $10 by surviving the only opponent who could make 138.06 look insufficient."
       },
       {
-        "emoji": "🩸",
-        "title": "One-Point Heist",
-        "team": "Off Boys",
-        "detail": "112.26-111.16 over Redwood. A 1.10-point margin turns Kyle into a 6-5 problem and leaves Collin with a third loss in four weeks."
+        "emoji": "🤠",
+        "title": "Wild West Takeover",
+        "team": "California Un-Named Team",
+        "detail": "145.94 against Redwood. Tavis did not merely protect first place; he turned the division showdown into a public land claim."
       },
       {
         "emoji": "🛸",
-        "title": "Ugly Counts",
-        "team": "Space Cadets",
-        "detail": "78.08 was only 3.38 points above California, but it was enough. Kris beat the West leader while posting the second-lowest score of Week 11. Fantasy football has no style points."
+        "title": "Death Star Online",
+        "team": "Simpson Sith",
+        "detail": "139.44 makes three straight strong weeks and pushes Simpson to 8-4. Danny’s last-three average is 134.88, the loudest playoff warning in the league."
       },
       {
         "emoji": "🧟",
-        "title": "Still Not Dead",
+        "title": "The Corpse Is Running",
         "team": "Flint Tropics",
-        "detail": "102.04 makes it four wins in five weeks after an 0-6 start. Stephen is still 4-7, but the Tropics stopped looking like a corpse a month ago."
+        "detail": "5-1 after the 0-6 start. Stephen’s record still carries the grave dirt, but the team playing now is nobody’s consolation prize."
       },
       {
-        "emoji": "🧪",
-        "title": "East Coast Antidote",
-        "team": "Sullco MethMouths",
-        "detail": "105.70 snapped Medford’s three-game winning streak. Owen did not need fireworks; he just needed to stop the hottest team in the league and stay level with Simpson at 7-4."
+        "emoji": "🕳️",
+        "title": "Mountain Collapse",
+        "team": "Medford MountainMen",
+        "detail": "49.72 is the new season low in the detailed archive. Barton won by 56.68 without needing another 148-point eruption."
       }
     ],
     "tidbits": [
-      "Barton has scored 299.82 points over the last two weeks. The Spartans are 1-1 in those games, which is the most Barton sentence imaginable.",
-      "Off Boys is 6-5 after three straight wins. Kyle's 1,206.00 PF ranks third and his all-play profile is also third. The record has finally started catching up to the team.",
-      "Redwood is 7-4 after starting 7-1. Collin has lost three straight, and a 111.16-point effort still was not enough to stop the skid. The escape artist finally found a locked door.",
-      "California remains 8-3 despite scoring only 74.70 in Week 11. Tavis still owns the West lead, but the margin is now one game over Redwood and two over the charging Off Boys.",
-      "Simpson Sith and Sullco are both 7-4 in the East. Danny has the bigger scoring engine; Owen just proved he can shut down a hot opponent. Three weeks left, one division crown.",
-      "Ticklesh!ts still owns the league's #1 scoring total despite the 87.66 faceplant. Tyler took the week's biggest beating and still has the Central lead because eleven weeks of work do not disappear in one Sunday.",
-      "Flint is 4-7 after an 0-6 start. Four wins in five weeks has turned what looked like a lost season into a very inconvenient late-season spoiler campaign.",
-      "Medford's three-game winning streak is over. The Mountain went from 144.98 in Week 10 to 87.74 in Week 11, a 57.24-point crash back to earth.",
-      "Space Cadets won with 78.08, the second-lowest score of the week. California's 74.70 was the only total below it. Sometimes survival just means finding the one guy having a worse Sunday.",
-      "Jahmyr Gibbs led Off Boys with 25.8. In the biggest West game of the week, Kyle's familiar engine showed up again."
+      "California is 9-3 with the West lead and a 41.82-point win over its closest divisional pursuer. The old “record versus underlying numbers” debate matters less when the contender starts dropping 145.94 in the biggest game.",
+      "Eskimo Brothers scored 142.24, Sullco scored 138.06, and only one of them received a win. The 280.30 combined points made this the week’s heavyweight fight.",
+      "Simpson Sith has scored 404.64 over the last three weeks. That is not momentum; that is a weather system moving toward the postseason.",
+      "Flint’s 5-1 run since Week 7 is the sharpest resurrection in the league. The Tropics are 5-7, but their all-play profile and recent scoring say the standings arrived late to the truth.",
+      "Off Boys lost with 110.46, ending a four-game winning streak. Kyle remains 7-5 and dangerous, but the Wild West just tightened the saddle straps.",
+      "Space Cadets beat Your Mom 110.82–97.62 and moved to 5-7. Kris has won two straight, which is exactly how a consolation-bound team starts making other managers nervous.",
+      "Barton has won two straight after starting 3-8. Matt’s recent surge cannot repair September, but it can absolutely vandalize December.",
+      "Medford’s 49.72 replaced Barton’s Week 8 score of 57.38 as the season low. The Mountain set a record nobody wants framed."
     ],
-    "playoffTitle": "Three Weeks Left · Everybody Can Smell December",
+    "playoffTitle": "Two Weeks Left · Division Crowns and Wild Cards on Fire",
     "playoffInsights": [
-      "East — Simpson Sith and Sullco MethMouths are locked at 7-4. Your Mom and Space Cadets are 4-7. The division crown has become a two-headed monster, and Week 12 sends Sullco against Eskimo while Simpson gets the league's top-scoring Ticklesh!ts.",
-      "West — California leads at 8-3, Redwood sits 7-4, Off Boys has surged to 6-5, and Eskimo Brothers is 5-6. The Wild West still belongs to Tavis for now, but Week 12 gives us Redwood vs. California with the door to the division sitting wide open.",
-      "Central — Ticklesh!ts is 7-4 despite the Barton ambush. Flint and Medford are 4-7; Barton is 3-8. Tyler still controls the division, but Barton just proved the rest of the Central is perfectly capable of setting traps.",
-      "Three regular-season games remain. At this point every win is leverage and every loss is somebody else's permission slip."
+      "East — Simpson Sith leads at 8-4, with Sullco at 7-5. Danny owns the one-game edge and the hotter engine, but Week 13 sends Simpson against Space Cadets while Sullco draws Your Mom. The Beasts of the East still have unfinished business.",
+      "West — California is 9-3 and now two games clear of Redwood at 7-5. Off Boys is also 7-5, Eskimo Brothers 6-6. The Wild West has one ruler and three armed challengers fighting for whatever remains.",
+      "Central — Ticklesh!ts remains 7-5 despite back-to-back bruises. Flint is 5-7, Barton 5-7 and Medford 4-8. Tyler still controls the division, but the floor beneath him has started making noises.",
+      "Two regular-season weeks remain. California and Simpson have the cleanest hands on division crowns; every other contender is reaching for a knife."
     ],
-    "powerTitle": "Week 11 Full League Rankings · All 12 Teams",
+    "powerTitle": "Week 12 Full League Rankings · All 12 Teams",
     "power": [
       {
         "team": "California Un-Named Team",
         "rank": 1,
-        "record": "8-3",
-        "pf": 1103.82,
-        "pfRank": 9,
-        "allPlay": "51-70",
-        "allPlayRank": 10,
-        "expectedWins": 4.64,
+        "record": "9-3",
+        "pf": 1249.76,
+        "pfRank": 8,
+        "allPlay": "62-70",
+        "allPlayRank": 7,
+        "expectedWins": 5.64,
         "luckDelta": 3.36,
-        "last3Average": 99.17,
-        "detail": "8-3 · 1103.82 PF (#9) · all-play 51-70 (#10)"
-      },
-      {
-        "team": "Turbulent Ticklesh!ts",
-        "rank": 2,
-        "record": "7-4",
-        "pf": 1251.66,
-        "pfRank": 1,
-        "allPlay": "74-47",
-        "allPlayRank": 1,
-        "expectedWins": 6.73,
-        "luckDelta": 0.27,
-        "last3Average": 108.95,
-        "detail": "7-4 · 1251.66 PF (#1) · all-play 74-47 (#1)"
+        "last3Average": 111.17,
+        "detail": "9-3 · 1249.76 PF (#8) · all-play 62-70 (#7)"
       },
       {
         "team": "Simpson Sith",
+        "rank": 2,
+        "record": "8-4",
+        "pf": 1386.78,
+        "pfRank": 1,
+        "allPlay": "82-50",
+        "allPlayRank": 1,
+        "expectedWins": 7.45,
+        "luckDelta": 0.55,
+        "last3Average": 134.88,
+        "detail": "8-4 · 1386.78 PF (#1) · all-play 82-50 (#1)"
+      },
+      {
+        "team": "Turbulent Ticklesh!ts",
         "rank": 3,
-        "record": "7-4",
-        "pf": 1247.34,
+        "record": "7-5",
+        "pf": 1343.2,
         "pfRank": 2,
-        "allPlay": "73-48",
-        "allPlayRank": 2,
-        "expectedWins": 6.64,
-        "luckDelta": 0.36,
-        "last3Average": 120.6,
-        "detail": "7-4 · 1247.34 PF (#2) · all-play 73-48 (#2)"
+        "allPlay": "75-57",
+        "allPlayRank": 4,
+        "expectedWins": 6.82,
+        "luckDelta": 0.18,
+        "last3Average": 103.48,
+        "detail": "7-5 · 1343.20 PF (#2) · all-play 75-57 (#4)"
       },
       {
         "team": "Sullco MethMouths",
         "rank": 4,
-        "record": "7-4",
-        "pf": 1192.72,
-        "pfRank": 4,
-        "allPlay": "70-51",
-        "allPlayRank": 4,
-        "expectedWins": 6.36,
-        "luckDelta": 0.64,
-        "last3Average": 93.82,
-        "detail": "7-4 · 1192.72 PF (#4) · all-play 70-51 (#4)"
+        "record": "7-5",
+        "pf": 1330.78,
+        "pfRank": 3,
+        "allPlay": "78-54",
+        "allPlayRank": 2,
+        "expectedWins": 7.09,
+        "luckDelta": -0.09,
+        "last3Average": 108.99,
+        "detail": "7-5 · 1330.78 PF (#3) · all-play 78-54 (#2)"
       },
       {
         "team": "Redwood Murder",
         "rank": 5,
-        "record": "7-4",
-        "pf": 1118.52,
-        "pfRank": 8,
-        "allPlay": "58-63",
-        "allPlayRank": 7,
-        "expectedWins": 5.27,
-        "luckDelta": 1.73,
-        "last3Average": 95.29,
-        "detail": "7-4 · 1118.52 PF (#8) · all-play 58-63 (#7)"
+        "record": "7-5",
+        "pf": 1222.64,
+        "pfRank": 9,
+        "allPlay": "61-71",
+        "allPlayRank": 9,
+        "expectedWins": 5.55,
+        "luckDelta": 1.45,
+        "last3Average": 101.87,
+        "detail": "7-5 · 1222.64 PF (#9) · all-play 61-71 (#9)"
       },
       {
         "team": "Off Boys",
         "rank": 6,
-        "record": "6-5",
-        "pf": 1206.0,
-        "pfRank": 3,
-        "allPlay": "72-49",
+        "record": "6-6",
+        "pf": 1316.46,
+        "pfRank": 4,
+        "allPlay": "77-55",
         "allPlayRank": 3,
-        "expectedWins": 6.55,
-        "luckDelta": -0.55,
-        "last3Average": 110.97,
-        "detail": "6-5 · 1206.00 PF (#3) · all-play 72-49 (#3)"
+        "expectedWins": 7.0,
+        "luckDelta": -1.0,
+        "last3Average": 108.54,
+        "detail": "6-6 · 1316.46 PF (#4) · all-play 77-55 (#3)"
       },
       {
         "team": "Eskimo Brothers",
         "rank": 7,
-        "record": "5-6",
-        "pf": 1127.94,
+        "record": "6-6",
+        "pf": 1270.18,
         "pfRank": 7,
-        "allPlay": "52-69",
+        "allPlay": "62-70",
         "allPlayRank": 8,
-        "expectedWins": 4.73,
-        "luckDelta": 0.27,
-        "last3Average": 83.45,
-        "detail": "5-6 · 1127.94 PF (#7) · all-play 52-69 (#8)"
+        "expectedWins": 5.64,
+        "luckDelta": 0.36,
+        "last3Average": 100.29,
+        "detail": "6-6 · 1270.18 PF (#7) · all-play 62-70 (#8)"
       },
       {
         "team": "Flint Tropics",
         "rank": 8,
-        "record": "4-7",
-        "pf": 1164.5,
-        "pfRank": 6,
-        "allPlay": "67-54",
+        "record": "5-7",
+        "pf": 1288.3,
+        "pfRank": 5,
+        "allPlay": "74-58",
         "allPlayRank": 5,
-        "expectedWins": 6.09,
-        "luckDelta": -2.09,
-        "last3Average": 108.47,
-        "detail": "4-7 · 1164.50 PF (#6) · all-play 67-54 (#5)"
-      },
-      {
-        "team": "Medford MountainMen",
-        "rank": 9,
-        "record": "4-7",
-        "pf": 1101.42,
-        "pfRank": 10,
-        "allPlay": "52-69",
-        "allPlayRank": 9,
-        "expectedWins": 4.73,
-        "luckDelta": -0.73,
-        "last3Average": 114.57,
-        "detail": "4-7 · 1101.42 PF (#10) · all-play 52-69 (#9)"
-      },
-      {
-        "team": "Your Mom",
-        "rank": 10,
-        "record": "4-7",
-        "pf": 1084.0,
-        "pfRank": 11,
-        "allPlay": "45-76",
-        "allPlayRank": 12,
-        "expectedWins": 4.09,
-        "luckDelta": -0.09,
-        "last3Average": 83.07,
-        "detail": "4-7 · 1084.00 PF (#11) · all-play 45-76 (#12)"
+        "expectedWins": 6.73,
+        "luckDelta": -1.73,
+        "last3Average": 110.15,
+        "detail": "5-7 · 1288.30 PF (#5) · all-play 74-58 (#5)"
       },
       {
         "team": "Space Cadets",
-        "rank": 11,
-        "record": "4-7",
-        "pf": 1073.54,
-        "pfRank": 12,
-        "allPlay": "48-73",
-        "allPlayRank": 11,
-        "expectedWins": 4.36,
-        "luckDelta": -0.36,
-        "last3Average": 92.08,
-        "detail": "4-7 · 1073.54 PF (#12) · all-play 48-73 (#11)"
+        "rank": 9,
+        "record": "5-7",
+        "pf": 1184.36,
+        "pfRank": 10,
+        "allPlay": "54-78",
+        "allPlayRank": 10,
+        "expectedWins": 4.91,
+        "luckDelta": 0.09,
+        "last3Average": 95.69,
+        "detail": "5-7 · 1184.36 PF (#10) · all-play 54-78 (#10)"
       },
       {
         "team": "THE Barton Spartans",
-        "rank": 12,
-        "record": "3-8",
-        "pf": 1168.78,
-        "pfRank": 5,
-        "allPlay": "64-57",
+        "rank": 10,
+        "record": "4-8",
+        "pf": 1275.18,
+        "pfRank": 6,
+        "allPlay": "68-64",
         "allPlayRank": 6,
-        "expectedWins": 5.82,
-        "luckDelta": -2.82,
-        "last3Average": 139.1,
-        "detail": "3-8 · 1168.78 PF (#5) · all-play 64-57 (#6)"
+        "expectedWins": 6.18,
+        "luckDelta": -2.18,
+        "last3Average": 135.41,
+        "detail": "4-8 · 1275.18 PF (#6) · all-play 68-64 (#6)"
+      },
+      {
+        "team": "Your Mom",
+        "rank": 11,
+        "record": "4-8",
+        "pf": 1181.62,
+        "pfRank": 11,
+        "allPlay": "47-85",
+        "allPlayRank": 12,
+        "expectedWins": 4.27,
+        "luckDelta": -0.27,
+        "last3Average": 88.65,
+        "detail": "4-8 · 1181.62 PF (#11) · all-play 47-85 (#12)"
+      },
+      {
+        "team": "Medford MountainMen",
+        "rank": 12,
+        "record": "4-8",
+        "pf": 1151.14,
+        "pfRank": 12,
+        "allPlay": "52-80",
+        "allPlayRank": 11,
+        "expectedWins": 4.73,
+        "luckDelta": -0.73,
+        "last3Average": 94.15,
+        "detail": "4-8 · 1151.14 PF (#12) · all-play 52-80 (#11)"
       }
     ],
     "fullRankings": [
       {
         "team": "California Un-Named Team",
         "rank": 1,
-        "record": "8-3",
-        "pf": 1103.82,
-        "pfRank": 9,
-        "allPlay": "51-70",
-        "allPlayRank": 10,
-        "expectedWins": 4.64,
+        "record": "9-3",
+        "pf": 1249.76,
+        "pfRank": 8,
+        "allPlay": "62-70",
+        "allPlayRank": 7,
+        "expectedWins": 5.64,
         "luckDelta": 3.36,
-        "last3Average": 99.17,
-        "detail": "8-3 · 1103.82 PF (#9) · all-play 51-70 (#10)"
-      },
-      {
-        "team": "Turbulent Ticklesh!ts",
-        "rank": 2,
-        "record": "7-4",
-        "pf": 1251.66,
-        "pfRank": 1,
-        "allPlay": "74-47",
-        "allPlayRank": 1,
-        "expectedWins": 6.73,
-        "luckDelta": 0.27,
-        "last3Average": 108.95,
-        "detail": "7-4 · 1251.66 PF (#1) · all-play 74-47 (#1)"
+        "last3Average": 111.17,
+        "detail": "9-3 · 1249.76 PF (#8) · all-play 62-70 (#7)"
       },
       {
         "team": "Simpson Sith",
+        "rank": 2,
+        "record": "8-4",
+        "pf": 1386.78,
+        "pfRank": 1,
+        "allPlay": "82-50",
+        "allPlayRank": 1,
+        "expectedWins": 7.45,
+        "luckDelta": 0.55,
+        "last3Average": 134.88,
+        "detail": "8-4 · 1386.78 PF (#1) · all-play 82-50 (#1)"
+      },
+      {
+        "team": "Turbulent Ticklesh!ts",
         "rank": 3,
-        "record": "7-4",
-        "pf": 1247.34,
+        "record": "7-5",
+        "pf": 1343.2,
         "pfRank": 2,
-        "allPlay": "73-48",
-        "allPlayRank": 2,
-        "expectedWins": 6.64,
-        "luckDelta": 0.36,
-        "last3Average": 120.6,
-        "detail": "7-4 · 1247.34 PF (#2) · all-play 73-48 (#2)"
+        "allPlay": "75-57",
+        "allPlayRank": 4,
+        "expectedWins": 6.82,
+        "luckDelta": 0.18,
+        "last3Average": 103.48,
+        "detail": "7-5 · 1343.20 PF (#2) · all-play 75-57 (#4)"
       },
       {
         "team": "Sullco MethMouths",
         "rank": 4,
-        "record": "7-4",
-        "pf": 1192.72,
-        "pfRank": 4,
-        "allPlay": "70-51",
-        "allPlayRank": 4,
-        "expectedWins": 6.36,
-        "luckDelta": 0.64,
-        "last3Average": 93.82,
-        "detail": "7-4 · 1192.72 PF (#4) · all-play 70-51 (#4)"
+        "record": "7-5",
+        "pf": 1330.78,
+        "pfRank": 3,
+        "allPlay": "78-54",
+        "allPlayRank": 2,
+        "expectedWins": 7.09,
+        "luckDelta": -0.09,
+        "last3Average": 108.99,
+        "detail": "7-5 · 1330.78 PF (#3) · all-play 78-54 (#2)"
       },
       {
         "team": "Redwood Murder",
         "rank": 5,
-        "record": "7-4",
-        "pf": 1118.52,
-        "pfRank": 8,
-        "allPlay": "58-63",
-        "allPlayRank": 7,
-        "expectedWins": 5.27,
-        "luckDelta": 1.73,
-        "last3Average": 95.29,
-        "detail": "7-4 · 1118.52 PF (#8) · all-play 58-63 (#7)"
+        "record": "7-5",
+        "pf": 1222.64,
+        "pfRank": 9,
+        "allPlay": "61-71",
+        "allPlayRank": 9,
+        "expectedWins": 5.55,
+        "luckDelta": 1.45,
+        "last3Average": 101.87,
+        "detail": "7-5 · 1222.64 PF (#9) · all-play 61-71 (#9)"
       },
       {
         "team": "Off Boys",
         "rank": 6,
-        "record": "6-5",
-        "pf": 1206.0,
-        "pfRank": 3,
-        "allPlay": "72-49",
+        "record": "6-6",
+        "pf": 1316.46,
+        "pfRank": 4,
+        "allPlay": "77-55",
         "allPlayRank": 3,
-        "expectedWins": 6.55,
-        "luckDelta": -0.55,
-        "last3Average": 110.97,
-        "detail": "6-5 · 1206.00 PF (#3) · all-play 72-49 (#3)"
+        "expectedWins": 7.0,
+        "luckDelta": -1.0,
+        "last3Average": 108.54,
+        "detail": "6-6 · 1316.46 PF (#4) · all-play 77-55 (#3)"
       },
       {
         "team": "Eskimo Brothers",
         "rank": 7,
-        "record": "5-6",
-        "pf": 1127.94,
+        "record": "6-6",
+        "pf": 1270.18,
         "pfRank": 7,
-        "allPlay": "52-69",
+        "allPlay": "62-70",
         "allPlayRank": 8,
-        "expectedWins": 4.73,
-        "luckDelta": 0.27,
-        "last3Average": 83.45,
-        "detail": "5-6 · 1127.94 PF (#7) · all-play 52-69 (#8)"
+        "expectedWins": 5.64,
+        "luckDelta": 0.36,
+        "last3Average": 100.29,
+        "detail": "6-6 · 1270.18 PF (#7) · all-play 62-70 (#8)"
       },
       {
         "team": "Flint Tropics",
         "rank": 8,
-        "record": "4-7",
-        "pf": 1164.5,
-        "pfRank": 6,
-        "allPlay": "67-54",
+        "record": "5-7",
+        "pf": 1288.3,
+        "pfRank": 5,
+        "allPlay": "74-58",
         "allPlayRank": 5,
-        "expectedWins": 6.09,
-        "luckDelta": -2.09,
-        "last3Average": 108.47,
-        "detail": "4-7 · 1164.50 PF (#6) · all-play 67-54 (#5)"
-      },
-      {
-        "team": "Medford MountainMen",
-        "rank": 9,
-        "record": "4-7",
-        "pf": 1101.42,
-        "pfRank": 10,
-        "allPlay": "52-69",
-        "allPlayRank": 9,
-        "expectedWins": 4.73,
-        "luckDelta": -0.73,
-        "last3Average": 114.57,
-        "detail": "4-7 · 1101.42 PF (#10) · all-play 52-69 (#9)"
-      },
-      {
-        "team": "Your Mom",
-        "rank": 10,
-        "record": "4-7",
-        "pf": 1084.0,
-        "pfRank": 11,
-        "allPlay": "45-76",
-        "allPlayRank": 12,
-        "expectedWins": 4.09,
-        "luckDelta": -0.09,
-        "last3Average": 83.07,
-        "detail": "4-7 · 1084.00 PF (#11) · all-play 45-76 (#12)"
+        "expectedWins": 6.73,
+        "luckDelta": -1.73,
+        "last3Average": 110.15,
+        "detail": "5-7 · 1288.30 PF (#5) · all-play 74-58 (#5)"
       },
       {
         "team": "Space Cadets",
-        "rank": 11,
-        "record": "4-7",
-        "pf": 1073.54,
-        "pfRank": 12,
-        "allPlay": "48-73",
-        "allPlayRank": 11,
-        "expectedWins": 4.36,
-        "luckDelta": -0.36,
-        "last3Average": 92.08,
-        "detail": "4-7 · 1073.54 PF (#12) · all-play 48-73 (#11)"
+        "rank": 9,
+        "record": "5-7",
+        "pf": 1184.36,
+        "pfRank": 10,
+        "allPlay": "54-78",
+        "allPlayRank": 10,
+        "expectedWins": 4.91,
+        "luckDelta": 0.09,
+        "last3Average": 95.69,
+        "detail": "5-7 · 1184.36 PF (#10) · all-play 54-78 (#10)"
       },
       {
         "team": "THE Barton Spartans",
-        "rank": 12,
-        "record": "3-8",
-        "pf": 1168.78,
-        "pfRank": 5,
-        "allPlay": "64-57",
+        "rank": 10,
+        "record": "4-8",
+        "pf": 1275.18,
+        "pfRank": 6,
+        "allPlay": "68-64",
         "allPlayRank": 6,
-        "expectedWins": 5.82,
-        "luckDelta": -2.82,
-        "last3Average": 139.1,
-        "detail": "3-8 · 1168.78 PF (#5) · all-play 64-57 (#6)"
+        "expectedWins": 6.18,
+        "luckDelta": -2.18,
+        "last3Average": 135.41,
+        "detail": "4-8 · 1275.18 PF (#6) · all-play 68-64 (#6)"
+      },
+      {
+        "team": "Your Mom",
+        "rank": 11,
+        "record": "4-8",
+        "pf": 1181.62,
+        "pfRank": 11,
+        "allPlay": "47-85",
+        "allPlayRank": 12,
+        "expectedWins": 4.27,
+        "luckDelta": -0.27,
+        "last3Average": 88.65,
+        "detail": "4-8 · 1181.62 PF (#11) · all-play 47-85 (#12)"
+      },
+      {
+        "team": "Medford MountainMen",
+        "rank": 12,
+        "record": "4-8",
+        "pf": 1151.14,
+        "pfRank": 12,
+        "allPlay": "52-80",
+        "allPlayRank": 11,
+        "expectedWins": 4.73,
+        "luckDelta": -0.73,
+        "last3Average": 94.15,
+        "detail": "4-8 · 1151.14 PF (#12) · all-play 52-80 (#11)"
       }
     ],
     "scoreboard": [
       {
-        "winner": "Off Boys",
-        "winnerScore": 112.26,
-        "loser": "Redwood Murder",
-        "loserScore": 111.16
+        "winner": "Flint Tropics",
+        "winnerScore": 123.8,
+        "loser": "Off Boys",
+        "loserScore": 110.46
       },
       {
         "winner": "THE Barton Spartans",
-        "winnerScore": 148.16,
-        "loser": "Turbulent Ticklesh!ts",
-        "loserScore": 87.66
+        "winnerScore": 106.4,
+        "loser": "Medford MountainMen",
+        "loserScore": 49.72
       },
       {
         "winner": "Simpson Sith",
-        "winnerScore": 104.26,
-        "loser": "Your Mom",
-        "loserScore": 96.62
+        "winnerScore": 139.44,
+        "loser": "Turbulent Ticklesh!ts",
+        "loserScore": 91.54
       },
       {
-        "winner": "Sullco MethMouths",
-        "winnerScore": 105.7,
-        "loser": "Medford MountainMen",
-        "loserScore": 87.74
+        "winner": "Eskimo Brothers",
+        "winnerScore": 142.24,
+        "loser": "Sullco MethMouths",
+        "loserScore": 138.06
       },
       {
         "winner": "Space Cadets",
-        "winnerScore": 78.08,
-        "loser": "California Un-Named Team",
-        "loserScore": 74.7
+        "winnerScore": 110.82,
+        "loser": "Your Mom",
+        "loserScore": 97.62
       },
       {
-        "winner": "Flint Tropics",
-        "winnerScore": 102.04,
-        "loser": "Eskimo Brothers",
-        "loserScore": 89.5
+        "winner": "California Un-Named Team",
+        "winnerScore": 145.94,
+        "loser": "Redwood Murder",
+        "loserScore": 104.12
       }
     ],
-    "lookingAhead": "WEEK 12: THREE WEEKS LEFT, AND THE SCHEDULE BROUGHT A KNIFE. Flint Tropics vs. Off Boys — Stephen has won four of five after the 0-6 burial; Kyle has won three straight. Two of the league's hottest teams meet with both records still demanding more. THE Barton Spartans vs. Medford MountainMen — Barton has scored 299.82 in two weeks, while Doug needs to prove the Week 11 crash was a pothole rather than the end of the comeback. Simpson Sith vs. Turbulent Ticklesh!ts — Danny brings the East co-lead and the season's 160.94 high; Tyler brings the league's biggest scoring machine and a fresh 60-point bruise. Sullco MethMouths vs. Eskimo Brothers — Owen cannot surrender ground in the East, while Sean has lost three straight. Your Mom vs. Space Cadets — both enter 4-7, which makes this less a matchup than a survival argument. Redwood Murder vs. California Un-Named Team — this is the Wild West showdown. Tavis leads 8-3, Collin trails 7-4, and Redwood has lost three straight. One game can tighten the division into a fistfight or give California daylight."
+    "lookingAhead": "WEEK 13: THE KNIVES ARE OUT. Turbulent Ticklesh!ts vs. Redwood Murder — both arrive wounded at 7-5, and neither can afford another stumble. THE Barton Spartans vs. Flint Tropics — two 5-7 Central spoilers meet after combining for four straight wins; somebody’s resurrection continues. Simpson Sith vs. Space Cadets — Danny can tighten his grip on the East, while Kris has won two straight and has nothing to lose. Medford MountainMen vs. Eskimo Brothers — Doug must climb out of the 49.72 crater; Sean is back to 6-6 after stealing Week 12 high points. Your Mom vs. Sullco MethMouths — Owen needs the win to keep Simpson within reach. California Un-Named Team vs. Off Boys — the Wild West returns for another shootout: Tavis can move closer to sealing it, while Kyle can drag the race back into chaos."
   }
 }
