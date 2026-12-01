@@ -1047,11 +1047,11 @@
     "week": 12,
     "tagline": "Week 12 News · Wild West Coup · East Coast Firefight · Two Weeks Left",
     "kicker": "GFL Insider · Week 12",
-    "headline": "CALIFORNIA TOOK THE WILD WEST. ESKIMO BROTHERS STOLE THE WEEK.",
-    "deck": "California dropped 145.94 on Redwood and grabbed the West by the throat, but Eskimo Brothers walked away with the weekly crown after surviving Sullco 142.24–138.06. Simpson stayed hot, Flint kept swinging, and Medford disappeared into a 49.72-point crater.",
+    "headline": "CALIFORNIA TOOK THE WILD WEST AND THE WEEK.",
+    "deck": "California dropped 145.94 on Redwood, grabbed the West by the throat, and took Week 12 high points. Eskimo Brothers survived Sullco 142.24-138.06 in the week's heavyweight fight, Simpson stayed hot, Flint kept swinging, and Medford disappeared into a 49.72-point crater.",
     "story": [
       "The Wild West finally got its showdown, and California did not arrive to negotiate. Tavis buried Redwood 145.94–104.12, moved to 9-3, and turned a one-game lead into daylight. DeVonta Smith detonated for 37.5, Bijan Robinson added 25.3 and Chris Rodriguez Jr. supplied 21.8. Redwood has now fallen from 7-1 to 7-5, while California looks less like a lucky frontrunner and more like the sheriff who just won the street duel.",
-      "Sean O’Connell stole the actual Week 12 high-point purse with 142.24, edging Sullco’s 138.06 in the week’s best game. Rhamondre Stevenson’s 40.0 carried the heaviest load, and the 4.18-point escape kept Eskimo Brothers alive at 6-6. Owen scored the third-most points in the entire league and still left with a loss. That is not a defeat; that is a mugging with excellent box-office value.",
+      "California did more than win the Wild West showdown: 145.94 was the top score of Week 12, so Tavis took the weekly high-point purse too. Eskimo Brothers still delivered the week’s heavyweight escape, surviving Sullco 142.24-138.06 behind Rhamondre Stevenson’s 40.0. Owen scored 138.06 and still left with a loss. That is not a bad week; that is getting mugged in broad daylight by the schedule.",
       "Simpson Sith keeps building the late-season Death Star. Danny followed 160.94 and 104.26 with 139.44, flattening first-place Ticklesh!ts 139.44–91.54. Chuba Hubbard’s 42.0 led the assault. Simpson is now 8-4, owns the East lead, and has averaged 134.88 over the last three weeks. The Beasts of the East have a new alpha, and everybody else can hear the breathing.",
       "Flint’s resurrection continued with a 123.80–110.46 win over Off Boys. Stephen is 5-7 after starting 0-6, which means the Tropics have gone 5-1 since the burial. Bucky Irving and Caleb Williams combined for 54.0. The playoff math may still be cruel, but nobody wants the league’s former corpse on the schedule right now.",
       "At the other end of the Central, Medford produced 49.72, the lowest score of the detailed 2026 archive, while Barton won 106.40–49.72. The Mountain did not cool this week; it vanished beneath the snow. Barton has now won two straight after scoring 151.66 in a loss, then 148.16 and 106.40 in victories. Matt is too late for comfort and perfectly on time to ruin someone else’s season."
@@ -1059,15 +1059,9 @@
     "awards": [
       {
         "emoji": "🏆",
-        "title": "High-Point Heist",
-        "team": "Eskimo Brothers",
-        "detail": "142.24 and a 4.18-point win over Sullco. Sean took the weekly $10 by surviving the only opponent who could make 138.06 look insufficient."
-      },
-      {
-        "emoji": "🤠",
-        "title": "Wild West Takeover",
+        "title": "High-Point Sheriff",
         "team": "California Un-Named Team",
-        "detail": "145.94 against Redwood. Tavis did not merely protect first place; he turned the division showdown into a public land claim."
+        "detail": "145.94 in the biggest game of the week. Tavis took the Wild West showdown, the Week 12 scoring crown, and the weekly $10 in one shot."
       },
       {
         "emoji": "🛸",
@@ -1460,6 +1454,6 @@
         "loserScore": 104.12
       }
     ],
-    "lookingAhead": "WEEK 13: THE KNIVES ARE OUT. Turbulent Ticklesh!ts vs. Redwood Murder — both arrive wounded at 7-5, and neither can afford another stumble. THE Barton Spartans vs. Flint Tropics — two 5-7 Central spoilers meet after combining for four straight wins; somebody’s resurrection continues. Simpson Sith vs. Space Cadets — Danny can tighten his grip on the East, while Kris has won two straight and has nothing to lose. Medford MountainMen vs. Eskimo Brothers — Doug must climb out of the 49.72 crater; Sean is back to 6-6 after stealing Week 12 high points. Your Mom vs. Sullco MethMouths — Owen needs the win to keep Simpson within reach. California Un-Named Team vs. Off Boys — the Wild West returns for another shootout: Tavis can move closer to sealing it, while Kyle can drag the race back into chaos."
+    "lookingAhead": "WEEK 13: THE KNIVES ARE OUT. Turbulent Ticklesh!ts vs. Redwood Murder — both arrive wounded at 7-5, and neither can afford another stumble. THE Barton Spartans vs. Flint Tropics — two 5-7 Central spoilers meet after combining for four straight wins; somebody’s resurrection continues. Simpson Sith vs. Space Cadets — Danny can tighten his grip on the East, while Kris has won two straight and has nothing to lose. Medford MountainMen vs. Eskimo Brothers — Doug must climb out of the 49.72 crater; Sean is back to 6-6 after hanging 142.24 on Sullco in Week 12. Your Mom vs. Sullco MethMouths — Owen needs the win to keep Simpson within reach. California Un-Named Team vs. Off Boys — the Wild West returns for another shootout: Tavis can move closer to sealing it, while Kyle can drag the race back into chaos."
   }
 }
