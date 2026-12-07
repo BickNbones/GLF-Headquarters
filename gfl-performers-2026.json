@@ -191,7 +191,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 14
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Burrow",
+      "mostFrequentAppearances": 10,
+      "mostFrequentNumberOne": "J. Burrow",
+      "mostNumberOneAppearances": 6,
+      "highestDisplayedPlayer": "J. Burrow",
+      "highestDisplayedScore": 39.48,
+      "highestDisplayedWeek": 8,
+      "uniquePerformers": 14
     },
     {
       "team": "Eskimo Brothers",
@@ -361,7 +369,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 14
         }
-      ]
+      ],
+      "mostFrequentPerformer": "B. Bowers",
+      "mostFrequentAppearances": 5,
+      "mostFrequentNumberOne": "B. Bowers",
+      "mostNumberOneAppearances": 3,
+      "highestDisplayedPlayer": "R. Stevenson",
+      "highestDisplayedScore": 40.0,
+      "highestDisplayedWeek": 12,
+      "uniquePerformers": 14
     },
     {
       "team": "Flint Tropics",
@@ -487,7 +503,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 10
         }
-      ]
+      ],
+      "mostFrequentPerformer": "B. Irving",
+      "mostFrequentAppearances": 8,
+      "mostFrequentNumberOne": "C. Lamb",
+      "mostNumberOneAppearances": 3,
+      "highestDisplayedPlayer": "C. Williams",
+      "highestDisplayedScore": 37.26,
+      "highestDisplayedWeek": 1,
+      "uniquePerformers": 10
     },
     {
       "team": "Medford MountainMen",
@@ -657,7 +681,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 14
         }
-      ]
+      ],
+      "mostFrequentPerformer": "T. Lawrence",
+      "mostFrequentAppearances": 7,
+      "mostFrequentNumberOne": "J. Chase",
+      "mostNumberOneAppearances": 4,
+      "highestDisplayedPlayer": "J. Chase",
+      "highestDisplayedScore": 28.6,
+      "highestDisplayedWeek": 10,
+      "uniquePerformers": 14
     },
     {
       "team": "Off Boys",
@@ -816,7 +848,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 13
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Gibbs",
+      "mostFrequentAppearances": 9,
+      "mostFrequentNumberOne": "J. Gibbs",
+      "mostNumberOneAppearances": 8,
+      "highestDisplayedPlayer": "J. Gibbs",
+      "highestDisplayedScore": 45.7,
+      "highestDisplayedWeek": 12,
+      "uniquePerformers": 13
     },
     {
       "team": "Redwood Murder",
@@ -942,7 +982,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 10
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Goff",
+      "mostFrequentAppearances": 8,
+      "mostFrequentNumberOne": "J. Goff",
+      "mostNumberOneAppearances": 5,
+      "highestDisplayedPlayer": "J. Taylor",
+      "highestDisplayedScore": 31.4,
+      "highestDisplayedWeek": 12,
+      "uniquePerformers": 10
     },
     {
       "team": "Simpson Sith",
@@ -1090,7 +1138,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 12
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Smith-Njigba",
+      "mostFrequentAppearances": 9,
+      "mostFrequentNumberOne": "C. Hubbard",
+      "mostNumberOneAppearances": 5,
+      "highestDisplayedPlayer": "C. Hubbard",
+      "highestDisplayedScore": 42.0,
+      "highestDisplayedWeek": 12,
+      "uniquePerformers": 12
     },
     {
       "team": "Space Cadets",
@@ -1238,7 +1294,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 12
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Cook III",
+      "mostFrequentAppearances": 10,
+      "mostFrequentNumberOne": "J. Cook III",
+      "mostNumberOneAppearances": 4,
+      "highestDisplayedPlayer": "T. Higgins",
+      "highestDisplayedScore": 32.5,
+      "highestDisplayedWeek": 8,
+      "uniquePerformers": 12
     },
     {
       "team": "Sullco MethMouths",
@@ -1408,7 +1472,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 14
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Williams",
+      "mostFrequentAppearances": 8,
+      "mostFrequentNumberOne": "J. Williams",
+      "mostNumberOneAppearances": 4,
+      "highestDisplayedPlayer": "D. Maye",
+      "highestDisplayedScore": 39.46,
+      "highestDisplayedWeek": 5,
+      "uniquePerformers": 14
     },
     {
       "team": "THE Barton Spartans",
@@ -1545,7 +1617,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 11
         }
-      ]
+      ],
+      "mostFrequentPerformer": "C. McCaffrey",
+      "mostFrequentAppearances": 9,
+      "mostFrequentNumberOne": "C. McCaffrey",
+      "mostNumberOneAppearances": 5,
+      "highestDisplayedPlayer": "C. McCaffrey",
+      "highestDisplayedScore": 44.3,
+      "highestDisplayedWeek": 10,
+      "uniquePerformers": 11
     },
     {
       "team": "Turbulent Ticklesh!ts",
@@ -1671,7 +1751,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 10
         }
-      ]
+      ],
+      "mostFrequentPerformer": "J. Allen",
+      "mostFrequentAppearances": 7,
+      "mostFrequentNumberOne": "J. Allen",
+      "mostNumberOneAppearances": 3,
+      "highestDisplayedPlayer": "J. Allen",
+      "highestDisplayedScore": 40.82,
+      "highestDisplayedWeek": 2,
+      "uniquePerformers": 10
     },
     {
       "team": "Your Mom",
@@ -1874,7 +1962,15 @@
           "shareOfTeamTop3Slots": 0.0278,
           "fingerprintRank": 17
         }
-      ]
+      ],
+      "mostFrequentPerformer": "D. Swift",
+      "mostFrequentAppearances": 6,
+      "mostFrequentNumberOne": "D. Swift",
+      "mostNumberOneAppearances": 4,
+      "highestDisplayedPlayer": "J. Love",
+      "highestDisplayedScore": 36.18,
+      "highestDisplayedWeek": 9,
+      "uniquePerformers": 17
     }
   ],
   "leagueLeaders": [
@@ -1889,7 +1985,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 25.22,
-      "rank": 1
+      "rank": 1,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 10,
@@ -1902,7 +1999,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 19.09,
-      "rank": 2
+      "rank": 2,
+      "team": "Space Cadets"
     },
     {
       "appearances": 9,
@@ -1915,7 +2013,8 @@
         "Off Boys"
       ],
       "displayedAverage": 30.59,
-      "rank": 3
+      "rank": 3,
+      "team": "Off Boys"
     },
     {
       "appearances": 9,
@@ -1928,7 +2027,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 21.53,
-      "rank": 4
+      "rank": 4,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 9,
@@ -1941,7 +2041,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 25.36,
-      "rank": 5
+      "rank": 5,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 9,
@@ -1955,7 +2056,8 @@
         "Your Mom"
       ],
       "displayedAverage": 21.49,
-      "rank": 6
+      "rank": 6,
+      "team": "Sullco MethMouths / Your Mom"
     },
     {
       "appearances": 8,
@@ -1968,7 +2070,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 21.65,
-      "rank": 7
+      "rank": 7,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 8,
@@ -1981,7 +2084,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 21.94,
-      "rank": 8
+      "rank": 8,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 7,
@@ -1994,7 +2098,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 26.72,
-      "rank": 9
+      "rank": 9,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 7,
@@ -2007,7 +2112,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 23.2,
-      "rank": 10
+      "rank": 10,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 7,
@@ -2020,7 +2126,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 20.65,
-      "rank": 11
+      "rank": 11,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 7,
@@ -2033,7 +2140,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 24.71,
-      "rank": 12
+      "rank": 12,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 7,
@@ -2046,7 +2154,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 24.03,
-      "rank": 13
+      "rank": 13,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 7,
@@ -2060,7 +2169,8 @@
         "Your Mom"
       ],
       "displayedAverage": 19.59,
-      "rank": 14
+      "rank": 14,
+      "team": "THE Barton Spartans / Your Mom"
     },
     {
       "appearances": 6,
@@ -2073,7 +2183,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 27.52,
-      "rank": 15
+      "rank": 15,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 6,
@@ -2086,7 +2197,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 23.12,
-      "rank": 16
+      "rank": 16,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 6,
@@ -2099,7 +2211,8 @@
         "Your Mom"
       ],
       "displayedAverage": 19.38,
-      "rank": 17
+      "rank": 17,
+      "team": "Your Mom"
     },
     {
       "appearances": 6,
@@ -2112,7 +2225,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 20.23,
-      "rank": 18
+      "rank": 18,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 6,
@@ -2125,7 +2239,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 20.08,
-      "rank": 19
+      "rank": 19,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 6,
@@ -2138,7 +2253,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 17.48,
-      "rank": 20
+      "rank": 20,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 6,
@@ -2151,7 +2267,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 16.77,
-      "rank": 21
+      "rank": 21,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 5,
@@ -2164,7 +2281,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 26.28,
-      "rank": 22
+      "rank": 22,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 5,
@@ -2177,7 +2295,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 24.9,
-      "rank": 23
+      "rank": 23,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 5,
@@ -2190,7 +2309,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 20.54,
-      "rank": 24
+      "rank": 24,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 5,
@@ -2203,7 +2323,8 @@
         "Off Boys"
       ],
       "displayedAverage": 23.54,
-      "rank": 25
+      "rank": 25,
+      "team": "Off Boys"
     },
     {
       "appearances": 5,
@@ -2216,7 +2337,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 20.28,
-      "rank": 26
+      "rank": 26,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 5,
@@ -2229,7 +2351,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 22.6,
-      "rank": 27
+      "rank": 27,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 5,
@@ -2242,7 +2365,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 22.06,
-      "rank": 28
+      "rank": 28,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 5,
@@ -2255,7 +2379,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 19.74,
-      "rank": 29
+      "rank": 29,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 5,
@@ -2268,7 +2393,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 19.3,
-      "rank": 30
+      "rank": 30,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 5,
@@ -2281,7 +2407,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 16.6,
-      "rank": 31
+      "rank": 31,
+      "team": "Space Cadets"
     },
     {
       "appearances": 5,
@@ -2294,7 +2421,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 17.62,
-      "rank": 32
+      "rank": 32,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 4,
@@ -2307,7 +2435,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 23.8,
-      "rank": 33
+      "rank": 33,
+      "team": "Space Cadets"
     },
     {
       "appearances": 4,
@@ -2320,7 +2449,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 24.48,
-      "rank": 34
+      "rank": 34,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 4,
@@ -2333,7 +2463,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 22.43,
-      "rank": 35
+      "rank": 35,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 4,
@@ -2346,7 +2477,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 20.38,
-      "rank": 36
+      "rank": 36,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 4,
@@ -2359,7 +2491,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 19.32,
-      "rank": 37
+      "rank": 37,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 4,
@@ -2372,7 +2505,8 @@
         "Your Mom"
       ],
       "displayedAverage": 15.53,
-      "rank": 38
+      "rank": 38,
+      "team": "Your Mom"
     },
     {
       "appearances": 4,
@@ -2385,7 +2519,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 25.39,
-      "rank": 39
+      "rank": 39,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 4,
@@ -2398,7 +2533,8 @@
         "Your Mom"
       ],
       "displayedAverage": 21.95,
-      "rank": 40
+      "rank": 40,
+      "team": "Your Mom"
     },
     {
       "appearances": 4,
@@ -2411,7 +2547,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 21.55,
-      "rank": 41
+      "rank": 41,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 4,
@@ -2424,7 +2561,8 @@
         "Off Boys"
       ],
       "displayedAverage": 20.45,
-      "rank": 42
+      "rank": 42,
+      "team": "Off Boys"
     },
     {
       "appearances": 4,
@@ -2437,7 +2575,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 20.32,
-      "rank": 43
+      "rank": 43,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 4,
@@ -2450,7 +2589,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 19.77,
-      "rank": 44
+      "rank": 44,
+      "team": "Space Cadets"
     },
     {
       "appearances": 4,
@@ -2463,7 +2603,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 18.07,
-      "rank": 45
+      "rank": 45,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 4,
@@ -2476,7 +2617,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 18.59,
-      "rank": 46
+      "rank": 46,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 4,
@@ -2489,7 +2631,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 17.05,
-      "rank": 47
+      "rank": 47,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 4,
@@ -2502,7 +2645,8 @@
         "Off Boys"
       ],
       "displayedAverage": 15.75,
-      "rank": 48
+      "rank": 48,
+      "team": "Off Boys"
     },
     {
       "appearances": 3,
@@ -2515,7 +2659,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 25.73,
-      "rank": 49
+      "rank": 49,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 3,
@@ -2528,7 +2673,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 24.0,
-      "rank": 50
+      "rank": 50,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 3,
@@ -2541,7 +2687,8 @@
         "Your Mom"
       ],
       "displayedAverage": 25.07,
-      "rank": 51
+      "rank": 51,
+      "team": "Your Mom"
     },
     {
       "appearances": 3,
@@ -2554,7 +2701,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 24.1,
-      "rank": 52
+      "rank": 52,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 3,
@@ -2567,7 +2715,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 20.53,
-      "rank": 53
+      "rank": 53,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 3,
@@ -2580,7 +2729,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 20.73,
-      "rank": 54
+      "rank": 54,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 3,
@@ -2593,7 +2743,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 20.33,
-      "rank": 55
+      "rank": 55,
+      "team": "Space Cadets"
     },
     {
       "appearances": 3,
@@ -2606,7 +2757,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 20.3,
-      "rank": 56
+      "rank": 56,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 3,
@@ -2619,7 +2771,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 19.13,
-      "rank": 57
+      "rank": 57,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 3,
@@ -2632,7 +2785,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 18.07,
-      "rank": 58
+      "rank": 58,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 3,
@@ -2645,7 +2799,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 17.4,
-      "rank": 59
+      "rank": 59,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 3,
@@ -2658,7 +2813,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 16.67,
-      "rank": 60
+      "rank": 60,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 3,
@@ -2671,7 +2827,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 25.07,
-      "rank": 61
+      "rank": 61,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 3,
@@ -2684,7 +2841,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 20.51,
-      "rank": 62
+      "rank": 62,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 3,
@@ -2697,7 +2855,8 @@
         "Off Boys"
       ],
       "displayedAverage": 18.5,
-      "rank": 63
+      "rank": 63,
+      "team": "Off Boys"
     },
     {
       "appearances": 3,
@@ -2710,7 +2869,8 @@
         "Your Mom"
       ],
       "displayedAverage": 18.3,
-      "rank": 64
+      "rank": 64,
+      "team": "Your Mom"
     },
     {
       "appearances": 3,
@@ -2723,7 +2883,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 17.47,
-      "rank": 65
+      "rank": 65,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 3,
@@ -2736,7 +2897,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 17.03,
-      "rank": 66
+      "rank": 66,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 3,
@@ -2749,7 +2911,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 15.67,
-      "rank": 67
+      "rank": 67,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 2,
@@ -2763,7 +2926,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 20.74,
-      "rank": 68
+      "rank": 68,
+      "team": "Eskimo Brothers / Turbulent Ticklesh!ts"
     },
     {
       "appearances": 2,
@@ -2776,7 +2940,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 20.65,
-      "rank": 69
+      "rank": 69,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 2,
@@ -2789,7 +2954,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 20.62,
-      "rank": 70
+      "rank": 70,
+      "team": "Space Cadets"
     },
     {
       "appearances": 2,
@@ -2802,7 +2968,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 20.56,
-      "rank": 71
+      "rank": 71,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 2,
@@ -2815,7 +2982,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 19.5,
-      "rank": 72
+      "rank": 72,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 2,
@@ -2828,7 +2996,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 18.75,
-      "rank": 73
+      "rank": 73,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 2,
@@ -2841,7 +3010,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 18.15,
-      "rank": 74
+      "rank": 74,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 2,
@@ -2855,7 +3025,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 15.82,
-      "rank": 75
+      "rank": 75,
+      "team": "California Un-Named Team / Eskimo Brothers"
     },
     {
       "appearances": 2,
@@ -2868,7 +3039,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 22.15,
-      "rank": 76
+      "rank": 76,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 2,
@@ -2881,7 +3053,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 20.8,
-      "rank": 77
+      "rank": 77,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 2,
@@ -2894,7 +3067,8 @@
         "Off Boys"
       ],
       "displayedAverage": 20.44,
-      "rank": 78
+      "rank": 78,
+      "team": "Off Boys"
     },
     {
       "appearances": 2,
@@ -2907,7 +3081,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 19.9,
-      "rank": 79
+      "rank": 79,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 2,
@@ -2920,7 +3095,8 @@
         "Off Boys"
       ],
       "displayedAverage": 18.35,
-      "rank": 80
+      "rank": 80,
+      "team": "Off Boys"
     },
     {
       "appearances": 2,
@@ -2934,7 +3110,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 16.5,
-      "rank": 81
+      "rank": 81,
+      "team": "Flint Tropics / Simpson Sith"
     },
     {
       "appearances": 2,
@@ -2947,7 +3124,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 16.5,
-      "rank": 82
+      "rank": 82,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 2,
@@ -2960,7 +3138,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 15.6,
-      "rank": 83
+      "rank": 83,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 2,
@@ -2973,7 +3152,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 15.0,
-      "rank": 84
+      "rank": 84,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 2,
@@ -2987,7 +3167,8 @@
         "Your Mom"
       ],
       "displayedAverage": 15.0,
-      "rank": 85
+      "rank": 85,
+      "team": "Medford MountainMen / Your Mom"
     },
     {
       "appearances": 2,
@@ -3000,7 +3181,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 14.6,
-      "rank": 86
+      "rank": 86,
+      "team": "Space Cadets"
     },
     {
       "appearances": 2,
@@ -3013,7 +3195,8 @@
         "Off Boys"
       ],
       "displayedAverage": 14.4,
-      "rank": 87
+      "rank": 87,
+      "team": "Off Boys"
     },
     {
       "appearances": 2,
@@ -3026,7 +3209,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 13.35,
-      "rank": 88
+      "rank": 88,
+      "team": "Space Cadets"
     },
     {
       "appearances": 2,
@@ -3040,7 +3224,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 13.0,
-      "rank": 89
+      "rank": 89,
+      "team": "California Un-Named Team / Sullco MethMouths"
     },
     {
       "appearances": 2,
@@ -3053,7 +3238,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 13.0,
-      "rank": 90
+      "rank": 90,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 1,
@@ -3066,7 +3252,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 38.2,
-      "rank": 91
+      "rank": 91,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 1,
@@ -3079,7 +3266,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 26.6,
-      "rank": 92
+      "rank": 92,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3092,7 +3280,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 26.0,
-      "rank": 93
+      "rank": 93,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3105,7 +3294,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 24.78,
-      "rank": 94
+      "rank": 94,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 1,
@@ -3118,7 +3308,8 @@
         "Your Mom"
       ],
       "displayedAverage": 22.22,
-      "rank": 95
+      "rank": 95,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3131,7 +3322,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 20.0,
-      "rank": 96
+      "rank": 96,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 1,
@@ -3144,7 +3336,8 @@
         "Off Boys"
       ],
       "displayedAverage": 18.8,
-      "rank": 97
+      "rank": 97,
+      "team": "Off Boys"
     },
     {
       "appearances": 1,
@@ -3157,7 +3350,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 23.7,
-      "rank": 98
+      "rank": 98,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3170,7 +3364,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 23.0,
-      "rank": 99
+      "rank": 99,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 1,
@@ -3183,7 +3378,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 21.8,
-      "rank": 100
+      "rank": 100,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 1,
@@ -3196,7 +3392,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 21.7,
-      "rank": 101
+      "rank": 101,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 1,
@@ -3209,7 +3406,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 21.0,
-      "rank": 102
+      "rank": 102,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3222,7 +3420,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 20.42,
-      "rank": 103
+      "rank": 103,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 1,
@@ -3235,7 +3434,8 @@
         "Your Mom"
       ],
       "displayedAverage": 20.2,
-      "rank": 104
+      "rank": 104,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3248,7 +3448,8 @@
         "Your Mom"
       ],
       "displayedAverage": 20.2,
-      "rank": 105
+      "rank": 105,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3261,7 +3462,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 20.0,
-      "rank": 106
+      "rank": 106,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 1,
@@ -3274,7 +3476,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 20.0,
-      "rank": 107
+      "rank": 107,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3287,7 +3490,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 19.0,
-      "rank": 108
+      "rank": 108,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3300,7 +3504,8 @@
         "Flint Tropics"
       ],
       "displayedAverage": 19.0,
-      "rank": 109
+      "rank": 109,
+      "team": "Flint Tropics"
     },
     {
       "appearances": 1,
@@ -3313,7 +3518,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 18.3,
-      "rank": 110
+      "rank": 110,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 1,
@@ -3326,7 +3532,8 @@
         "Off Boys"
       ],
       "displayedAverage": 18.0,
-      "rank": 111
+      "rank": 111,
+      "team": "Off Boys"
     },
     {
       "appearances": 1,
@@ -3339,7 +3546,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 18.0,
-      "rank": 112
+      "rank": 112,
+      "team": "Space Cadets"
     },
     {
       "appearances": 1,
@@ -3352,7 +3560,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 18.0,
-      "rank": 113
+      "rank": 113,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 1,
@@ -3365,7 +3574,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 17.3,
-      "rank": 114
+      "rank": 114,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 1,
@@ -3378,7 +3588,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 16.5,
-      "rank": 115
+      "rank": 115,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 1,
@@ -3391,7 +3602,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 16.0,
-      "rank": 116
+      "rank": 116,
+      "team": "Space Cadets"
     },
     {
       "appearances": 1,
@@ -3404,7 +3616,8 @@
         "Your Mom"
       ],
       "displayedAverage": 16.0,
-      "rank": 117
+      "rank": 117,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3417,7 +3630,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 15.6,
-      "rank": 118
+      "rank": 118,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3430,7 +3644,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 15.0,
-      "rank": 119
+      "rank": 119,
+      "team": "Space Cadets"
     },
     {
       "appearances": 1,
@@ -3443,7 +3658,8 @@
         "Simpson Sith"
       ],
       "displayedAverage": 15.0,
-      "rank": 120
+      "rank": 120,
+      "team": "Simpson Sith"
     },
     {
       "appearances": 1,
@@ -3456,7 +3672,8 @@
         "Eskimo Brothers"
       ],
       "displayedAverage": 14.0,
-      "rank": 121
+      "rank": 121,
+      "team": "Eskimo Brothers"
     },
     {
       "appearances": 1,
@@ -3469,7 +3686,8 @@
         "THE Barton Spartans"
       ],
       "displayedAverage": 14.0,
-      "rank": 122
+      "rank": 122,
+      "team": "THE Barton Spartans"
     },
     {
       "appearances": 1,
@@ -3482,7 +3700,8 @@
         "Off Boys"
       ],
       "displayedAverage": 13.8,
-      "rank": 123
+      "rank": 123,
+      "team": "Off Boys"
     },
     {
       "appearances": 1,
@@ -3495,7 +3714,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 13.5,
-      "rank": 124
+      "rank": 124,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3508,7 +3728,8 @@
         "Turbulent Ticklesh!ts"
       ],
       "displayedAverage": 13.0,
-      "rank": 125
+      "rank": 125,
+      "team": "Turbulent Ticklesh!ts"
     },
     {
       "appearances": 1,
@@ -3521,7 +3742,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 13.0,
-      "rank": 126
+      "rank": 126,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3534,7 +3756,8 @@
         "Your Mom"
       ],
       "displayedAverage": 13.0,
-      "rank": 127
+      "rank": 127,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3547,7 +3770,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 12.8,
-      "rank": 128
+      "rank": 128,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 1,
@@ -3560,7 +3784,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 12.1,
-      "rank": 129
+      "rank": 129,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3573,7 +3798,8 @@
         "Off Boys"
       ],
       "displayedAverage": 12.0,
-      "rank": 130
+      "rank": 130,
+      "team": "Off Boys"
     },
     {
       "appearances": 1,
@@ -3586,7 +3812,8 @@
         "Space Cadets"
       ],
       "displayedAverage": 11.7,
-      "rank": 131
+      "rank": 131,
+      "team": "Space Cadets"
     },
     {
       "appearances": 1,
@@ -3599,7 +3826,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 11.6,
-      "rank": 132
+      "rank": 132,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 1,
@@ -3612,7 +3840,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 11.0,
-      "rank": 133
+      "rank": 133,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3625,7 +3854,8 @@
         "Off Boys"
       ],
       "displayedAverage": 11.0,
-      "rank": 134
+      "rank": 134,
+      "team": "Off Boys"
     },
     {
       "appearances": 1,
@@ -3638,7 +3868,8 @@
         "Your Mom"
       ],
       "displayedAverage": 10.8,
-      "rank": 135
+      "rank": 135,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3651,7 +3882,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 10.0,
-      "rank": 136
+      "rank": 136,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 1,
@@ -3664,7 +3896,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 10.0,
-      "rank": 137
+      "rank": 137,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3677,7 +3910,8 @@
         "California Un-Named Team"
       ],
       "displayedAverage": 9.1,
-      "rank": 138
+      "rank": 138,
+      "team": "California Un-Named Team"
     },
     {
       "appearances": 1,
@@ -3690,7 +3924,8 @@
         "Redwood Murder"
       ],
       "displayedAverage": 9.0,
-      "rank": 139
+      "rank": 139,
+      "team": "Redwood Murder"
     },
     {
       "appearances": 1,
@@ -3703,7 +3938,8 @@
         "Medford MountainMen"
       ],
       "displayedAverage": 8.9,
-      "rank": 140
+      "rank": 140,
+      "team": "Medford MountainMen"
     },
     {
       "appearances": 1,
@@ -3716,7 +3952,8 @@
         "Your Mom"
       ],
       "displayedAverage": 8.8,
-      "rank": 141
+      "rank": 141,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3729,7 +3966,8 @@
         "Sullco MethMouths"
       ],
       "displayedAverage": 8.6,
-      "rank": 142
+      "rank": 142,
+      "team": "Sullco MethMouths"
     },
     {
       "appearances": 1,
@@ -3742,7 +3980,8 @@
         "Your Mom"
       ],
       "displayedAverage": 8.0,
-      "rank": 143
+      "rank": 143,
+      "team": "Your Mom"
     },
     {
       "appearances": 1,
@@ -3755,7 +3994,8 @@
         "Your Mom"
       ],
       "displayedAverage": 7.4,
-      "rank": 144
+      "rank": 144,
+      "team": "Your Mom"
     }
   ],
   "weeklyRecords": [
