@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "seasons": [
+    {
+      "season": 2026,
+      "label": "Season XV · 2026",
+      "file": "gfl-performers-2026.json",
+      "throughWeek": 12
+    }
+  ]
+}

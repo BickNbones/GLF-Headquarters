@@ -1,0 +1,6787 @@
+{
+  "schemaVersion": "1.0",
+  "season": 2026,
+  "throughWeek": 12,
+  "coverage": {
+    "weeks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "teams": 12,
+    "records": 432,
+    "recordsPerTeam": 36
+  },
+  "methodology": "ESPN displayed, team-labeled Top 3 performers only. These are displayed-appearance statistics, not full player-season scoring totals.",
+  "teams": [
+    {
+      "team": "California Un-Named Team",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Burrow",
+        "appearances": 10,
+        "mostFrequentWeeklyNumberOne": "J. Burrow",
+        "numberOneWeeks": 6,
+        "highestDisplayedScorer": "J. Burrow",
+        "bestScore": 39.48,
+        "bestWeek": 8,
+        "uniquePerformers": 14,
+        "top3Concentration": 0.5556
+      },
+      "fingerprints": [
+        {
+          "appearances": 10,
+          "numberOneAppearances": 6,
+          "displayedPoints": 252.2,
+          "bestScore": 39.48,
+          "bestWeek": 8,
+          "player": "J. Burrow",
+          "displayedAverage": 25.22,
+          "shareOfTeamTop3Slots": 0.2778,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 7,
+          "numberOneAppearances": 2,
+          "displayedPoints": 168.2,
+          "bestScore": 34.3,
+          "bestWeek": 3,
+          "player": "B. Robinson",
+          "displayedAverage": 24.03,
+          "shareOfTeamTop3Slots": 0.1944,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 3,
+          "displayedPoints": 77.2,
+          "bestScore": 37.5,
+          "bestWeek": 12,
+          "player": "D. Smith",
+          "displayedAverage": 25.73,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 47.0,
+          "bestScore": 19.0,
+          "bestWeek": 4,
+          "player": "W. Reichard",
+          "displayedAverage": 15.67,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 1,
+          "displayedPoints": 41.3,
+          "bestScore": 27.4,
+          "bestWeek": 1,
+          "player": "D. Montgomery",
+          "displayedAverage": 20.65,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 39.8,
+          "bestScore": 24.4,
+          "bestWeek": 10,
+          "player": "D. Samuel Sr.",
+          "displayedAverage": 19.9,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 31.2,
+          "bestScore": 17.8,
+          "bestWeek": 2,
+          "player": "J. Waddle",
+          "displayedAverage": 15.6,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 21.8,
+          "bestScore": 21.8,
+          "bestWeek": 12,
+          "player": "C. Rodriguez Jr.",
+          "displayedAverage": 21.8,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 17.3,
+          "bestScore": 17.3,
+          "bestWeek": 5,
+          "player": "S. LaPorta",
+          "displayedAverage": 17.3,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 16.02,
+          "bestScore": 16.02,
+          "bestWeek": 6,
+          "player": "A. Rodgers",
+          "displayedAverage": 16.02,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 12.8,
+          "bestScore": 12.8,
+          "bestWeek": 9,
+          "player": "D. Boston",
+          "displayedAverage": 12.8,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 11.6,
+          "bestScore": 11.6,
+          "bestWeek": 8,
+          "player": "R. Dowdle",
+          "displayedAverage": 11.6,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 9.1,
+          "bestScore": 9.1,
+          "bestWeek": 6,
+          "player": "W. Marks",
+          "displayedAverage": 9.1,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 13
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 8.0,
+          "bestScore": 8.0,
+          "bestWeek": 11,
+          "player": "NYJ D/ST",
+          "displayedAverage": 8.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 14
+        }
+      ]
+    },
+    {
+      "team": "Eskimo Brothers",
+      "summary": {
+        "mostFrequentTop3Performer": "B. Bowers",
+        "appearances": 5,
+        "mostFrequentWeeklyNumberOne": "B. Bowers",
+        "numberOneWeeks": 3,
+        "highestDisplayedScorer": "R. Stevenson",
+        "bestScore": 40.0,
+        "bestWeek": 12,
+        "uniquePerformers": 14,
+        "top3Concentration": 0.4167
+      },
+      "fingerprints": [
+        {
+          "appearances": 5,
+          "numberOneAppearances": 3,
+          "displayedPoints": 102.7,
+          "bestScore": 24.7,
+          "bestWeek": 8,
+          "player": "B. Bowers",
+          "displayedAverage": 20.54,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 2,
+          "displayedPoints": 101.4,
+          "bestScore": 23.7,
+          "bestWeek": 7,
+          "player": "Z. Flowers",
+          "displayedAverage": 20.28,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 0,
+          "displayedPoints": 88.1,
+          "bestScore": 23.2,
+          "bestWeek": 1,
+          "player": "C. Olave",
+          "displayedAverage": 17.62,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 2,
+          "displayedPoints": 77.3,
+          "bestScore": 29.7,
+          "bestWeek": 1,
+          "player": "A. Jeanty",
+          "displayedAverage": 19.32,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 86.2,
+          "bestScore": 40.0,
+          "bestWeek": 12,
+          "player": "R. Stevenson",
+          "displayedAverage": 21.55,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 50.0,
+          "bestScore": 17.0,
+          "bestWeek": 6,
+          "player": "T. Bass",
+          "displayedAverage": 16.67,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 52.4,
+          "bestScore": 21.7,
+          "bestWeek": 7,
+          "player": "L. Burden III",
+          "displayedAverage": 17.47,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 24.78,
+          "bestScore": 24.78,
+          "bestWeek": 5,
+          "player": "J. Brissett",
+          "displayedAverage": 24.78,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 20.0,
+          "bestScore": 20.0,
+          "bestWeek": 2,
+          "player": "D. Schultz",
+          "displayedAverage": 20.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 15.62,
+          "bestScore": 15.62,
+          "bestWeek": 10,
+          "player": "A. Rodgers",
+          "displayedAverage": 15.62,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 20.42,
+          "bestScore": 20.42,
+          "bestWeek": 7,
+          "player": "M. Penix Jr.",
+          "displayedAverage": 20.42,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 18.3,
+          "bestScore": 18.3,
+          "bestWeek": 2,
+          "player": "R. Bateman",
+          "displayedAverage": 18.3,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 18.0,
+          "bestScore": 18.0,
+          "bestWeek": 8,
+          "player": "G. Smith",
+          "displayedAverage": 18.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 13
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 14.0,
+          "bestScore": 14.0,
+          "bestWeek": 10,
+          "player": "IND D/ST",
+          "displayedAverage": 14.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 14
+        }
+      ]
+    },
+    {
+      "team": "Flint Tropics",
+      "summary": {
+        "mostFrequentTop3Performer": "B. Irving",
+        "appearances": 8,
+        "mostFrequentWeeklyNumberOne": "C. Lamb",
+        "numberOneWeeks": 3,
+        "highestDisplayedScorer": "C. Williams",
+        "bestScore": 37.26,
+        "bestWeek": 1,
+        "uniquePerformers": 10,
+        "top3Concentration": 0.5556
+      },
+      "fingerprints": [
+        {
+          "appearances": 8,
+          "numberOneAppearances": 2,
+          "displayedPoints": 175.5,
+          "bestScore": 30.5,
+          "bestWeek": 5,
+          "player": "B. Irving",
+          "displayedAverage": 21.94,
+          "shareOfTeamTop3Slots": 0.2222,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 7,
+          "numberOneAppearances": 3,
+          "displayedPoints": 162.4,
+          "bestScore": 32.8,
+          "bestWeek": 4,
+          "player": "C. Lamb",
+          "displayedAverage": 23.2,
+          "shareOfTeamTop3Slots": 0.1944,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 1,
+          "displayedPoints": 113.0,
+          "bestScore": 37.26,
+          "bestWeek": 1,
+          "player": "C. Williams",
+          "displayedAverage": 22.6,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 2,
+          "displayedPoints": 89.7,
+          "bestScore": 35.0,
+          "bestWeek": 7,
+          "player": "T. Pollard",
+          "displayedAverage": 22.43,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 2,
+          "displayedPoints": 72.3,
+          "bestScore": 35.5,
+          "bestWeek": 2,
+          "player": "D. Adams",
+          "displayedAverage": 24.1,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 54.2,
+          "bestScore": 24.3,
+          "bestWeek": 10,
+          "player": "C. Brown",
+          "displayedAverage": 18.07,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 1,
+          "displayedPoints": 41.12,
+          "bestScore": 22.6,
+          "bestWeek": 4,
+          "player": "K. Cousins",
+          "displayedAverage": 20.56,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 26.0,
+          "bestScore": 14.0,
+          "bestWeek": 5,
+          "player": "T. Loop",
+          "displayedAverage": 13.0,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 19.0,
+          "bestScore": 19.0,
+          "bestWeek": 10,
+          "player": "C. Little",
+          "displayedAverage": 19.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 19.0,
+          "bestScore": 19.0,
+          "bestWeek": 9,
+          "player": "SF D/ST",
+          "displayedAverage": 19.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        }
+      ]
+    },
+    {
+      "team": "Medford MountainMen",
+      "summary": {
+        "mostFrequentTop3Performer": "T. Lawrence",
+        "appearances": 7,
+        "mostFrequentWeeklyNumberOne": "J. Chase",
+        "numberOneWeeks": 4,
+        "highestDisplayedScorer": "J. Chase",
+        "bestScore": 28.6,
+        "bestWeek": 10,
+        "uniquePerformers": 14,
+        "top3Concentration": 0.5
+      },
+      "fingerprints": [
+        {
+          "appearances": 7,
+          "numberOneAppearances": 3,
+          "displayedPoints": 144.54,
+          "bestScore": 27.34,
+          "bestWeek": 6,
+          "player": "T. Lawrence",
+          "displayedAverage": 20.65,
+          "shareOfTeamTop3Slots": 0.1944,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 6,
+          "numberOneAppearances": 4,
+          "displayedPoints": 138.7,
+          "bestScore": 28.6,
+          "bestWeek": 10,
+          "player": "J. Chase",
+          "displayedAverage": 23.12,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 1,
+          "displayedPoints": 96.5,
+          "bestScore": 27.4,
+          "bestWeek": 5,
+          "player": "P. Washington",
+          "displayedAverage": 19.3,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 72.3,
+          "bestScore": 26.6,
+          "bestWeek": 9,
+          "player": "C. Watson",
+          "displayedAverage": 18.07,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 0,
+          "displayedPoints": 68.2,
+          "bestScore": 22.3,
+          "bestWeek": 8,
+          "player": "B. Allen",
+          "displayedAverage": 17.05,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 1,
+          "displayedPoints": 36.3,
+          "bestScore": 18.8,
+          "bestWeek": 1,
+          "player": "B. Hall",
+          "displayedAverage": 18.15,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 26.6,
+          "bestScore": 26.6,
+          "bestWeek": 1,
+          "player": "J. Dart",
+          "displayedAverage": 26.6,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 26.0,
+          "bestScore": 26.0,
+          "bestWeek": 7,
+          "player": "TB D/ST",
+          "displayedAverage": 26.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 14.0,
+          "bestScore": 14.0,
+          "bestWeek": 9,
+          "player": "NYG D/ST",
+          "displayedAverage": 14.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 13.5,
+          "bestScore": 13.5,
+          "bestWeek": 11,
+          "player": "S. Barkley",
+          "displayedAverage": 13.5,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 13.0,
+          "bestScore": 13.0,
+          "bestWeek": 6,
+          "player": "D. Pierce",
+          "displayedAverage": 13.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 11.0,
+          "bestScore": 11.0,
+          "bestWeek": 12,
+          "player": "J. Sanders",
+          "displayedAverage": 11.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 10.0,
+          "bestScore": 10.0,
+          "bestWeek": 4,
+          "player": "GB D/ST",
+          "displayedAverage": 10.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 13
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 8.9,
+          "bestScore": 8.9,
+          "bestWeek": 4,
+          "player": "J. Johnson",
+          "displayedAverage": 8.9,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 14
+        }
+      ]
+    },
+    {
+      "team": "Off Boys",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Gibbs",
+        "appearances": 9,
+        "mostFrequentWeeklyNumberOne": "J. Gibbs",
+        "numberOneWeeks": 8,
+        "highestDisplayedScorer": "J. Gibbs",
+        "bestScore": 45.7,
+        "bestWeek": 12,
+        "uniquePerformers": 13,
+        "top3Concentration": 0.5
+      },
+      "fingerprints": [
+        {
+          "appearances": 9,
+          "numberOneAppearances": 8,
+          "displayedPoints": 275.3,
+          "bestScore": 45.7,
+          "bestWeek": 12,
+          "player": "J. Gibbs",
+          "displayedAverage": 30.59,
+          "shareOfTeamTop3Slots": 0.25,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 2,
+          "displayedPoints": 117.7,
+          "bestScore": 29.2,
+          "bestWeek": 5,
+          "player": "P. Nacua",
+          "displayedAverage": 23.54,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 81.8,
+          "bestScore": 21.46,
+          "bestWeek": 4,
+          "player": "B. Young",
+          "displayedAverage": 20.45,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 0,
+          "displayedPoints": 63.0,
+          "bestScore": 17.0,
+          "bestWeek": 3,
+          "player": "S. Shrader",
+          "displayedAverage": 15.75,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 55.5,
+          "bestScore": 23.2,
+          "bestWeek": 3,
+          "player": "G. Kittle",
+          "displayedAverage": 18.5,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 40.88,
+          "bestScore": 24.72,
+          "bestWeek": 1,
+          "player": "J. Hurts",
+          "displayedAverage": 20.44,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 36.7,
+          "bestScore": 22.8,
+          "bestWeek": 5,
+          "player": "M. Evans",
+          "displayedAverage": 18.35,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 28.8,
+          "bestScore": 14.9,
+          "bestWeek": 10,
+          "player": "A. Kamara",
+          "displayedAverage": 14.4,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 18.8,
+          "bestScore": 18.8,
+          "bestWeek": 7,
+          "player": "T. Tucker",
+          "displayedAverage": 18.8,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 18.0,
+          "bestScore": 18.0,
+          "bestWeek": 11,
+          "player": "CHI D/ST",
+          "displayedAverage": 18.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 13.8,
+          "bestScore": 13.8,
+          "bestWeek": 8,
+          "player": "T. Hockenson",
+          "displayedAverage": 13.8,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 12.0,
+          "bestScore": 12.0,
+          "bestWeek": 10,
+          "player": "A. Jones Sr.",
+          "displayedAverage": 12.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 11.0,
+          "bestScore": 11.0,
+          "bestWeek": 2,
+          "player": "X. Worthy",
+          "displayedAverage": 11.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 13
+        }
+      ]
+    },
+    {
+      "team": "Redwood Murder",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Goff",
+        "appearances": 8,
+        "mostFrequentWeeklyNumberOne": "J. Goff",
+        "numberOneWeeks": 5,
+        "highestDisplayedScorer": "J. Taylor",
+        "bestScore": 31.4,
+        "bestWeek": 12,
+        "uniquePerformers": 10,
+        "top3Concentration": 0.5278
+      },
+      "fingerprints": [
+        {
+          "appearances": 8,
+          "numberOneAppearances": 5,
+          "displayedPoints": 173.18,
+          "bestScore": 29.78,
+          "bestWeek": 2,
+          "player": "J. Goff",
+          "displayedAverage": 21.65,
+          "shareOfTeamTop3Slots": 0.2222,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 6,
+          "numberOneAppearances": 0,
+          "displayedPoints": 100.6,
+          "bestScore": 22.1,
+          "bestWeek": 7,
+          "player": "T. McBride",
+          "displayedAverage": 16.77,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 3,
+          "displayedPoints": 124.5,
+          "bestScore": 31.4,
+          "bestWeek": 12,
+          "player": "J. Taylor",
+          "displayedAverage": 24.9,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 2,
+          "displayedPoints": 81.5,
+          "bestScore": 27.4,
+          "bestWeek": 9,
+          "player": "M. Golden",
+          "displayedAverage": 20.38,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 81.3,
+          "bestScore": 23.6,
+          "bestWeek": 5,
+          "player": "M. Nabers",
+          "displayedAverage": 20.32,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 51.1,
+          "bestScore": 19.1,
+          "bestWeek": 11,
+          "player": "D. Moore",
+          "displayedAverage": 17.03,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 1,
+          "displayedPoints": 37.5,
+          "bestScore": 22.9,
+          "bestWeek": 7,
+          "player": "Q. Judkins",
+          "displayedAverage": 18.75,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 30.0,
+          "bestScore": 19.0,
+          "bestWeek": 1,
+          "player": "E. McPherson",
+          "displayedAverage": 15.0,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 10.0,
+          "bestScore": 10.0,
+          "bestWeek": 9,
+          "player": "DET D/ST",
+          "displayedAverage": 10.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 9.0,
+          "bestScore": 9.0,
+          "bestWeek": 9,
+          "player": "W. Lutz",
+          "displayedAverage": 9.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        }
+      ]
+    },
+    {
+      "team": "Simpson Sith",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Smith-Njigba",
+        "appearances": 9,
+        "mostFrequentWeeklyNumberOne": "C. Hubbard",
+        "numberOneWeeks": 5,
+        "highestDisplayedScorer": "C. Hubbard",
+        "bestScore": 42.0,
+        "bestWeek": 12,
+        "uniquePerformers": 12,
+        "top3Concentration": 0.5833
+      },
+      "fingerprints": [
+        {
+          "appearances": 9,
+          "numberOneAppearances": 4,
+          "displayedPoints": 228.26,
+          "bestScore": 38.0,
+          "bestWeek": 2,
+          "player": "J. Smith-Njigba",
+          "displayedAverage": 25.36,
+          "shareOfTeamTop3Slots": 0.25,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 6,
+          "numberOneAppearances": 5,
+          "displayedPoints": 165.1,
+          "bestScore": 42.0,
+          "bestWeek": 12,
+          "player": "C. Hubbard",
+          "displayedAverage": 27.52,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 6,
+          "numberOneAppearances": 1,
+          "displayedPoints": 120.5,
+          "bestScore": 29.76,
+          "bestWeek": 2,
+          "player": "D. Prescott",
+          "displayedAverage": 20.08,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 2,
+          "displayedPoints": 61.6,
+          "bestScore": 26.9,
+          "bestWeek": 5,
+          "player": "I. Likely",
+          "displayedAverage": 20.53,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 61.52,
+          "bestScore": 24.54,
+          "bestWeek": 12,
+          "player": "C. Stroud",
+          "displayedAverage": 20.51,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 44.3,
+          "bestScore": 25.7,
+          "bestWeek": 10,
+          "player": "C. Skattebo",
+          "displayedAverage": 22.15,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 41.6,
+          "bestScore": 21.7,
+          "bestWeek": 3,
+          "player": "G. Wilson",
+          "displayedAverage": 20.8,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 21.7,
+          "bestScore": 21.7,
+          "bestWeek": 1,
+          "player": "D. Goedert",
+          "displayedAverage": 21.7,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 18.0,
+          "bestScore": 18.0,
+          "bestWeek": 11,
+          "player": "HOU D/ST",
+          "displayedAverage": 18.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 16.5,
+          "bestScore": 16.5,
+          "bestWeek": 2,
+          "player": "O. Hampton",
+          "displayedAverage": 16.5,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 15.0,
+          "bestScore": 15.0,
+          "bestWeek": 9,
+          "player": "J. Bates",
+          "displayedAverage": 15.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 14.0,
+          "bestScore": 14.0,
+          "bestWeek": 4,
+          "player": "C. Little",
+          "displayedAverage": 14.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        }
+      ]
+    },
+    {
+      "team": "Space Cadets",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Cook III",
+        "appearances": 10,
+        "mostFrequentWeeklyNumberOne": "J. Cook III",
+        "numberOneWeeks": 4,
+        "highestDisplayedScorer": "T. Higgins",
+        "bestScore": 32.5,
+        "bestWeek": 8,
+        "uniquePerformers": 12,
+        "top3Concentration": 0.5278
+      },
+      "fingerprints": [
+        {
+          "appearances": 10,
+          "numberOneAppearances": 4,
+          "displayedPoints": 190.9,
+          "bestScore": 22.8,
+          "bestWeek": 6,
+          "player": "J. Cook III",
+          "displayedAverage": 19.09,
+          "shareOfTeamTop3Slots": 0.2778,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 1,
+          "displayedPoints": 83.0,
+          "bestScore": 23.9,
+          "bestWeek": 3,
+          "player": "D. London",
+          "displayedAverage": 16.6,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 4,
+          "displayedPoints": 95.2,
+          "bestScore": 32.5,
+          "bestWeek": 8,
+          "player": "T. Higgins",
+          "displayedAverage": 23.8,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 79.08,
+          "bestScore": 24.96,
+          "bestWeek": 1,
+          "player": "L. Jackson",
+          "displayedAverage": 19.77,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 61.0,
+          "bestScore": 26.0,
+          "bestWeek": 12,
+          "player": "PIT D/ST",
+          "displayedAverage": 20.33,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 1,
+          "displayedPoints": 41.24,
+          "bestScore": 26.96,
+          "bestWeek": 6,
+          "player": "T. Shough",
+          "displayedAverage": 20.62,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 29.2,
+          "bestScore": 14.8,
+          "bestWeek": 6,
+          "player": "D. Metcalf",
+          "displayedAverage": 14.6,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 26.7,
+          "bestScore": 17.9,
+          "bestWeek": 5,
+          "player": "T. Warren",
+          "displayedAverage": 13.35,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 18.0,
+          "bestScore": 18.0,
+          "bestWeek": 7,
+          "player": "E. Wilson",
+          "displayedAverage": 18.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 16.0,
+          "bestScore": 16.0,
+          "bestWeek": 2,
+          "player": "B. Aubrey",
+          "displayedAverage": 16.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 15.0,
+          "bestScore": 15.0,
+          "bestWeek": 9,
+          "player": "BUF D/ST",
+          "displayedAverage": 15.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 11.7,
+          "bestScore": 11.7,
+          "bestWeek": 11,
+          "player": "S. Perine",
+          "displayedAverage": 11.7,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        }
+      ]
+    },
+    {
+      "team": "Sullco MethMouths",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Williams",
+        "appearances": 8,
+        "mostFrequentWeeklyNumberOne": "J. Williams",
+        "numberOneWeeks": 4,
+        "highestDisplayedScorer": "D. Maye",
+        "bestScore": 39.46,
+        "bestWeek": 5,
+        "uniquePerformers": 14,
+        "top3Concentration": 0.5
+      },
+      "fingerprints": [
+        {
+          "appearances": 8,
+          "numberOneAppearances": 4,
+          "displayedPoints": 176.1,
+          "bestScore": 31.8,
+          "bestWeek": 12,
+          "player": "J. Williams",
+          "displayedAverage": 22.01,
+          "shareOfTeamTop3Slots": 0.2222,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 4,
+          "displayedPoints": 131.42,
+          "bestScore": 39.46,
+          "bestWeek": 5,
+          "player": "D. Maye",
+          "displayedAverage": 26.28,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 1,
+          "displayedPoints": 110.3,
+          "bestScore": 34.8,
+          "bestWeek": 1,
+          "player": "D. Henry",
+          "displayedAverage": 22.06,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 2,
+          "displayedPoints": 97.9,
+          "bestScore": 30.7,
+          "bestWeek": 2,
+          "player": "A. St. Brown",
+          "displayedAverage": 24.48,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 101.58,
+          "bestScore": 31.28,
+          "bestWeek": 3,
+          "player": "B. Purdy",
+          "displayedAverage": 25.39,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 33.0,
+          "bestScore": 17.0,
+          "bestWeek": 9,
+          "player": "K. Fairbairn",
+          "displayedAverage": 16.5,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 23.7,
+          "bestScore": 23.7,
+          "bestWeek": 12,
+          "player": "R. Odunze",
+          "displayedAverage": 23.7,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 21.0,
+          "bestScore": 21.0,
+          "bestWeek": 8,
+          "player": "JAX D/ST",
+          "displayedAverage": 21.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 20.0,
+          "bestScore": 20.0,
+          "bestWeek": 12,
+          "player": "WSH D/ST",
+          "displayedAverage": 20.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 19.0,
+          "bestScore": 19.0,
+          "bestWeek": 2,
+          "player": "D. Kincaid",
+          "displayedAverage": 19.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 18.0,
+          "bestScore": 18.0,
+          "bestWeek": 5,
+          "player": "NYJ D/ST",
+          "displayedAverage": 18.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 15.6,
+          "bestScore": 15.6,
+          "bestWeek": 8,
+          "player": "M. Gesicki",
+          "displayedAverage": 15.6,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 12.1,
+          "bestScore": 12.1,
+          "bestWeek": 6,
+          "player": "J. Dobbins",
+          "displayedAverage": 12.1,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 13
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 8.6,
+          "bestScore": 8.6,
+          "bestWeek": 10,
+          "player": "K. Allen",
+          "displayedAverage": 8.6,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 14
+        }
+      ]
+    },
+    {
+      "team": "THE Barton Spartans",
+      "summary": {
+        "mostFrequentTop3Performer": "C. McCaffrey",
+        "appearances": 9,
+        "mostFrequentWeeklyNumberOne": "C. McCaffrey",
+        "numberOneWeeks": 5,
+        "highestDisplayedScorer": "C. McCaffrey",
+        "bestScore": 44.3,
+        "bestWeek": 10,
+        "uniquePerformers": 11,
+        "top3Concentration": 0.5278
+      },
+      "fingerprints": [
+        {
+          "appearances": 9,
+          "numberOneAppearances": 5,
+          "displayedPoints": 193.8,
+          "bestScore": 44.3,
+          "bestWeek": 10,
+          "player": "C. McCaffrey",
+          "displayedAverage": 21.53,
+          "shareOfTeamTop3Slots": 0.25,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 6,
+          "numberOneAppearances": 3,
+          "displayedPoints": 121.4,
+          "bestScore": 32.26,
+          "bestWeek": 5,
+          "player": "J. Daniels",
+          "displayedAverage": 20.23,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 0,
+          "displayedPoints": 74.38,
+          "bestScore": 24.96,
+          "bestWeek": 11,
+          "player": "P. Mahomes",
+          "displayedAverage": 18.59,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 60.9,
+          "bestScore": 32.9,
+          "bestWeek": 11,
+          "player": "J. Coleman",
+          "displayedAverage": 20.3,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 57.4,
+          "bestScore": 27.5,
+          "bestWeek": 12,
+          "player": "B. Corum",
+          "displayedAverage": 19.13,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 52.2,
+          "bestScore": 22.4,
+          "bestWeek": 11,
+          "player": "T. Kelce",
+          "displayedAverage": 17.4,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 75.2,
+          "bestScore": 38.0,
+          "bestWeek": 10,
+          "player": "G. Pickens",
+          "displayedAverage": 25.07,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 0,
+          "displayedPoints": 31.4,
+          "bestScore": 19.4,
+          "bestWeek": 3,
+          "player": "J. Love",
+          "displayedAverage": 15.7,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 38.2,
+          "bestScore": 38.2,
+          "bestWeek": 4,
+          "player": "T. McMillan",
+          "displayedAverage": 38.2,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 23.0,
+          "bestScore": 23.0,
+          "bestWeek": 5,
+          "player": "J. Myers",
+          "displayedAverage": 23.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 14.0,
+          "bestScore": 14.0,
+          "bestWeek": 6,
+          "player": "KC D/ST",
+          "displayedAverage": 14.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        }
+      ]
+    },
+    {
+      "team": "Turbulent Ticklesh!ts",
+      "summary": {
+        "mostFrequentTop3Performer": "J. Allen",
+        "appearances": 7,
+        "mostFrequentWeeklyNumberOne": "J. Allen",
+        "numberOneWeeks": 3,
+        "highestDisplayedScorer": "J. Allen",
+        "bestScore": 40.82,
+        "bestWeek": 2,
+        "uniquePerformers": 10,
+        "top3Concentration": 0.5556
+      },
+      "fingerprints": [
+        {
+          "appearances": 7,
+          "numberOneAppearances": 3,
+          "displayedPoints": 187.04,
+          "bestScore": 40.82,
+          "bestWeek": 2,
+          "player": "J. Allen",
+          "displayedAverage": 26.72,
+          "shareOfTeamTop3Slots": 0.1944,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 7,
+          "numberOneAppearances": 2,
+          "displayedPoints": 173.0,
+          "bestScore": 34.3,
+          "bestWeek": 9,
+          "player": "K. Walker III",
+          "displayedAverage": 24.71,
+          "shareOfTeamTop3Slots": 0.1944,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 6,
+          "numberOneAppearances": 0,
+          "displayedPoints": 104.9,
+          "bestScore": 27.3,
+          "bestWeek": 4,
+          "player": "N. Collins",
+          "displayedAverage": 17.48,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 1,
+          "displayedPoints": 98.7,
+          "bestScore": 31.7,
+          "bestWeek": 4,
+          "player": "K. Williams",
+          "displayedAverage": 19.74,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 3,
+          "displayedPoints": 72.0,
+          "bestScore": 32.1,
+          "bestWeek": 10,
+          "player": "E. Johnson",
+          "displayedAverage": 24.0,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 1,
+          "displayedPoints": 62.2,
+          "bestScore": 28.9,
+          "bestWeek": 8,
+          "player": "B. Tuten",
+          "displayedAverage": 20.73,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 2,
+          "numberOneAppearances": 1,
+          "displayedPoints": 39.0,
+          "bestScore": 20.6,
+          "bestWeek": 3,
+          "player": "H. Fannin Jr.",
+          "displayedAverage": 19.5,
+          "shareOfTeamTop3Slots": 0.0556,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 23.48,
+          "bestScore": 23.48,
+          "bestWeek": 7,
+          "player": "G. Smith",
+          "displayedAverage": 23.48,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 20.0,
+          "bestScore": 20.0,
+          "bestWeek": 2,
+          "player": "NE D/ST",
+          "displayedAverage": 20.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 13.0,
+          "bestScore": 13.0,
+          "bestWeek": 11,
+          "player": "C. Boswell",
+          "displayedAverage": 13.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        }
+      ]
+    },
+    {
+      "team": "Your Mom",
+      "summary": {
+        "mostFrequentTop3Performer": "D. Swift",
+        "appearances": 6,
+        "mostFrequentWeeklyNumberOne": "D. Swift",
+        "numberOneWeeks": 4,
+        "highestDisplayedScorer": "J. Love",
+        "bestScore": 36.18,
+        "bestWeek": 9,
+        "uniquePerformers": 17,
+        "top3Concentration": 0.4167
+      },
+      "fingerprints": [
+        {
+          "appearances": 6,
+          "numberOneAppearances": 4,
+          "displayedPoints": 116.3,
+          "bestScore": 31.9,
+          "bestWeek": 1,
+          "player": "D. Swift",
+          "displayedAverage": 19.38,
+          "shareOfTeamTop3Slots": 0.1667,
+          "fingerprintRank": 1
+        },
+        {
+          "appearances": 5,
+          "numberOneAppearances": 2,
+          "displayedPoints": 105.7,
+          "bestScore": 36.18,
+          "bestWeek": 9,
+          "player": "J. Love",
+          "displayedAverage": 21.14,
+          "shareOfTeamTop3Slots": 0.1389,
+          "fingerprintRank": 2
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 2,
+          "displayedPoints": 62.1,
+          "bestScore": 17.0,
+          "bestWeek": 4,
+          "player": "O. Gordon II",
+          "displayedAverage": 15.53,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 3
+        },
+        {
+          "appearances": 4,
+          "numberOneAppearances": 1,
+          "displayedPoints": 87.8,
+          "bestScore": 33.8,
+          "bestWeek": 5,
+          "player": "J. Warren",
+          "displayedAverage": 21.95,
+          "shareOfTeamTop3Slots": 0.1111,
+          "fingerprintRank": 4
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 2,
+          "displayedPoints": 75.2,
+          "bestScore": 27.32,
+          "bestWeek": 5,
+          "player": "M. Stafford",
+          "displayedAverage": 25.07,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 5
+        },
+        {
+          "appearances": 3,
+          "numberOneAppearances": 0,
+          "displayedPoints": 54.9,
+          "bestScore": 27.2,
+          "bestWeek": 1,
+          "player": "J. Jefferson",
+          "displayedAverage": 18.3,
+          "shareOfTeamTop3Slots": 0.0833,
+          "fingerprintRank": 6
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 1,
+          "displayedPoints": 22.22,
+          "bestScore": 22.22,
+          "bestWeek": 11,
+          "player": "C. Ward",
+          "displayedAverage": 22.22,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 7
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 20.2,
+          "bestScore": 20.2,
+          "bestWeek": 6,
+          "player": "G. Bernard",
+          "displayedAverage": 20.2,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 8
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 20.2,
+          "bestScore": 20.2,
+          "bestWeek": 8,
+          "player": "J. Jacobs",
+          "displayedAverage": 20.2,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 9
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 17.3,
+          "bestScore": 17.3,
+          "bestWeek": 11,
+          "player": "J. Williams",
+          "displayedAverage": 17.3,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 10
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 16.0,
+          "bestScore": 16.0,
+          "bestWeek": 2,
+          "player": "H. Butker",
+          "displayedAverage": 16.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 11
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 16.0,
+          "bestScore": 16.0,
+          "bestWeek": 4,
+          "player": "NYG D/ST",
+          "displayedAverage": 16.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 12
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 13.0,
+          "bestScore": 13.0,
+          "bestWeek": 12,
+          "player": "M. Gay",
+          "displayedAverage": 13.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 13
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 10.8,
+          "bestScore": 10.8,
+          "bestWeek": 2,
+          "player": "D. Achane",
+          "displayedAverage": 10.8,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 14
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 8.8,
+          "bestScore": 8.8,
+          "bestWeek": 1,
+          "player": "E. Egbuka",
+          "displayedAverage": 8.8,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 15
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 8.0,
+          "bestScore": 8.0,
+          "bestWeek": 9,
+          "player": "CLE D/ST",
+          "displayedAverage": 8.0,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 16
+        },
+        {
+          "appearances": 1,
+          "numberOneAppearances": 0,
+          "displayedPoints": 7.4,
+          "bestScore": 7.4,
+          "bestWeek": 9,
+          "player": "C. Loveland",
+          "displayedAverage": 7.4,
+          "shareOfTeamTop3Slots": 0.0278,
+          "fingerprintRank": 17
+        }
+      ]
+    }
+  ],
+  "leagueLeaders": [
+    {
+      "appearances": 10,
+      "numberOneAppearances": 6,
+      "displayedPoints": 252.2,
+      "bestScore": 39.48,
+      "bestWeek": 8,
+      "player": "J. Burrow",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 25.22,
+      "rank": 1
+    },
+    {
+      "appearances": 10,
+      "numberOneAppearances": 4,
+      "displayedPoints": 190.9,
+      "bestScore": 22.8,
+      "bestWeek": 6,
+      "player": "J. Cook III",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 19.09,
+      "rank": 2
+    },
+    {
+      "appearances": 9,
+      "numberOneAppearances": 8,
+      "displayedPoints": 275.3,
+      "bestScore": 45.7,
+      "bestWeek": 12,
+      "player": "J. Gibbs",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 30.59,
+      "rank": 3
+    },
+    {
+      "appearances": 9,
+      "numberOneAppearances": 5,
+      "displayedPoints": 193.8,
+      "bestScore": 44.3,
+      "bestWeek": 10,
+      "player": "C. McCaffrey",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 21.53,
+      "rank": 4
+    },
+    {
+      "appearances": 9,
+      "numberOneAppearances": 4,
+      "displayedPoints": 228.26,
+      "bestScore": 38.0,
+      "bestWeek": 2,
+      "player": "J. Smith-Njigba",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 25.36,
+      "rank": 5
+    },
+    {
+      "appearances": 9,
+      "numberOneAppearances": 4,
+      "displayedPoints": 193.4,
+      "bestScore": 31.8,
+      "bestWeek": 12,
+      "player": "J. Williams",
+      "teams": [
+        "Sullco MethMouths",
+        "Your Mom"
+      ],
+      "displayedAverage": 21.49,
+      "rank": 6
+    },
+    {
+      "appearances": 8,
+      "numberOneAppearances": 5,
+      "displayedPoints": 173.18,
+      "bestScore": 29.78,
+      "bestWeek": 2,
+      "player": "J. Goff",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 21.65,
+      "rank": 7
+    },
+    {
+      "appearances": 8,
+      "numberOneAppearances": 2,
+      "displayedPoints": 175.5,
+      "bestScore": 30.5,
+      "bestWeek": 5,
+      "player": "B. Irving",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 21.94,
+      "rank": 8
+    },
+    {
+      "appearances": 7,
+      "numberOneAppearances": 3,
+      "displayedPoints": 187.04,
+      "bestScore": 40.82,
+      "bestWeek": 2,
+      "player": "J. Allen",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 26.72,
+      "rank": 9
+    },
+    {
+      "appearances": 7,
+      "numberOneAppearances": 3,
+      "displayedPoints": 162.4,
+      "bestScore": 32.8,
+      "bestWeek": 4,
+      "player": "C. Lamb",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 23.2,
+      "rank": 10
+    },
+    {
+      "appearances": 7,
+      "numberOneAppearances": 3,
+      "displayedPoints": 144.54,
+      "bestScore": 27.34,
+      "bestWeek": 6,
+      "player": "T. Lawrence",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 20.65,
+      "rank": 11
+    },
+    {
+      "appearances": 7,
+      "numberOneAppearances": 2,
+      "displayedPoints": 173.0,
+      "bestScore": 34.3,
+      "bestWeek": 9,
+      "player": "K. Walker III",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 24.71,
+      "rank": 12
+    },
+    {
+      "appearances": 7,
+      "numberOneAppearances": 2,
+      "displayedPoints": 168.2,
+      "bestScore": 34.3,
+      "bestWeek": 3,
+      "player": "B. Robinson",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 24.03,
+      "rank": 13
+    },
+    {
+      "appearances": 7,
+      "numberOneAppearances": 2,
+      "displayedPoints": 137.1,
+      "bestScore": 36.18,
+      "bestWeek": 9,
+      "player": "J. Love",
+      "teams": [
+        "THE Barton Spartans",
+        "Your Mom"
+      ],
+      "displayedAverage": 19.59,
+      "rank": 14
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 5,
+      "displayedPoints": 165.1,
+      "bestScore": 42.0,
+      "bestWeek": 12,
+      "player": "C. Hubbard",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 27.52,
+      "rank": 15
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 4,
+      "displayedPoints": 138.7,
+      "bestScore": 28.6,
+      "bestWeek": 10,
+      "player": "J. Chase",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 23.12,
+      "rank": 16
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 4,
+      "displayedPoints": 116.3,
+      "bestScore": 31.9,
+      "bestWeek": 1,
+      "player": "D. Swift",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 19.38,
+      "rank": 17
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 3,
+      "displayedPoints": 121.4,
+      "bestScore": 32.26,
+      "bestWeek": 5,
+      "player": "J. Daniels",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 20.23,
+      "rank": 18
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 1,
+      "displayedPoints": 120.5,
+      "bestScore": 29.76,
+      "bestWeek": 2,
+      "player": "D. Prescott",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 20.08,
+      "rank": 19
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 0,
+      "displayedPoints": 104.9,
+      "bestScore": 27.3,
+      "bestWeek": 4,
+      "player": "N. Collins",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 17.48,
+      "rank": 20
+    },
+    {
+      "appearances": 6,
+      "numberOneAppearances": 0,
+      "displayedPoints": 100.6,
+      "bestScore": 22.1,
+      "bestWeek": 7,
+      "player": "T. McBride",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 16.77,
+      "rank": 21
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 4,
+      "displayedPoints": 131.42,
+      "bestScore": 39.46,
+      "bestWeek": 5,
+      "player": "D. Maye",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 26.28,
+      "rank": 22
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 3,
+      "displayedPoints": 124.5,
+      "bestScore": 31.4,
+      "bestWeek": 12,
+      "player": "J. Taylor",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 24.9,
+      "rank": 23
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 3,
+      "displayedPoints": 102.7,
+      "bestScore": 24.7,
+      "bestWeek": 8,
+      "player": "B. Bowers",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 20.54,
+      "rank": 24
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 2,
+      "displayedPoints": 117.7,
+      "bestScore": 29.2,
+      "bestWeek": 5,
+      "player": "P. Nacua",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 23.54,
+      "rank": 25
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 2,
+      "displayedPoints": 101.4,
+      "bestScore": 23.7,
+      "bestWeek": 7,
+      "player": "Z. Flowers",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 20.28,
+      "rank": 26
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 1,
+      "displayedPoints": 113.0,
+      "bestScore": 37.26,
+      "bestWeek": 1,
+      "player": "C. Williams",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 22.6,
+      "rank": 27
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 1,
+      "displayedPoints": 110.3,
+      "bestScore": 34.8,
+      "bestWeek": 1,
+      "player": "D. Henry",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 22.06,
+      "rank": 28
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 1,
+      "displayedPoints": 98.7,
+      "bestScore": 31.7,
+      "bestWeek": 4,
+      "player": "K. Williams",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 19.74,
+      "rank": 29
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 1,
+      "displayedPoints": 96.5,
+      "bestScore": 27.4,
+      "bestWeek": 5,
+      "player": "P. Washington",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 19.3,
+      "rank": 30
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 1,
+      "displayedPoints": 83.0,
+      "bestScore": 23.9,
+      "bestWeek": 3,
+      "player": "D. London",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 16.6,
+      "rank": 31
+    },
+    {
+      "appearances": 5,
+      "numberOneAppearances": 0,
+      "displayedPoints": 88.1,
+      "bestScore": 23.2,
+      "bestWeek": 1,
+      "player": "C. Olave",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 17.62,
+      "rank": 32
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 4,
+      "displayedPoints": 95.2,
+      "bestScore": 32.5,
+      "bestWeek": 8,
+      "player": "T. Higgins",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 23.8,
+      "rank": 33
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 2,
+      "displayedPoints": 97.9,
+      "bestScore": 30.7,
+      "bestWeek": 2,
+      "player": "A. St. Brown",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 24.48,
+      "rank": 34
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 2,
+      "displayedPoints": 89.7,
+      "bestScore": 35.0,
+      "bestWeek": 7,
+      "player": "T. Pollard",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 22.43,
+      "rank": 35
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 2,
+      "displayedPoints": 81.5,
+      "bestScore": 27.4,
+      "bestWeek": 9,
+      "player": "M. Golden",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 20.38,
+      "rank": 36
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 2,
+      "displayedPoints": 77.3,
+      "bestScore": 29.7,
+      "bestWeek": 1,
+      "player": "A. Jeanty",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 19.32,
+      "rank": 37
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 2,
+      "displayedPoints": 62.1,
+      "bestScore": 17.0,
+      "bestWeek": 4,
+      "player": "O. Gordon II",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 15.53,
+      "rank": 38
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 101.58,
+      "bestScore": 31.28,
+      "bestWeek": 3,
+      "player": "B. Purdy",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 25.39,
+      "rank": 39
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 87.8,
+      "bestScore": 33.8,
+      "bestWeek": 5,
+      "player": "J. Warren",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 21.95,
+      "rank": 40
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 86.2,
+      "bestScore": 40.0,
+      "bestWeek": 12,
+      "player": "R. Stevenson",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 21.55,
+      "rank": 41
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 81.8,
+      "bestScore": 21.46,
+      "bestWeek": 4,
+      "player": "B. Young",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 20.45,
+      "rank": 42
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 81.3,
+      "bestScore": 23.6,
+      "bestWeek": 5,
+      "player": "M. Nabers",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 20.32,
+      "rank": 43
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 79.08,
+      "bestScore": 24.96,
+      "bestWeek": 1,
+      "player": "L. Jackson",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 19.77,
+      "rank": 44
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 1,
+      "displayedPoints": 72.3,
+      "bestScore": 26.6,
+      "bestWeek": 9,
+      "player": "C. Watson",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 18.07,
+      "rank": 45
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 0,
+      "displayedPoints": 74.38,
+      "bestScore": 24.96,
+      "bestWeek": 11,
+      "player": "P. Mahomes",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 18.59,
+      "rank": 46
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 0,
+      "displayedPoints": 68.2,
+      "bestScore": 22.3,
+      "bestWeek": 8,
+      "player": "B. Allen",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 17.05,
+      "rank": 47
+    },
+    {
+      "appearances": 4,
+      "numberOneAppearances": 0,
+      "displayedPoints": 63.0,
+      "bestScore": 17.0,
+      "bestWeek": 3,
+      "player": "S. Shrader",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 15.75,
+      "rank": 48
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 3,
+      "displayedPoints": 77.2,
+      "bestScore": 37.5,
+      "bestWeek": 12,
+      "player": "D. Smith",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 25.73,
+      "rank": 49
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 3,
+      "displayedPoints": 72.0,
+      "bestScore": 32.1,
+      "bestWeek": 10,
+      "player": "E. Johnson",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 24.0,
+      "rank": 50
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 2,
+      "displayedPoints": 75.2,
+      "bestScore": 27.32,
+      "bestWeek": 5,
+      "player": "M. Stafford",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 25.07,
+      "rank": 51
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 2,
+      "displayedPoints": 72.3,
+      "bestScore": 35.5,
+      "bestWeek": 2,
+      "player": "D. Adams",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 24.1,
+      "rank": 52
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 2,
+      "displayedPoints": 61.6,
+      "bestScore": 26.9,
+      "bestWeek": 5,
+      "player": "I. Likely",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 20.53,
+      "rank": 53
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 62.2,
+      "bestScore": 28.9,
+      "bestWeek": 8,
+      "player": "B. Tuten",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 20.73,
+      "rank": 54
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 61.0,
+      "bestScore": 26.0,
+      "bestWeek": 12,
+      "player": "PIT D/ST",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 20.33,
+      "rank": 55
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 60.9,
+      "bestScore": 32.9,
+      "bestWeek": 11,
+      "player": "J. Coleman",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 20.3,
+      "rank": 56
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 57.4,
+      "bestScore": 27.5,
+      "bestWeek": 12,
+      "player": "B. Corum",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 19.13,
+      "rank": 57
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 54.2,
+      "bestScore": 24.3,
+      "bestWeek": 10,
+      "player": "C. Brown",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 18.07,
+      "rank": 58
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 52.2,
+      "bestScore": 22.4,
+      "bestWeek": 11,
+      "player": "T. Kelce",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 17.4,
+      "rank": 59
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 1,
+      "displayedPoints": 50.0,
+      "bestScore": 17.0,
+      "bestWeek": 6,
+      "player": "T. Bass",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 16.67,
+      "rank": 60
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 75.2,
+      "bestScore": 38.0,
+      "bestWeek": 10,
+      "player": "G. Pickens",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 25.07,
+      "rank": 61
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 61.52,
+      "bestScore": 24.54,
+      "bestWeek": 12,
+      "player": "C. Stroud",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 20.51,
+      "rank": 62
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 55.5,
+      "bestScore": 23.2,
+      "bestWeek": 3,
+      "player": "G. Kittle",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 18.5,
+      "rank": 63
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 54.9,
+      "bestScore": 27.2,
+      "bestWeek": 1,
+      "player": "J. Jefferson",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 18.3,
+      "rank": 64
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 52.4,
+      "bestScore": 21.7,
+      "bestWeek": 7,
+      "player": "L. Burden III",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 17.47,
+      "rank": 65
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 51.1,
+      "bestScore": 19.1,
+      "bestWeek": 11,
+      "player": "D. Moore",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 17.03,
+      "rank": 66
+    },
+    {
+      "appearances": 3,
+      "numberOneAppearances": 0,
+      "displayedPoints": 47.0,
+      "bestScore": 19.0,
+      "bestWeek": 4,
+      "player": "W. Reichard",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 15.67,
+      "rank": 67
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 41.48,
+      "bestScore": 23.48,
+      "bestWeek": 7,
+      "player": "G. Smith",
+      "teams": [
+        "Eskimo Brothers",
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 20.74,
+      "rank": 68
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 41.3,
+      "bestScore": 27.4,
+      "bestWeek": 1,
+      "player": "D. Montgomery",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 20.65,
+      "rank": 69
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 41.24,
+      "bestScore": 26.96,
+      "bestWeek": 6,
+      "player": "T. Shough",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 20.62,
+      "rank": 70
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 41.12,
+      "bestScore": 22.6,
+      "bestWeek": 4,
+      "player": "K. Cousins",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 20.56,
+      "rank": 71
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 39.0,
+      "bestScore": 20.6,
+      "bestWeek": 3,
+      "player": "H. Fannin Jr.",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 19.5,
+      "rank": 72
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 37.5,
+      "bestScore": 22.9,
+      "bestWeek": 7,
+      "player": "Q. Judkins",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 18.75,
+      "rank": 73
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 36.3,
+      "bestScore": 18.8,
+      "bestWeek": 1,
+      "player": "B. Hall",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 18.15,
+      "rank": 74
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 1,
+      "displayedPoints": 31.64,
+      "bestScore": 16.02,
+      "bestWeek": 6,
+      "player": "A. Rodgers",
+      "teams": [
+        "California Un-Named Team",
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 15.82,
+      "rank": 75
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 44.3,
+      "bestScore": 25.7,
+      "bestWeek": 10,
+      "player": "C. Skattebo",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 22.15,
+      "rank": 76
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 41.6,
+      "bestScore": 21.7,
+      "bestWeek": 3,
+      "player": "G. Wilson",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 20.8,
+      "rank": 77
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 40.88,
+      "bestScore": 24.72,
+      "bestWeek": 1,
+      "player": "J. Hurts",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 20.44,
+      "rank": 78
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 39.8,
+      "bestScore": 24.4,
+      "bestWeek": 10,
+      "player": "D. Samuel Sr.",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 19.9,
+      "rank": 79
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 36.7,
+      "bestScore": 22.8,
+      "bestWeek": 5,
+      "player": "M. Evans",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 18.35,
+      "rank": 80
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 33.0,
+      "bestScore": 19.0,
+      "bestWeek": 10,
+      "player": "C. Little",
+      "teams": [
+        "Flint Tropics",
+        "Simpson Sith"
+      ],
+      "displayedAverage": 16.5,
+      "rank": 81
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 33.0,
+      "bestScore": 17.0,
+      "bestWeek": 9,
+      "player": "K. Fairbairn",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 16.5,
+      "rank": 82
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 31.2,
+      "bestScore": 17.8,
+      "bestWeek": 2,
+      "player": "J. Waddle",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 15.6,
+      "rank": 83
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 30.0,
+      "bestScore": 19.0,
+      "bestWeek": 1,
+      "player": "E. McPherson",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 15.0,
+      "rank": 84
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 30.0,
+      "bestScore": 16.0,
+      "bestWeek": 4,
+      "player": "NYG D/ST",
+      "teams": [
+        "Medford MountainMen",
+        "Your Mom"
+      ],
+      "displayedAverage": 15.0,
+      "rank": 85
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 29.2,
+      "bestScore": 14.8,
+      "bestWeek": 6,
+      "player": "D. Metcalf",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 14.6,
+      "rank": 86
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 28.8,
+      "bestScore": 14.9,
+      "bestWeek": 10,
+      "player": "A. Kamara",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 14.4,
+      "rank": 87
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 26.7,
+      "bestScore": 17.9,
+      "bestWeek": 5,
+      "player": "T. Warren",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 13.35,
+      "rank": 88
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 26.0,
+      "bestScore": 18.0,
+      "bestWeek": 5,
+      "player": "NYJ D/ST",
+      "teams": [
+        "California Un-Named Team",
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 13.0,
+      "rank": 89
+    },
+    {
+      "appearances": 2,
+      "numberOneAppearances": 0,
+      "displayedPoints": 26.0,
+      "bestScore": 14.0,
+      "bestWeek": 5,
+      "player": "T. Loop",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 13.0,
+      "rank": 90
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 38.2,
+      "bestScore": 38.2,
+      "bestWeek": 4,
+      "player": "T. McMillan",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 38.2,
+      "rank": 91
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 26.6,
+      "bestScore": 26.6,
+      "bestWeek": 1,
+      "player": "J. Dart",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 26.6,
+      "rank": 92
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 26.0,
+      "bestScore": 26.0,
+      "bestWeek": 7,
+      "player": "TB D/ST",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 26.0,
+      "rank": 93
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 24.78,
+      "bestScore": 24.78,
+      "bestWeek": 5,
+      "player": "J. Brissett",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 24.78,
+      "rank": 94
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 22.22,
+      "bestScore": 22.22,
+      "bestWeek": 11,
+      "player": "C. Ward",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 22.22,
+      "rank": 95
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 20.0,
+      "bestScore": 20.0,
+      "bestWeek": 2,
+      "player": "D. Schultz",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 20.0,
+      "rank": 96
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 1,
+      "displayedPoints": 18.8,
+      "bestScore": 18.8,
+      "bestWeek": 7,
+      "player": "T. Tucker",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 18.8,
+      "rank": 97
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 23.7,
+      "bestScore": 23.7,
+      "bestWeek": 12,
+      "player": "R. Odunze",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 23.7,
+      "rank": 98
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 23.0,
+      "bestScore": 23.0,
+      "bestWeek": 5,
+      "player": "J. Myers",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 23.0,
+      "rank": 99
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 21.8,
+      "bestScore": 21.8,
+      "bestWeek": 12,
+      "player": "C. Rodriguez Jr.",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 21.8,
+      "rank": 100
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 21.7,
+      "bestScore": 21.7,
+      "bestWeek": 1,
+      "player": "D. Goedert",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 21.7,
+      "rank": 101
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 21.0,
+      "bestScore": 21.0,
+      "bestWeek": 8,
+      "player": "JAX D/ST",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 21.0,
+      "rank": 102
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 20.42,
+      "bestScore": 20.42,
+      "bestWeek": 7,
+      "player": "M. Penix Jr.",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 20.42,
+      "rank": 103
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 20.2,
+      "bestScore": 20.2,
+      "bestWeek": 6,
+      "player": "G. Bernard",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 20.2,
+      "rank": 104
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 20.2,
+      "bestScore": 20.2,
+      "bestWeek": 8,
+      "player": "J. Jacobs",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 20.2,
+      "rank": 105
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 20.0,
+      "bestScore": 20.0,
+      "bestWeek": 2,
+      "player": "NE D/ST",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 20.0,
+      "rank": 106
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 20.0,
+      "bestScore": 20.0,
+      "bestWeek": 12,
+      "player": "WSH D/ST",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 20.0,
+      "rank": 107
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 19.0,
+      "bestScore": 19.0,
+      "bestWeek": 2,
+      "player": "D. Kincaid",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 19.0,
+      "rank": 108
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 19.0,
+      "bestScore": 19.0,
+      "bestWeek": 9,
+      "player": "SF D/ST",
+      "teams": [
+        "Flint Tropics"
+      ],
+      "displayedAverage": 19.0,
+      "rank": 109
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 18.3,
+      "bestScore": 18.3,
+      "bestWeek": 2,
+      "player": "R. Bateman",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 18.3,
+      "rank": 110
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 18.0,
+      "bestScore": 18.0,
+      "bestWeek": 11,
+      "player": "CHI D/ST",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 18.0,
+      "rank": 111
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 18.0,
+      "bestScore": 18.0,
+      "bestWeek": 7,
+      "player": "E. Wilson",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 18.0,
+      "rank": 112
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 18.0,
+      "bestScore": 18.0,
+      "bestWeek": 11,
+      "player": "HOU D/ST",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 18.0,
+      "rank": 113
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 17.3,
+      "bestScore": 17.3,
+      "bestWeek": 5,
+      "player": "S. LaPorta",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 17.3,
+      "rank": 114
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 16.5,
+      "bestScore": 16.5,
+      "bestWeek": 2,
+      "player": "O. Hampton",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 16.5,
+      "rank": 115
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 16.0,
+      "bestScore": 16.0,
+      "bestWeek": 2,
+      "player": "B. Aubrey",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 16.0,
+      "rank": 116
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 16.0,
+      "bestScore": 16.0,
+      "bestWeek": 2,
+      "player": "H. Butker",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 16.0,
+      "rank": 117
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 15.6,
+      "bestScore": 15.6,
+      "bestWeek": 8,
+      "player": "M. Gesicki",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 15.6,
+      "rank": 118
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 15.0,
+      "bestScore": 15.0,
+      "bestWeek": 9,
+      "player": "BUF D/ST",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 15.0,
+      "rank": 119
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 15.0,
+      "bestScore": 15.0,
+      "bestWeek": 9,
+      "player": "J. Bates",
+      "teams": [
+        "Simpson Sith"
+      ],
+      "displayedAverage": 15.0,
+      "rank": 120
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 14.0,
+      "bestScore": 14.0,
+      "bestWeek": 10,
+      "player": "IND D/ST",
+      "teams": [
+        "Eskimo Brothers"
+      ],
+      "displayedAverage": 14.0,
+      "rank": 121
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 14.0,
+      "bestScore": 14.0,
+      "bestWeek": 6,
+      "player": "KC D/ST",
+      "teams": [
+        "THE Barton Spartans"
+      ],
+      "displayedAverage": 14.0,
+      "rank": 122
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 13.8,
+      "bestScore": 13.8,
+      "bestWeek": 8,
+      "player": "T. Hockenson",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 13.8,
+      "rank": 123
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 13.5,
+      "bestScore": 13.5,
+      "bestWeek": 11,
+      "player": "S. Barkley",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 13.5,
+      "rank": 124
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 13.0,
+      "bestScore": 13.0,
+      "bestWeek": 11,
+      "player": "C. Boswell",
+      "teams": [
+        "Turbulent Ticklesh!ts"
+      ],
+      "displayedAverage": 13.0,
+      "rank": 125
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 13.0,
+      "bestScore": 13.0,
+      "bestWeek": 6,
+      "player": "D. Pierce",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 13.0,
+      "rank": 126
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 13.0,
+      "bestScore": 13.0,
+      "bestWeek": 12,
+      "player": "M. Gay",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 13.0,
+      "rank": 127
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 12.8,
+      "bestScore": 12.8,
+      "bestWeek": 9,
+      "player": "D. Boston",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 12.8,
+      "rank": 128
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 12.1,
+      "bestScore": 12.1,
+      "bestWeek": 6,
+      "player": "J. Dobbins",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 12.1,
+      "rank": 129
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 12.0,
+      "bestScore": 12.0,
+      "bestWeek": 10,
+      "player": "A. Jones Sr.",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 12.0,
+      "rank": 130
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 11.7,
+      "bestScore": 11.7,
+      "bestWeek": 11,
+      "player": "S. Perine",
+      "teams": [
+        "Space Cadets"
+      ],
+      "displayedAverage": 11.7,
+      "rank": 131
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 11.6,
+      "bestScore": 11.6,
+      "bestWeek": 8,
+      "player": "R. Dowdle",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 11.6,
+      "rank": 132
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 11.0,
+      "bestScore": 11.0,
+      "bestWeek": 12,
+      "player": "J. Sanders",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 11.0,
+      "rank": 133
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 11.0,
+      "bestScore": 11.0,
+      "bestWeek": 2,
+      "player": "X. Worthy",
+      "teams": [
+        "Off Boys"
+      ],
+      "displayedAverage": 11.0,
+      "rank": 134
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 10.8,
+      "bestScore": 10.8,
+      "bestWeek": 2,
+      "player": "D. Achane",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 10.8,
+      "rank": 135
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 10.0,
+      "bestScore": 10.0,
+      "bestWeek": 9,
+      "player": "DET D/ST",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 10.0,
+      "rank": 136
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 10.0,
+      "bestScore": 10.0,
+      "bestWeek": 4,
+      "player": "GB D/ST",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 10.0,
+      "rank": 137
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 9.1,
+      "bestScore": 9.1,
+      "bestWeek": 6,
+      "player": "W. Marks",
+      "teams": [
+        "California Un-Named Team"
+      ],
+      "displayedAverage": 9.1,
+      "rank": 138
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 9.0,
+      "bestScore": 9.0,
+      "bestWeek": 9,
+      "player": "W. Lutz",
+      "teams": [
+        "Redwood Murder"
+      ],
+      "displayedAverage": 9.0,
+      "rank": 139
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 8.9,
+      "bestScore": 8.9,
+      "bestWeek": 4,
+      "player": "J. Johnson",
+      "teams": [
+        "Medford MountainMen"
+      ],
+      "displayedAverage": 8.9,
+      "rank": 140
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 8.8,
+      "bestScore": 8.8,
+      "bestWeek": 1,
+      "player": "E. Egbuka",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 8.8,
+      "rank": 141
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 8.6,
+      "bestScore": 8.6,
+      "bestWeek": 10,
+      "player": "K. Allen",
+      "teams": [
+        "Sullco MethMouths"
+      ],
+      "displayedAverage": 8.6,
+      "rank": 142
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 8.0,
+      "bestScore": 8.0,
+      "bestWeek": 9,
+      "player": "CLE D/ST",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 8.0,
+      "rank": 143
+    },
+    {
+      "appearances": 1,
+      "numberOneAppearances": 0,
+      "displayedPoints": 7.4,
+      "bestScore": 7.4,
+      "bestWeek": 9,
+      "player": "C. Loveland",
+      "teams": [
+        "Your Mom"
+      ],
+      "displayedAverage": 7.4,
+      "rank": 144
+    }
+  ],
+  "weeklyRecords": [
+    {
+      "week": 1,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "D. Montgomery",
+      "points": 27.4
+    },
+    {
+      "week": 1,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "B. Robinson",
+      "points": 27.3
+    },
+    {
+      "week": 1,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "J. Burrow",
+      "points": 14.16
+    },
+    {
+      "week": 1,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "A. Jeanty",
+      "points": 29.7
+    },
+    {
+      "week": 1,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "Z. Flowers",
+      "points": 23.5
+    },
+    {
+      "week": 1,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "C. Olave",
+      "points": 23.2
+    },
+    {
+      "week": 1,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "C. Williams",
+      "points": 37.26
+    },
+    {
+      "week": 1,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "B. Irving",
+      "points": 16.8
+    },
+    {
+      "week": 1,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Brown",
+      "points": 16.3
+    },
+    {
+      "week": 1,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Dart",
+      "points": 26.6
+    },
+    {
+      "week": 1,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "B. Hall",
+      "points": 18.8
+    },
+    {
+      "week": 1,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "P. Washington",
+      "points": 16.8
+    },
+    {
+      "week": 1,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 31.1
+    },
+    {
+      "week": 1,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "J. Hurts",
+      "points": 24.72
+    },
+    {
+      "week": 1,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "M. Evans",
+      "points": 13.9
+    },
+    {
+      "week": 1,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Taylor",
+      "points": 23.6
+    },
+    {
+      "week": 1,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "T. McBride",
+      "points": 20.0
+    },
+    {
+      "week": 1,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "E. McPherson",
+      "points": 19.0
+    },
+    {
+      "week": 1,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "J. Smith-Njigba",
+      "points": 22.2
+    },
+    {
+      "week": 1,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "D. Goedert",
+      "points": 21.7
+    },
+    {
+      "week": 1,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "D. Prescott",
+      "points": 14.4
+    },
+    {
+      "week": 1,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "L. Jackson",
+      "points": 24.96
+    },
+    {
+      "week": 1,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "PIT D/ST",
+      "points": 19.0
+    },
+    {
+      "week": 1,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "T. Warren",
+      "points": 8.8
+    },
+    {
+      "week": 1,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "D. Henry",
+      "points": 34.8
+    },
+    {
+      "week": 1,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "A. St. Brown",
+      "points": 23.7
+    },
+    {
+      "week": 1,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "J. Williams",
+      "points": 21.7
+    },
+    {
+      "week": 1,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "J. Daniels",
+      "points": 17.66
+    },
+    {
+      "week": 1,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "J. Love",
+      "points": 12.0
+    },
+    {
+      "week": 1,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "C. McCaffrey",
+      "points": 11.3
+    },
+    {
+      "week": 1,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "J. Allen",
+      "points": 35.66
+    },
+    {
+      "week": 1,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Walker III",
+      "points": 32.6
+    },
+    {
+      "week": 1,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "N. Collins",
+      "points": 17.7
+    },
+    {
+      "week": 1,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "D. Swift",
+      "points": 31.9
+    },
+    {
+      "week": 1,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Jefferson",
+      "points": 27.2
+    },
+    {
+      "week": 1,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "E. Egbuka",
+      "points": 8.8
+    },
+    {
+      "week": 2,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "D. Smith",
+      "points": 22.7
+    },
+    {
+      "week": 2,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "J. Waddle",
+      "points": 17.8
+    },
+    {
+      "week": 2,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "J. Burrow",
+      "points": 16.18
+    },
+    {
+      "week": 2,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "D. Schultz",
+      "points": 20.0
+    },
+    {
+      "week": 2,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "C. Olave",
+      "points": 18.6
+    },
+    {
+      "week": 2,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "R. Bateman",
+      "points": 18.3
+    },
+    {
+      "week": 2,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "D. Adams",
+      "points": 35.5
+    },
+    {
+      "week": 2,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "C. Lamb",
+      "points": 31.3
+    },
+    {
+      "week": 2,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "B. Irving",
+      "points": 11.0
+    },
+    {
+      "week": 2,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Chase",
+      "points": 23.0
+    },
+    {
+      "week": 2,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "P. Washington",
+      "points": 13.3
+    },
+    {
+      "week": 2,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "C. Watson",
+      "points": 12.1
+    },
+    {
+      "week": 2,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 20.3
+    },
+    {
+      "week": 2,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "J. Hurts",
+      "points": 16.16
+    },
+    {
+      "week": 2,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "X. Worthy",
+      "points": 11.0
+    },
+    {
+      "week": 2,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "points": 29.78
+    },
+    {
+      "week": 2,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "J. Taylor",
+      "points": 27.2
+    },
+    {
+      "week": 2,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "T. McBride",
+      "points": 14.1
+    },
+    {
+      "week": 2,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "J. Smith-Njigba",
+      "points": 38.0
+    },
+    {
+      "week": 2,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "D. Prescott",
+      "points": 29.76
+    },
+    {
+      "week": 2,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "O. Hampton",
+      "points": 16.5
+    },
+    {
+      "week": 2,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "J. Cook III",
+      "points": 20.4
+    },
+    {
+      "week": 2,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "B. Aubrey",
+      "points": 16.0
+    },
+    {
+      "week": 2,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "L. Jackson",
+      "points": 14.8
+    },
+    {
+      "week": 2,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "A. St. Brown",
+      "points": 30.7
+    },
+    {
+      "week": 2,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "B. Purdy",
+      "points": 28.48
+    },
+    {
+      "week": 2,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "D. Kincaid",
+      "points": 19.0
+    },
+    {
+      "week": 2,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "T. Kelce",
+      "points": 20.6
+    },
+    {
+      "week": 2,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "C. McCaffrey",
+      "points": 20.6
+    },
+    {
+      "week": 2,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "J. Daniels",
+      "points": 14.74
+    },
+    {
+      "week": 2,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "J. Allen",
+      "points": 40.82
+    },
+    {
+      "week": 2,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Walker III",
+      "points": 20.8
+    },
+    {
+      "week": 2,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "NE D/ST",
+      "points": 20.0
+    },
+    {
+      "week": 2,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "M. Stafford",
+      "points": 26.98
+    },
+    {
+      "week": 2,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "H. Butker",
+      "points": 16.0
+    },
+    {
+      "week": 2,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "D. Achane",
+      "points": 10.8
+    },
+    {
+      "week": 3,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "B. Robinson",
+      "points": 34.3
+    },
+    {
+      "week": 3,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "J. Burrow",
+      "points": 22.58
+    },
+    {
+      "week": 3,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "D. Samuel Sr.",
+      "points": 15.4
+    },
+    {
+      "week": 3,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "B. Bowers",
+      "points": 22.6
+    },
+    {
+      "week": 3,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "C. Olave",
+      "points": 15.2
+    },
+    {
+      "week": 3,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "Z. Flowers",
+      "points": 12.9
+    },
+    {
+      "week": 3,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "D. Adams",
+      "points": 17.2
+    },
+    {
+      "week": 3,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "C. Lamb",
+      "points": 16.7
+    },
+    {
+      "week": 3,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "T. Loop",
+      "points": 12.0
+    },
+    {
+      "week": 3,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Chase",
+      "points": 20.3
+    },
+    {
+      "week": 3,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "T. Lawrence",
+      "points": 19.78
+    },
+    {
+      "week": 3,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "C. Watson",
+      "points": 19.1
+    },
+    {
+      "week": 3,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 37.9
+    },
+    {
+      "week": 3,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "G. Kittle",
+      "points": 23.2
+    },
+    {
+      "week": 3,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "S. Shrader",
+      "points": 17.0
+    },
+    {
+      "week": 3,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "points": 19.36
+    },
+    {
+      "week": 3,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "T. McBride",
+      "points": 12.0
+    },
+    {
+      "week": 3,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "E. McPherson",
+      "points": 11.0
+    },
+    {
+      "week": 3,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "J. Smith-Njigba",
+      "points": 30.36
+    },
+    {
+      "week": 3,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "G. Wilson",
+      "points": 21.7
+    },
+    {
+      "week": 3,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "D. Prescott",
+      "points": 18.94
+    },
+    {
+      "week": 3,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "D. London",
+      "points": 23.9
+    },
+    {
+      "week": 3,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "L. Jackson",
+      "points": 20.44
+    },
+    {
+      "week": 3,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "J. Cook III",
+      "points": 19.4
+    },
+    {
+      "week": 3,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "B. Purdy",
+      "points": 31.28
+    },
+    {
+      "week": 3,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "D. Henry",
+      "points": 21.4
+    },
+    {
+      "week": 3,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "J. Williams",
+      "points": 17.3
+    },
+    {
+      "week": 3,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "C. McCaffrey",
+      "points": 19.6
+    },
+    {
+      "week": 3,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "J. Love",
+      "points": 19.4
+    },
+    {
+      "week": 3,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "P. Mahomes",
+      "points": 15.94
+    },
+    {
+      "week": 3,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "H. Fannin Jr.",
+      "points": 20.6
+    },
+    {
+      "week": 3,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Walker III",
+      "points": 20.3
+    },
+    {
+      "week": 3,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "K. Williams",
+      "points": 18.8
+    },
+    {
+      "week": 3,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "M. Stafford",
+      "points": 20.9
+    },
+    {
+      "week": 3,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Warren",
+      "points": 19.1
+    },
+    {
+      "week": 3,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "D. Swift",
+      "points": 9.8
+    },
+    {
+      "week": 4,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "B. Robinson",
+      "points": 27.2
+    },
+    {
+      "week": 4,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "J. Burrow",
+      "points": 23.72
+    },
+    {
+      "week": 4,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "W. Reichard",
+      "points": 19.0
+    },
+    {
+      "week": 4,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "Z. Flowers",
+      "points": 21.8
+    },
+    {
+      "week": 4,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "B. Bowers",
+      "points": 17.6
+    },
+    {
+      "week": 4,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "R. Stevenson",
+      "points": 16.9
+    },
+    {
+      "week": 4,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "C. Lamb",
+      "points": 32.8
+    },
+    {
+      "week": 4,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "K. Cousins",
+      "points": 22.6
+    },
+    {
+      "week": 4,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Brown",
+      "points": 13.6
+    },
+    {
+      "week": 4,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "T. Lawrence",
+      "points": 13.08
+    },
+    {
+      "week": 4,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "GB D/ST",
+      "points": 10.0
+    },
+    {
+      "week": 4,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "J. Johnson",
+      "points": 8.9
+    },
+    {
+      "week": 4,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "P. Nacua",
+      "points": 23.2
+    },
+    {
+      "week": 4,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "B. Young",
+      "points": 21.46
+    },
+    {
+      "week": 4,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "S. Shrader",
+      "points": 16.0
+    },
+    {
+      "week": 4,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Taylor",
+      "points": 22.2
+    },
+    {
+      "week": 4,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "J. Goff",
+      "points": 20.48
+    },
+    {
+      "week": 4,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "M. Nabers",
+      "points": 20.2
+    },
+    {
+      "week": 4,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "C. Hubbard",
+      "points": 25.4
+    },
+    {
+      "week": 4,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "D. Prescott",
+      "points": 18.1
+    },
+    {
+      "week": 4,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "C. Little",
+      "points": 14.0
+    },
+    {
+      "week": 4,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "T. Higgins",
+      "points": 21.2
+    },
+    {
+      "week": 4,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "L. Jackson",
+      "points": 18.88
+    },
+    {
+      "week": 4,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "J. Cook III",
+      "points": 15.3
+    },
+    {
+      "week": 4,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "J. Williams",
+      "points": 28.8
+    },
+    {
+      "week": 4,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "B. Purdy",
+      "points": 19.62
+    },
+    {
+      "week": 4,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "K. Fairbairn",
+      "points": 16.0
+    },
+    {
+      "week": 4,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "T. McMillan",
+      "points": 38.2
+    },
+    {
+      "week": 4,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "P. Mahomes",
+      "points": 17.0
+    },
+    {
+      "week": 4,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "C. McCaffrey",
+      "points": 14.5
+    },
+    {
+      "week": 4,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "K. Williams",
+      "points": 31.7
+    },
+    {
+      "week": 4,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Walker III",
+      "points": 30.4
+    },
+    {
+      "week": 4,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "N. Collins",
+      "points": 27.3
+    },
+    {
+      "week": 4,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "O. Gordon II",
+      "points": 17.0
+    },
+    {
+      "week": 4,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "NYG D/ST",
+      "points": 16.0
+    },
+    {
+      "week": 4,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "J. Warren",
+      "points": 14.1
+    },
+    {
+      "week": 5,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "J. Burrow",
+      "points": 24.6
+    },
+    {
+      "week": 5,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "S. LaPorta",
+      "points": 17.3
+    },
+    {
+      "week": 5,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "W. Reichard",
+      "points": 16.0
+    },
+    {
+      "week": 5,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "J. Brissett",
+      "points": 24.78
+    },
+    {
+      "week": 5,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "B. Bowers",
+      "points": 19.0
+    },
+    {
+      "week": 5,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "R. Stevenson",
+      "points": 16.0
+    },
+    {
+      "week": 5,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "B. Irving",
+      "points": 30.5
+    },
+    {
+      "week": 5,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "D. Adams",
+      "points": 19.6
+    },
+    {
+      "week": 5,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "T. Loop",
+      "points": 14.0
+    },
+    {
+      "week": 5,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "P. Washington",
+      "points": 27.4
+    },
+    {
+      "week": 5,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "T. Lawrence",
+      "points": 21.74
+    },
+    {
+      "week": 5,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "B. Allen",
+      "points": 18.1
+    },
+    {
+      "week": 5,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 35.2
+    },
+    {
+      "week": 5,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "P. Nacua",
+      "points": 29.2
+    },
+    {
+      "week": 5,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "M. Evans",
+      "points": 22.8
+    },
+    {
+      "week": 5,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "points": 28.94
+    },
+    {
+      "week": 5,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "M. Nabers",
+      "points": 23.6
+    },
+    {
+      "week": 5,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "M. Golden",
+      "points": 17.3
+    },
+    {
+      "week": 5,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "I. Likely",
+      "points": 26.9
+    },
+    {
+      "week": 5,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "J. Smith-Njigba",
+      "points": 20.3
+    },
+    {
+      "week": 5,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "G. Wilson",
+      "points": 19.9
+    },
+    {
+      "week": 5,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "J. Cook III",
+      "points": 22.3
+    },
+    {
+      "week": 5,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "T. Warren",
+      "points": 17.9
+    },
+    {
+      "week": 5,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "D. London",
+      "points": 15.3
+    },
+    {
+      "week": 5,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "D. Maye",
+      "points": 39.46
+    },
+    {
+      "week": 5,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "D. Henry",
+      "points": 20.5
+    },
+    {
+      "week": 5,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "NYJ D/ST",
+      "points": 18.0
+    },
+    {
+      "week": 5,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "J. Daniels",
+      "points": 32.26
+    },
+    {
+      "week": 5,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "G. Pickens",
+      "points": 23.5
+    },
+    {
+      "week": 5,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "J. Myers",
+      "points": 23.0
+    },
+    {
+      "week": 5,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "J. Allen",
+      "points": 30.5
+    },
+    {
+      "week": 5,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Williams",
+      "points": 16.6
+    },
+    {
+      "week": 5,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "B. Tuten",
+      "points": 10.6
+    },
+    {
+      "week": 5,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "J. Warren",
+      "points": 33.8
+    },
+    {
+      "week": 5,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "M. Stafford",
+      "points": 27.32
+    },
+    {
+      "week": 5,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "J. Jefferson",
+      "points": 15.8
+    },
+    {
+      "week": 6,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "D. Smith",
+      "points": 17.0
+    },
+    {
+      "week": 6,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "A. Rodgers",
+      "points": 16.02
+    },
+    {
+      "week": 6,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "W. Marks",
+      "points": 9.1
+    },
+    {
+      "week": 6,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "T. Bass",
+      "points": 17.0
+    },
+    {
+      "week": 6,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "A. Jeanty",
+      "points": 13.8
+    },
+    {
+      "week": 6,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "L. Burden III",
+      "points": 13.5
+    },
+    {
+      "week": 6,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "K. Cousins",
+      "points": 18.52
+    },
+    {
+      "week": 6,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "C. Lamb",
+      "points": 11.5
+    },
+    {
+      "week": 6,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "T. Pollard",
+      "points": 7.6
+    },
+    {
+      "week": 6,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "T. Lawrence",
+      "points": 27.34
+    },
+    {
+      "week": 6,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "D. Pierce",
+      "points": 13.0
+    },
+    {
+      "week": 6,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "B. Allen",
+      "points": 11.4
+    },
+    {
+      "week": 6,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "B. Young",
+      "points": 19.84
+    },
+    {
+      "week": 6,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "G. Kittle",
+      "points": 15.4
+    },
+    {
+      "week": 6,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "A. Kamara",
+      "points": 13.9
+    },
+    {
+      "week": 6,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "M. Nabers",
+      "points": 22.5
+    },
+    {
+      "week": 6,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "J. Taylor",
+      "points": 20.1
+    },
+    {
+      "week": 6,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "M. Golden",
+      "points": 19.4
+    },
+    {
+      "week": 6,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "I. Likely",
+      "points": 20.9
+    },
+    {
+      "week": 6,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "J. Smith-Njigba",
+      "points": 19.4
+    },
+    {
+      "week": 6,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "C. Hubbard",
+      "points": 18.6
+    },
+    {
+      "week": 6,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "T. Shough",
+      "points": 26.96
+    },
+    {
+      "week": 6,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "J. Cook III",
+      "points": 22.8
+    },
+    {
+      "week": 6,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "D. Metcalf",
+      "points": 14.8
+    },
+    {
+      "week": 6,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "D. Maye",
+      "points": 23.8
+    },
+    {
+      "week": 6,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "J. Dobbins",
+      "points": 12.1
+    },
+    {
+      "week": 6,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "J. Williams",
+      "points": 12.0
+    },
+    {
+      "week": 6,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "C. McCaffrey",
+      "points": 26.2
+    },
+    {
+      "week": 6,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "J. Daniels",
+      "points": 21.0
+    },
+    {
+      "week": 6,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "KC D/ST",
+      "points": 14.0
+    },
+    {
+      "week": 6,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "K. Walker III",
+      "points": 26.9
+    },
+    {
+      "week": 6,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "B. Tuten",
+      "points": 22.7
+    },
+    {
+      "week": 6,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "J. Allen",
+      "points": 18.3
+    },
+    {
+      "week": 6,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "D. Swift",
+      "points": 21.0
+    },
+    {
+      "week": 6,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Love",
+      "points": 20.24
+    },
+    {
+      "week": 6,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "G. Bernard",
+      "points": 20.2
+    },
+    {
+      "week": 7,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "J. Burrow",
+      "points": 28.88
+    },
+    {
+      "week": 7,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "B. Robinson",
+      "points": 14.7
+    },
+    {
+      "week": 7,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "W. Reichard",
+      "points": 12.0
+    },
+    {
+      "week": 7,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "Z. Flowers",
+      "points": 23.7
+    },
+    {
+      "week": 7,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "L. Burden III",
+      "points": 21.7
+    },
+    {
+      "week": 7,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "M. Penix Jr.",
+      "points": 20.42
+    },
+    {
+      "week": 7,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "T. Pollard",
+      "points": 35.0
+    },
+    {
+      "week": 7,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "B. Irving",
+      "points": 23.5
+    },
+    {
+      "week": 7,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Williams",
+      "points": 22.12
+    },
+    {
+      "week": 7,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "TB D/ST",
+      "points": 26.0
+    },
+    {
+      "week": 7,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "B. Allen",
+      "points": 16.4
+    },
+    {
+      "week": 7,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "J. Chase",
+      "points": 14.7
+    },
+    {
+      "week": 7,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "T. Tucker",
+      "points": 18.8
+    },
+    {
+      "week": 7,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "P. Nacua",
+      "points": 17.8
+    },
+    {
+      "week": 7,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "J. Gibbs",
+      "points": 14.8
+    },
+    {
+      "week": 7,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "Q. Judkins",
+      "points": 22.9
+    },
+    {
+      "week": 7,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "T. McBride",
+      "points": 22.1
+    },
+    {
+      "week": 7,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "J. Goff",
+      "points": 18.02
+    },
+    {
+      "week": 7,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "J. Smith-Njigba",
+      "points": 26.8
+    },
+    {
+      "week": 7,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "C. Skattebo",
+      "points": 18.6
+    },
+    {
+      "week": 7,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "C. Stroud",
+      "points": 16.52
+    },
+    {
+      "week": 7,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "T. Higgins",
+      "points": 23.8
+    },
+    {
+      "week": 7,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "E. Wilson",
+      "points": 18.0
+    },
+    {
+      "week": 7,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "D. London",
+      "points": 16.1
+    },
+    {
+      "week": 7,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "D. Maye",
+      "points": 27.44
+    },
+    {
+      "week": 7,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "J. Williams",
+      "points": 21.5
+    },
+    {
+      "week": 7,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "A. St. Brown",
+      "points": 19.7
+    },
+    {
+      "week": 7,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "C. McCaffrey",
+      "points": 19.0
+    },
+    {
+      "week": 7,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "B. Corum",
+      "points": 16.6
+    },
+    {
+      "week": 7,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "G. Pickens",
+      "points": 13.7
+    },
+    {
+      "week": 7,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "G. Smith",
+      "points": 23.48
+    },
+    {
+      "week": 7,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Williams",
+      "points": 17.1
+    },
+    {
+      "week": 7,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "K. Walker III",
+      "points": 7.7
+    },
+    {
+      "week": 7,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "D. Swift",
+      "points": 17.0
+    },
+    {
+      "week": 7,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Love",
+      "points": 16.96
+    },
+    {
+      "week": 7,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "O. Gordon II",
+      "points": 16.8
+    },
+    {
+      "week": 8,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "J. Burrow",
+      "points": 39.48
+    },
+    {
+      "week": 8,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "J. Waddle",
+      "points": 13.4
+    },
+    {
+      "week": 8,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "R. Dowdle",
+      "points": 11.6
+    },
+    {
+      "week": 8,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "B. Bowers",
+      "points": 24.7
+    },
+    {
+      "week": 8,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "G. Smith",
+      "points": 18.0
+    },
+    {
+      "week": 8,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "T. Bass",
+      "points": 16.0
+    },
+    {
+      "week": 8,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "T. Pollard",
+      "points": 27.2
+    },
+    {
+      "week": 8,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "B. Irving",
+      "points": 21.0
+    },
+    {
+      "week": 8,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Williams",
+      "points": 13.98
+    },
+    {
+      "week": 8,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Chase",
+      "points": 25.6
+    },
+    {
+      "week": 8,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "B. Allen",
+      "points": 22.3
+    },
+    {
+      "week": 8,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "T. Lawrence",
+      "points": 19.4
+    },
+    {
+      "week": 8,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 23.8
+    },
+    {
+      "week": 8,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "P. Nacua",
+      "points": 19.5
+    },
+    {
+      "week": 8,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "T. Hockenson",
+      "points": 13.8
+    },
+    {
+      "week": 8,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "M. Golden",
+      "points": 17.4
+    },
+    {
+      "week": 8,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "T. McBride",
+      "points": 16.7
+    },
+    {
+      "week": 8,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "D. Moore",
+      "points": 14.6
+    },
+    {
+      "week": 8,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "C. Hubbard",
+      "points": 21.4
+    },
+    {
+      "week": 8,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "J. Smith-Njigba",
+      "points": 20.8
+    },
+    {
+      "week": 8,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "D. Prescott",
+      "points": 19.8
+    },
+    {
+      "week": 8,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "T. Higgins",
+      "points": 32.5
+    },
+    {
+      "week": 8,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "J. Cook III",
+      "points": 17.1
+    },
+    {
+      "week": 8,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "PIT D/ST",
+      "points": 16.0
+    },
+    {
+      "week": 8,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "D. Maye",
+      "points": 22.46
+    },
+    {
+      "week": 8,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "JAX D/ST",
+      "points": 21.0
+    },
+    {
+      "week": 8,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "M. Gesicki",
+      "points": 15.6
+    },
+    {
+      "week": 8,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "J. Daniels",
+      "points": 14.98
+    },
+    {
+      "week": 8,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "B. Corum",
+      "points": 13.3
+    },
+    {
+      "week": 8,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "T. Kelce",
+      "points": 9.2
+    },
+    {
+      "week": 8,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "B. Tuten",
+      "points": 28.9
+    },
+    {
+      "week": 8,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "J. Allen",
+      "points": 26.56
+    },
+    {
+      "week": 8,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "H. Fannin Jr.",
+      "points": 18.4
+    },
+    {
+      "week": 8,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "J. Love",
+      "points": 21.52
+    },
+    {
+      "week": 8,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Warren",
+      "points": 20.8
+    },
+    {
+      "week": 8,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "J. Jacobs",
+      "points": 20.2
+    },
+    {
+      "week": 9,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "J. Burrow",
+      "points": 29.54
+    },
+    {
+      "week": 9,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "B. Robinson",
+      "points": 23.7
+    },
+    {
+      "week": 9,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "D. Boston",
+      "points": 12.8
+    },
+    {
+      "week": 9,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "B. Bowers",
+      "points": 18.8
+    },
+    {
+      "week": 9,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "L. Burden III",
+      "points": 17.2
+    },
+    {
+      "week": 9,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "R. Stevenson",
+      "points": 13.3
+    },
+    {
+      "week": 9,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "C. Lamb",
+      "points": 28.5
+    },
+    {
+      "week": 9,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "B. Irving",
+      "points": 26.5
+    },
+    {
+      "week": 9,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "SF D/ST",
+      "points": 19.0
+    },
+    {
+      "week": 9,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "C. Watson",
+      "points": 26.6
+    },
+    {
+      "week": 9,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "J. Chase",
+      "points": 26.5
+    },
+    {
+      "week": 9,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "NYG D/ST",
+      "points": 14.0
+    },
+    {
+      "week": 9,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "P. Nacua",
+      "points": 28.0
+    },
+    {
+      "week": 9,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "B. Young",
+      "points": 20.34
+    },
+    {
+      "week": 9,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "S. Shrader",
+      "points": 16.0
+    },
+    {
+      "week": 9,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "M. Golden",
+      "points": 27.4
+    },
+    {
+      "week": 9,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "DET D/ST",
+      "points": 10.0
+    },
+    {
+      "week": 9,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "W. Lutz",
+      "points": 9.0
+    },
+    {
+      "week": 9,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "D. Prescott",
+      "points": 19.5
+    },
+    {
+      "week": 9,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "J. Bates",
+      "points": 15.0
+    },
+    {
+      "week": 9,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "I. Likely",
+      "points": 13.8
+    },
+    {
+      "week": 9,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "T. Higgins",
+      "points": 17.7
+    },
+    {
+      "week": 9,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "J. Cook III",
+      "points": 16.7
+    },
+    {
+      "week": 9,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "BUF D/ST",
+      "points": 15.0
+    },
+    {
+      "week": 9,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "J. Williams",
+      "points": 20.4
+    },
+    {
+      "week": 9,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "D. Maye",
+      "points": 18.26
+    },
+    {
+      "week": 9,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "K. Fairbairn",
+      "points": 17.0
+    },
+    {
+      "week": 9,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "C. McCaffrey",
+      "points": 21.7
+    },
+    {
+      "week": 9,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "J. Coleman",
+      "points": 16.8
+    },
+    {
+      "week": 9,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "P. Mahomes",
+      "points": 16.48
+    },
+    {
+      "week": 9,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "K. Walker III",
+      "points": 34.3
+    },
+    {
+      "week": 9,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "N. Collins",
+      "points": 13.5
+    },
+    {
+      "week": 9,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "J. Allen",
+      "points": 12.86
+    },
+    {
+      "week": 9,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "J. Love",
+      "points": 36.18
+    },
+    {
+      "week": 9,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "CLE D/ST",
+      "points": 8.0
+    },
+    {
+      "week": 9,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "C. Loveland",
+      "points": 7.4
+    },
+    {
+      "week": 10,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "J. Burrow",
+      "points": 33.16
+    },
+    {
+      "week": 10,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "D. Samuel Sr.",
+      "points": 24.4
+    },
+    {
+      "week": 10,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "B. Robinson",
+      "points": 15.7
+    },
+    {
+      "week": 10,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "A. Rodgers",
+      "points": 15.62
+    },
+    {
+      "week": 10,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "IND D/ST",
+      "points": 14.0
+    },
+    {
+      "week": 10,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "A. Jeanty",
+      "points": 8.4
+    },
+    {
+      "week": 10,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "C. Brown",
+      "points": 24.3
+    },
+    {
+      "week": 10,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "T. Pollard",
+      "points": 19.9
+    },
+    {
+      "week": 10,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Little",
+      "points": 19.0
+    },
+    {
+      "week": 10,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Chase",
+      "points": 28.6
+    },
+    {
+      "week": 10,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "T. Lawrence",
+      "points": 26.78
+    },
+    {
+      "week": 10,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "P. Washington",
+      "points": 24.7
+    },
+    {
+      "week": 10,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 40.7
+    },
+    {
+      "week": 10,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "A. Kamara",
+      "points": 14.9
+    },
+    {
+      "week": 10,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "A. Jones Sr.",
+      "points": 12.0
+    },
+    {
+      "week": 10,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "points": 20.42
+    },
+    {
+      "week": 10,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "D. Moore",
+      "points": 17.4
+    },
+    {
+      "week": 10,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "Q. Judkins",
+      "points": 14.6
+    },
+    {
+      "week": 10,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "C. Hubbard",
+      "points": 31.7
+    },
+    {
+      "week": 10,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "J. Smith-Njigba",
+      "points": 27.1
+    },
+    {
+      "week": 10,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "C. Skattebo",
+      "points": 25.7
+    },
+    {
+      "week": 10,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "J. Cook III",
+      "points": 21.7
+    },
+    {
+      "week": 10,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "D. Metcalf",
+      "points": 14.4
+    },
+    {
+      "week": 10,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "D. London",
+      "points": 13.9
+    },
+    {
+      "week": 10,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "A. St. Brown",
+      "points": 23.8
+    },
+    {
+      "week": 10,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "D. Henry",
+      "points": 16.5
+    },
+    {
+      "week": 10,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "K. Allen",
+      "points": 8.6
+    },
+    {
+      "week": 10,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "C. McCaffrey",
+      "points": 44.3
+    },
+    {
+      "week": 10,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "G. Pickens",
+      "points": 38.0
+    },
+    {
+      "week": 10,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "J. Daniels",
+      "points": 20.76
+    },
+    {
+      "week": 10,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "E. Johnson",
+      "points": 32.1
+    },
+    {
+      "week": 10,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "J. Allen",
+      "points": 22.34
+    },
+    {
+      "week": 10,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "N. Collins",
+      "points": 19.9
+    },
+    {
+      "week": 10,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "O. Gordon II",
+      "points": 13.5
+    },
+    {
+      "week": 10,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Jefferson",
+      "points": 11.9
+    },
+    {
+      "week": 10,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "J. Love",
+      "points": 10.8
+    },
+    {
+      "week": 11,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "J. Burrow",
+      "points": 19.9
+    },
+    {
+      "week": 11,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "D. Montgomery",
+      "points": 13.9
+    },
+    {
+      "week": 11,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "NYJ D/ST",
+      "points": 8.0
+    },
+    {
+      "week": 11,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "A. Jeanty",
+      "points": 25.4
+    },
+    {
+      "week": 11,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "T. Bass",
+      "points": 17.0
+    },
+    {
+      "week": 11,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "C. Olave",
+      "points": 14.7
+    },
+    {
+      "week": 11,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "C. Lamb",
+      "points": 24.7
+    },
+    {
+      "week": 11,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "B. Irving",
+      "points": 17.5
+    },
+    {
+      "week": 11,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Williams",
+      "points": 14.34
+    },
+    {
+      "week": 11,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "B. Hall",
+      "points": 17.5
+    },
+    {
+      "week": 11,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "P. Washington",
+      "points": 14.3
+    },
+    {
+      "week": 11,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "S. Barkley",
+      "points": 13.5
+    },
+    {
+      "week": 11,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 25.8
+    },
+    {
+      "week": 11,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "CHI D/ST",
+      "points": 18.0
+    },
+    {
+      "week": 11,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "G. Kittle",
+      "points": 16.9
+    },
+    {
+      "week": 11,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "points": 20.36
+    },
+    {
+      "week": 11,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "D. Moore",
+      "points": 19.1
+    },
+    {
+      "week": 11,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "M. Nabers",
+      "points": 15.0
+    },
+    {
+      "week": 11,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "C. Hubbard",
+      "points": 26.0
+    },
+    {
+      "week": 11,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "C. Stroud",
+      "points": 20.46
+    },
+    {
+      "week": 11,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "HOU D/ST",
+      "points": 18.0
+    },
+    {
+      "week": 11,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "J. Cook III",
+      "points": 16.2
+    },
+    {
+      "week": 11,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "T. Shough",
+      "points": 14.28
+    },
+    {
+      "week": 11,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "S. Perine",
+      "points": 11.7
+    },
+    {
+      "week": 11,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "J. Williams",
+      "points": 22.6
+    },
+    {
+      "week": 11,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "B. Purdy",
+      "points": 22.2
+    },
+    {
+      "week": 11,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "D. Henry",
+      "points": 17.1
+    },
+    {
+      "week": 11,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "J. Coleman",
+      "points": 32.9
+    },
+    {
+      "week": 11,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "P. Mahomes",
+      "points": 24.96
+    },
+    {
+      "week": 11,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "T. Kelce",
+      "points": 22.4
+    },
+    {
+      "week": 11,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "E. Johnson",
+      "points": 22.3
+    },
+    {
+      "week": 11,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "N. Collins",
+      "points": 13.3
+    },
+    {
+      "week": 11,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "C. Boswell",
+      "points": 13.0
+    },
+    {
+      "week": 11,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "C. Ward",
+      "points": 22.22
+    },
+    {
+      "week": 11,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "J. Williams",
+      "points": 17.3
+    },
+    {
+      "week": 11,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "D. Swift",
+      "points": 10.9
+    },
+    {
+      "week": 12,
+      "team": "California Un-Named Team",
+      "rank": 1,
+      "player": "D. Smith",
+      "points": 37.5
+    },
+    {
+      "week": 12,
+      "team": "California Un-Named Team",
+      "rank": 2,
+      "player": "B. Robinson",
+      "points": 25.3
+    },
+    {
+      "week": 12,
+      "team": "California Un-Named Team",
+      "rank": 3,
+      "player": "C. Rodriguez Jr.",
+      "points": 21.8
+    },
+    {
+      "week": 12,
+      "team": "Eskimo Brothers",
+      "rank": 1,
+      "player": "R. Stevenson",
+      "points": 40.0
+    },
+    {
+      "week": 12,
+      "team": "Eskimo Brothers",
+      "rank": 2,
+      "player": "Z. Flowers",
+      "points": 19.5
+    },
+    {
+      "week": 12,
+      "team": "Eskimo Brothers",
+      "rank": 3,
+      "player": "C. Olave",
+      "points": 16.4
+    },
+    {
+      "week": 12,
+      "team": "Flint Tropics",
+      "rank": 1,
+      "player": "B. Irving",
+      "points": 28.7
+    },
+    {
+      "week": 12,
+      "team": "Flint Tropics",
+      "rank": 2,
+      "player": "C. Williams",
+      "points": 25.3
+    },
+    {
+      "week": 12,
+      "team": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Lamb",
+      "points": 16.9
+    },
+    {
+      "week": 12,
+      "team": "Medford MountainMen",
+      "rank": 1,
+      "player": "T. Lawrence",
+      "points": 16.42
+    },
+    {
+      "week": 12,
+      "team": "Medford MountainMen",
+      "rank": 2,
+      "player": "C. Watson",
+      "points": 14.5
+    },
+    {
+      "week": 12,
+      "team": "Medford MountainMen",
+      "rank": 3,
+      "player": "J. Sanders",
+      "points": 11.0
+    },
+    {
+      "week": 12,
+      "team": "Off Boys",
+      "rank": 1,
+      "player": "J. Gibbs",
+      "points": 45.7
+    },
+    {
+      "week": 12,
+      "team": "Off Boys",
+      "rank": 2,
+      "player": "B. Young",
+      "points": 20.16
+    },
+    {
+      "week": 12,
+      "team": "Off Boys",
+      "rank": 3,
+      "player": "S. Shrader",
+      "points": 14.0
+    },
+    {
+      "week": 12,
+      "team": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Taylor",
+      "points": 31.4
+    },
+    {
+      "week": 12,
+      "team": "Redwood Murder",
+      "rank": 2,
+      "player": "J. Goff",
+      "points": 15.82
+    },
+    {
+      "week": 12,
+      "team": "Redwood Murder",
+      "rank": 3,
+      "player": "T. McBride",
+      "points": 15.7
+    },
+    {
+      "week": 12,
+      "team": "Simpson Sith",
+      "rank": 1,
+      "player": "C. Hubbard",
+      "points": 42.0
+    },
+    {
+      "week": 12,
+      "team": "Simpson Sith",
+      "rank": 2,
+      "player": "C. Stroud",
+      "points": 24.54
+    },
+    {
+      "week": 12,
+      "team": "Simpson Sith",
+      "rank": 3,
+      "player": "J. Smith-Njigba",
+      "points": 23.3
+    },
+    {
+      "week": 12,
+      "team": "Space Cadets",
+      "rank": 1,
+      "player": "PIT D/ST",
+      "points": 26.0
+    },
+    {
+      "week": 12,
+      "team": "Space Cadets",
+      "rank": 2,
+      "player": "J. Cook III",
+      "points": 19.0
+    },
+    {
+      "week": 12,
+      "team": "Space Cadets",
+      "rank": 3,
+      "player": "D. London",
+      "points": 13.8
+    },
+    {
+      "week": 12,
+      "team": "Sullco MethMouths",
+      "rank": 1,
+      "player": "J. Williams",
+      "points": 31.8
+    },
+    {
+      "week": 12,
+      "team": "Sullco MethMouths",
+      "rank": 2,
+      "player": "R. Odunze",
+      "points": 23.7
+    },
+    {
+      "week": 12,
+      "team": "Sullco MethMouths",
+      "rank": 3,
+      "player": "WSH D/ST",
+      "points": 20.0
+    },
+    {
+      "week": 12,
+      "team": "THE Barton Spartans",
+      "rank": 1,
+      "player": "B. Corum",
+      "points": 27.5
+    },
+    {
+      "week": 12,
+      "team": "THE Barton Spartans",
+      "rank": 2,
+      "player": "C. McCaffrey",
+      "points": 16.6
+    },
+    {
+      "week": 12,
+      "team": "THE Barton Spartans",
+      "rank": 3,
+      "player": "J. Coleman",
+      "points": 11.2
+    },
+    {
+      "week": 12,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "E. Johnson",
+      "points": 17.6
+    },
+    {
+      "week": 12,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "K. Williams",
+      "points": 14.5
+    },
+    {
+      "week": 12,
+      "team": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "N. Collins",
+      "points": 13.2
+    },
+    {
+      "week": 12,
+      "team": "Your Mom",
+      "rank": 1,
+      "player": "D. Swift",
+      "points": 25.7
+    },
+    {
+      "week": 12,
+      "team": "Your Mom",
+      "rank": 2,
+      "player": "O. Gordon II",
+      "points": 14.8
+    },
+    {
+      "week": 12,
+      "team": "Your Mom",
+      "rank": 3,
+      "player": "M. Gay",
+      "points": 13.0
+    }
+  ]
+}
