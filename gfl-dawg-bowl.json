@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "title": "Dawg Bowl Record Book",
+  "formerName": "Gonzo Bowl",
+  "renamedStartingSeason": 2025,
+  "description": "The GFL consolation bracket championship was known as the Gonzo Bowl through 2024. Beginning in 2025, it became the Dawg Bowl in honor of David Wilson.",
+  "currentSeason": 2026,
+  "winners": [
+    {"season": 2012, "winner": "Eric Hector", "managerId": "eric-hector", "awardName": "Gonzo Bowl"},
+    {"season": 2013, "winner": "Matt Kitson", "managerId": "matt-kitson", "awardName": "Gonzo Bowl"},
+    {"season": 2014, "winner": "Danny Sattler", "managerId": "danny-sattler", "awardName": "Gonzo Bowl"},
+    {"season": 2015, "winner": "Matt Kitson", "managerId": "matt-kitson", "awardName": "Gonzo Bowl"},
+    {"season": 2016, "winner": "Kris Cappiello", "managerId": "kris-cappiello", "awardName": "Gonzo Bowl"},
+    {"season": 2017, "winner": "Kris Cappiello", "managerId": "kris-cappiello", "awardName": "Gonzo Bowl"},
+    {"season": 2018, "winner": "David Wilson", "managerId": "david-wilson", "awardName": "Gonzo Bowl"},
+    {"season": 2019, "winner": "Kris Cappiello", "managerId": "kris-cappiello", "awardName": "Gonzo Bowl"},
+    {"season": 2020, "winner": "Matt Kitson", "managerId": "matt-kitson", "awardName": "Gonzo Bowl"},
+    {"season": 2021, "winner": "Kyle O'Connell", "managerId": "kyle-o-connell", "awardName": "Gonzo Bowl"},
+    {"season": 2022, "winner": "David Wilson", "managerId": "david-wilson", "awardName": "Gonzo Bowl"},
+    {"season": 2023, "winner": "Matt Kitson", "managerId": "matt-kitson", "awardName": "Gonzo Bowl"},
+    {"season": 2024, "winner": "Doug Meyer", "managerId": "doug-meyer", "awardName": "Gonzo Bowl"},
+    {"season": 2025, "winner": "Kyle O'Connell", "managerId": "kyle-o-connell", "awardName": "Dawg Bowl"},
+    {"season": 2026, "winner": null, "managerId": null, "awardName": "Dawg Bowl", "status": "TBD"}
+  ],
+  "leaderboard": [
+    {"winner": "Matt Kitson", "managerId": "matt-kitson", "titles": 4},
+    {"winner": "Kris Cappiello", "managerId": "kris-cappiello", "titles": 3},
+    {"winner": "David Wilson", "managerId": "david-wilson", "titles": 2},
+    {"winner": "Kyle O'Connell", "managerId": "kyle-o-connell", "titles": 2},
+    {"winner": "Danny Sattler", "managerId": "danny-sattler", "titles": 1},
+    {"winner": "Doug Meyer", "managerId": "doug-meyer", "titles": 1},
+    {"winner": "Eric Hector", "managerId": "eric-hector", "titles": 1}
+  ]
+}
