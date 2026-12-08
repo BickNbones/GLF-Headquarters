@@ -120,7 +120,12 @@
           "supportingCastData": {
             "uniquePerformers": 17,
             "value": 17
-          }
+          },
+          "mostFrequentPerformer": "J. Burrow",
+          "mostFrequentAppearances": 10,
+          "mostFrequentNumberOne": "J. Burrow",
+          "mostNumberOneAppearances": 6,
+          "highestDisplayedPlayer": "J. Burrow"
         },
         {
           "team": "Eskimo Brothers",
@@ -189,7 +194,12 @@
           "supportingCastData": {
             "uniquePerformers": 16,
             "value": 16
-          }
+          },
+          "mostFrequentPerformer": "B. Bowers",
+          "mostFrequentAppearances": 5,
+          "mostFrequentNumberOne": "B. Bowers",
+          "mostNumberOneAppearances": 3,
+          "highestDisplayedPlayer": "R. Stevenson"
         },
         {
           "team": "Flint Tropics",
@@ -258,7 +268,12 @@
           "supportingCastData": {
             "uniquePerformers": 10,
             "value": 10
-          }
+          },
+          "mostFrequentPerformer": "B. Irving",
+          "mostFrequentAppearances": 9,
+          "mostFrequentNumberOne": "C. Lamb",
+          "mostNumberOneAppearances": 3,
+          "highestDisplayedPlayer": "C. Williams"
         },
         {
           "team": "Medford MountainMen",
@@ -327,7 +342,12 @@
           "supportingCastData": {
             "uniquePerformers": 16,
             "value": 16
-          }
+          },
+          "mostFrequentPerformer": "T. Lawrence",
+          "mostFrequentAppearances": 7,
+          "mostFrequentNumberOne": "J. Chase",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "J. Chase"
         },
         {
           "team": "Off Boys",
@@ -396,7 +416,12 @@
           "supportingCastData": {
             "uniquePerformers": 15,
             "value": 15
-          }
+          },
+          "mostFrequentPerformer": "J. Gibbs",
+          "mostFrequentAppearances": 10,
+          "mostFrequentNumberOne": "J. Gibbs",
+          "mostNumberOneAppearances": 9,
+          "highestDisplayedPlayer": "J. Gibbs"
         },
         {
           "team": "Redwood Murder",
@@ -465,7 +490,12 @@
           "supportingCastData": {
             "uniquePerformers": 12,
             "value": 12
-          }
+          },
+          "mostFrequentPerformer": "J. Goff",
+          "mostFrequentAppearances": 9,
+          "mostFrequentNumberOne": "J. Goff",
+          "mostNumberOneAppearances": 5,
+          "highestDisplayedPlayer": "J. Taylor"
         },
         {
           "team": "Simpson Sith",
@@ -534,7 +564,12 @@
           "supportingCastData": {
             "uniquePerformers": 15,
             "value": 15
-          }
+          },
+          "mostFrequentPerformer": "J. Smith-Njigba",
+          "mostFrequentAppearances": 9,
+          "mostFrequentNumberOne": "C. Hubbard",
+          "mostNumberOneAppearances": 5,
+          "highestDisplayedPlayer": "C. Hubbard"
         },
         {
           "team": "Space Cadets",
@@ -603,7 +638,12 @@
           "supportingCastData": {
             "uniquePerformers": 14,
             "value": 14
-          }
+          },
+          "mostFrequentPerformer": "J. Cook III",
+          "mostFrequentAppearances": 11,
+          "mostFrequentNumberOne": "J. Cook III",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "T. Higgins"
         },
         {
           "team": "Sullco MethMouths",
@@ -672,7 +712,12 @@
           "supportingCastData": {
             "uniquePerformers": 17,
             "value": 17
-          }
+          },
+          "mostFrequentPerformer": "J. Williams",
+          "mostFrequentAppearances": 8,
+          "mostFrequentNumberOne": "J. Williams",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "D. Maye"
         },
         {
           "team": "THE Barton Spartans",
@@ -741,7 +786,12 @@
           "supportingCastData": {
             "uniquePerformers": 13,
             "value": 13
-          }
+          },
+          "mostFrequentPerformer": "C. McCaffrey",
+          "mostFrequentAppearances": 10,
+          "mostFrequentNumberOne": "C. McCaffrey",
+          "mostNumberOneAppearances": 6,
+          "highestDisplayedPlayer": "C. McCaffrey"
         },
         {
           "team": "Turbulent Ticklesh!ts",
@@ -810,7 +860,12 @@
           "supportingCastData": {
             "uniquePerformers": 12,
             "value": 12
-          }
+          },
+          "mostFrequentPerformer": "J. Allen",
+          "mostFrequentAppearances": 8,
+          "mostFrequentNumberOne": "J. Allen",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "J. Allen"
         },
         {
           "team": "Your Mom",
@@ -879,7 +934,12 @@
           "supportingCastData": {
             "uniquePerformers": 19,
             "value": 19
-          }
+          },
+          "mostFrequentPerformer": "D. Swift",
+          "mostFrequentAppearances": 6,
+          "mostFrequentNumberOne": "D. Swift",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "J. Love"
         }
       ],
       "teamLeaders": [
@@ -950,7 +1010,12 @@
           "supportingCastData": {
             "uniquePerformers": 17,
             "value": 17
-          }
+          },
+          "mostFrequentPerformer": "J. Burrow",
+          "mostFrequentAppearances": 10,
+          "mostFrequentNumberOne": "J. Burrow",
+          "mostNumberOneAppearances": 6,
+          "highestDisplayedPlayer": "J. Burrow"
         },
         {
           "team": "Eskimo Brothers",
@@ -1019,7 +1084,12 @@
           "supportingCastData": {
             "uniquePerformers": 16,
             "value": 16
-          }
+          },
+          "mostFrequentPerformer": "B. Bowers",
+          "mostFrequentAppearances": 5,
+          "mostFrequentNumberOne": "B. Bowers",
+          "mostNumberOneAppearances": 3,
+          "highestDisplayedPlayer": "R. Stevenson"
         },
         {
           "team": "Flint Tropics",
@@ -1088,7 +1158,12 @@
           "supportingCastData": {
             "uniquePerformers": 10,
             "value": 10
-          }
+          },
+          "mostFrequentPerformer": "B. Irving",
+          "mostFrequentAppearances": 9,
+          "mostFrequentNumberOne": "C. Lamb",
+          "mostNumberOneAppearances": 3,
+          "highestDisplayedPlayer": "C. Williams"
         },
         {
           "team": "Medford MountainMen",
@@ -1157,7 +1232,12 @@
           "supportingCastData": {
             "uniquePerformers": 16,
             "value": 16
-          }
+          },
+          "mostFrequentPerformer": "T. Lawrence",
+          "mostFrequentAppearances": 7,
+          "mostFrequentNumberOne": "J. Chase",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "J. Chase"
         },
         {
           "team": "Off Boys",
@@ -1226,7 +1306,12 @@
           "supportingCastData": {
             "uniquePerformers": 15,
             "value": 15
-          }
+          },
+          "mostFrequentPerformer": "J. Gibbs",
+          "mostFrequentAppearances": 10,
+          "mostFrequentNumberOne": "J. Gibbs",
+          "mostNumberOneAppearances": 9,
+          "highestDisplayedPlayer": "J. Gibbs"
         },
         {
           "team": "Redwood Murder",
@@ -1295,7 +1380,12 @@
           "supportingCastData": {
             "uniquePerformers": 12,
             "value": 12
-          }
+          },
+          "mostFrequentPerformer": "J. Goff",
+          "mostFrequentAppearances": 9,
+          "mostFrequentNumberOne": "J. Goff",
+          "mostNumberOneAppearances": 5,
+          "highestDisplayedPlayer": "J. Taylor"
         },
         {
           "team": "Simpson Sith",
@@ -1364,7 +1454,12 @@
           "supportingCastData": {
             "uniquePerformers": 15,
             "value": 15
-          }
+          },
+          "mostFrequentPerformer": "J. Smith-Njigba",
+          "mostFrequentAppearances": 9,
+          "mostFrequentNumberOne": "C. Hubbard",
+          "mostNumberOneAppearances": 5,
+          "highestDisplayedPlayer": "C. Hubbard"
         },
         {
           "team": "Space Cadets",
@@ -1433,7 +1528,12 @@
           "supportingCastData": {
             "uniquePerformers": 14,
             "value": 14
-          }
+          },
+          "mostFrequentPerformer": "J. Cook III",
+          "mostFrequentAppearances": 11,
+          "mostFrequentNumberOne": "J. Cook III",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "T. Higgins"
         },
         {
           "team": "Sullco MethMouths",
@@ -1502,7 +1602,12 @@
           "supportingCastData": {
             "uniquePerformers": 17,
             "value": 17
-          }
+          },
+          "mostFrequentPerformer": "J. Williams",
+          "mostFrequentAppearances": 8,
+          "mostFrequentNumberOne": "J. Williams",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "D. Maye"
         },
         {
           "team": "THE Barton Spartans",
@@ -1571,7 +1676,12 @@
           "supportingCastData": {
             "uniquePerformers": 13,
             "value": 13
-          }
+          },
+          "mostFrequentPerformer": "C. McCaffrey",
+          "mostFrequentAppearances": 10,
+          "mostFrequentNumberOne": "C. McCaffrey",
+          "mostNumberOneAppearances": 6,
+          "highestDisplayedPlayer": "C. McCaffrey"
         },
         {
           "team": "Turbulent Ticklesh!ts",
@@ -1640,7 +1750,12 @@
           "supportingCastData": {
             "uniquePerformers": 12,
             "value": 12
-          }
+          },
+          "mostFrequentPerformer": "J. Allen",
+          "mostFrequentAppearances": 8,
+          "mostFrequentNumberOne": "J. Allen",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "J. Allen"
         },
         {
           "team": "Your Mom",
@@ -1709,7 +1824,12 @@
           "supportingCastData": {
             "uniquePerformers": 19,
             "value": 19
-          }
+          },
+          "mostFrequentPerformer": "D. Swift",
+          "mostFrequentAppearances": 6,
+          "mostFrequentNumberOne": "D. Swift",
+          "mostNumberOneAppearances": 4,
+          "highestDisplayedPlayer": "J. Love"
         }
       ],
       "leagueLeaders": [
