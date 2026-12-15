@@ -545,6 +545,48 @@
           "offboys"
         ]
       ]
+    },
+    "14": {
+      "scores": {
+        "eskimo": 92.34,
+        "murder": 145.24,
+        "tickle": 119.34,
+        "spartans": 97.42,
+        "mountain": 111.56,
+        "tropics": 110.68,
+        "yourmom": 125.18,
+        "sith": 167.26,
+        "meth": 93.38,
+        "thunder": 126.96,
+        "offboys": 66.08,
+        "cunt": 83.98
+      },
+      "matchups": [
+        [
+          "eskimo",
+          "murder"
+        ],
+        [
+          "tickle",
+          "spartans"
+        ],
+        [
+          "mountain",
+          "tropics"
+        ],
+        [
+          "yourmom",
+          "sith"
+        ],
+        [
+          "meth",
+          "thunder"
+        ],
+        [
+          "offboys",
+          "cunt"
+        ]
+      ]
     }
   },
   "postseason": {
@@ -572,193 +614,63 @@
     ]
   },
   "divisionWinners": {
+    "East": "Simpson Sith",
     "West": "California Un-Named Team",
-    "East": "Simpson Sith"
+    "Central": "Turbulent Ticklesh!ts"
   },
   "goldenHP": {
     "team": "sith",
-    "score": 160.94,
-    "week": 10
+    "score": 167.26,
+    "week": 14
   },
   "weeklyExtras": {
-    "week": 13,
-    "tagline": "Week 13 Final \u00b7 One Sunday Remains",
-    "kicker": "GFL Insider \u00b7 The Regular-Season Finale",
-    "headline": "Six Games. Five Playoff Seats. One Last Sunday.",
-    "deck": "Thirteen weeks have narrowed Season XV to one final regular-season slate. Two division champions are home, Central is still exposed, and three teams are pressing against the same two wildcard doors.",
-    "story": [
-      "Week 13 did not settle the GFL. It tightened it. Medford MountainMen detonated for 144.56 points, the highest total of the week, while Redwood Murder handled Turbulent Ticklesh!ts 110.42-95.18 and moved within one win of a wildcard. Off Boys answered by beating California Un-Named Team 110.00-74.84, refusing to let the race end quietly.",
-      "The East delivered the week\u2019s smallest margin and one of its largest consequences. Simpson Sith escaped Space Cadets 83.32-81.88, a 1.44-point survival that secured the East and its first-round bye. California already owns the West. Those two can look toward seeding. Everyone else must look directly at Week 14.",
-      "Central remains the last division without a settled flag. Turbulent controls the race and clinches with a win or a Flint loss. Flint has one narrow route: beat the same Medford team that just led the league in scoring, then hope THE Barton Spartans knocks off Turbulent. If both happen, Central ends in a 7-7 tie and the tiebreaker decides who gets the bye.",
-      "The wildcard race is even less forgiving. Redwood is in with a win, and also survives if either Sullco or Off Boys loses. Sullco and Off Boys must win. Each can clinch outright if the other loses. If both win, the math spills into an 8-6 tiebreaker, with Redwood potentially joining it if Eskimo Brothers lands the upset.",
-      "That is the shape of the final Sunday: clinchers trying to finish the job, contenders watching two scoreboards at once, and eliminated teams holding the power to wreck somebody else\u2019s season. After thirteen weeks, every route now runs through six games."
-    ],
-    "awards": [
-      {
-        "emoji": "\ud83c\udfc6",
-        "title": "Team of the Week",
-        "team": "Medford MountainMen",
-        "detail": "144.56 points, the best score of Week 13 and a warning shot before the finale."
-      },
-      {
-        "emoji": "\ud83c\udfaf",
-        "title": "Survival of the Week",
-        "team": "Simpson Sith",
-        "detail": "An 83.32-81.88 escape over Space Cadets secured the East by just 1.44 points."
-      },
-      {
-        "emoji": "\ud83d\udca5",
-        "title": "Statement Win",
-        "team": "Redwood Murder",
-        "detail": "A 110.42-95.18 win over Turbulent created a clean Week 14 wildcard-clinching path."
-      },
-      {
-        "emoji": "\ud83d\udd25",
-        "title": "Still Breathing",
-        "team": "Off Boys",
-        "detail": "A 110.00-point win kept the wildcard chase alive into the final week."
-      }
-    ],
-    "playoffTitle": "The Week 14 Decision Board",
-    "playoffInsights": [
-      "California Un-Named Team: WEST CHAMPION \u00b7 BYE CLINCHED \u2014 The West is secured. Week 14 against Off Boys is about the No. 1 overall seed and denying a rival a wildcard route.",
-      "Simpson Sith: EAST CHAMPION \u00b7 BYE CLINCHED \u2014 The East is secured after surviving Space Cadets by 1.44. Week 14 against Your Mom affects division-winner seeding.",
-      "Turbulent Ticklesh!ts: CLINCHES CENTRAL WITH WIN OR FLINT LOSS \u2014 Beat THE Barton Spartans and Central is theirs. A Flint loss also clinches it. Only a Turbulent loss combined with a Flint win creates a 7-7 division tie.",
-      "Flint Tropics: MUST WIN + NEEDS TURBULENT LOSS \u2014 Beat Medford MountainMen and hope THE Barton Spartans upset Turbulent. That creates a 7-7 tie for Central, decided by the league tiebreaker.",
-      "Redwood Murder: CLINCHES WILDCARD WITH WIN OR ONE CHASER LOSS \u2014 Beat Eskimo Brothers and Redwood is 9-5 and safely in. Redwood also clinches if either Sullco or Off Boys loses. A Redwood loss plus wins by both chasers creates a three-team 8-6 tie for two wildcard spots.",
-      "Sullco MethMouths: MUST WIN \u00b7 CLINCHES IF OFF BOYS LOSES \u2014 Beat Space Cadets to reach 8-6. If Off Boys loses, Sullco is in. If Off Boys also wins, Sullco enters an 8-6 tiebreaker for the final wildcard, or a three-team tiebreaker if Redwood loses.",
-      "Off Boys: MUST WIN \u00b7 CLINCHES IF SULLCO LOSES \u2014 Beat California to reach 8-6. If Sullco loses, Off Boys is in. If Sullco also wins, Off Boys enters an 8-6 tiebreaker for the final wildcard, or a three-team tiebreaker if Redwood loses.",
-      "Eskimo Brothers: SPOILER \u2014 Eliminated from the likely five-team field, but a win over Redwood can detonate the wildcard race.",
-      "Space Cadets: SPOILER \u2014 Eliminated, but a win over Sullco can close one of the two remaining wildcard routes.",
-      "THE Barton Spartans: CENTRAL CHAOS BUTTON \u2014 A win over Turbulent, paired with a Flint win, forces Central into a 7-7 tiebreaker.",
-      "Medford MountainMen: SPOILER WITH MOMENTUM \u2014 Fresh off the league-high 144.56, Medford can end Flint\u2019s Central bid with another win.",
-      "Your Mom: SEEDING SPOILER \u2014 A win over Simpson Sith can reshape the order of the three division winners entering the playoffs."
-    ],
-    "powerTitle": "Week 13 Power Five",
-    "power": [
-      {
-        "team": "Medford MountainMen",
-        "detail": "144.56 pts \u00b7 league high"
-      },
-      {
-        "team": "Redwood Murder",
-        "detail": "110.42 pts \u00b7 wildcard control"
-      },
-      {
-        "team": "Off Boys",
-        "detail": "110.00 pts \u00b7 season still alive"
-      },
-      {
-        "team": "Flint Tropics",
-        "detail": "108.56 pts \u00b7 Central route survives"
-      },
-      {
-        "team": "Your Mom",
-        "detail": "106.96 pts \u00b7 upset of Sullco"
-      }
-    ],
+    "week": 14,
+    "tagline": "Week 14 · Regular Season Complete",
+    "kicker": "GFL Insider · Postseason Confirmation Pending",
+    "headline": "The Regular Season Is In the Books",
+    "deck": "Week 14 scores are recorded. The playoff bracket and final seeding will be confirmed against ESPN on December 15, 2026.",
+    "story": [],
+    "awards": [],
     "scoreboard": [
       {
         "winner": "Redwood Murder",
-        "loser": "Turbulent Ticklesh!ts",
-        "winnerScore": 110.42,
-        "loserScore": 95.18
+        "loser": "Eskimo Brothers",
+        "winnerScore": 145.24,
+        "loserScore": 92.34
       },
       {
-        "winner": "Flint Tropics",
+        "winner": "Turbulent Ticklesh!ts",
         "loser": "THE Barton Spartans",
-        "winnerScore": 108.56,
-        "loserScore": 104.1
-      },
-      {
-        "winner": "Simpson Sith",
-        "loser": "Space Cadets",
-        "winnerScore": 83.32,
-        "loserScore": 81.88
+        "winnerScore": 119.34,
+        "loserScore": 97.42
       },
       {
         "winner": "Medford MountainMen",
-        "loser": "Eskimo Brothers",
-        "winnerScore": 144.56,
-        "loserScore": 70.28
+        "loser": "Flint Tropics",
+        "winnerScore": 111.56,
+        "loserScore": 110.68
       },
       {
-        "winner": "Your Mom",
+        "winner": "Simpson Sith",
+        "loser": "Your Mom",
+        "winnerScore": 167.26,
+        "loserScore": 125.18
+      },
+      {
+        "winner": "Space Cadets",
         "loser": "Sullco MethMouths",
-        "winnerScore": 106.96,
-        "loserScore": 102.72
+        "winnerScore": 126.96,
+        "loserScore": 93.38
       },
       {
-        "winner": "Off Boys",
-        "loser": "California Un-Named Team",
-        "winnerScore": 110.0,
-        "loserScore": 74.84
+        "winner": "California Un-Named Team",
+        "loser": "Off Boys",
+        "winnerScore": 83.98,
+        "loserScore": 66.08
       }
-    ],
-    "lookingAhead": "Week 14 begins with two division champions secured, Central unresolved, and three teams fighting over two wildcards. Redwood controls its path. Sullco and Off Boys must win. Turbulent can end the Central argument, while Flint needs two results to force one last tiebreaker."
+    ]
   },
-  "playoffScenarios": [
-    {
-      "team": "California Un-Named Team",
-      "label": "WEST CHAMPION \u00b7 BYE CLINCHED",
-      "detail": "The West is secured. Week 14 against Off Boys is about the No. 1 overall seed and denying a rival a wildcard route."
-    },
-    {
-      "team": "Simpson Sith",
-      "label": "EAST CHAMPION \u00b7 BYE CLINCHED",
-      "detail": "The East is secured after surviving Space Cadets by 1.44. Week 14 against Your Mom affects division-winner seeding."
-    },
-    {
-      "team": "Turbulent Ticklesh!ts",
-      "label": "CLINCHES CENTRAL WITH WIN OR FLINT LOSS",
-      "detail": "Beat THE Barton Spartans and Central is theirs. A Flint loss also clinches it. Only a Turbulent loss combined with a Flint win creates a 7-7 division tie."
-    },
-    {
-      "team": "Flint Tropics",
-      "label": "MUST WIN + NEEDS TURBULENT LOSS",
-      "detail": "Beat Medford MountainMen and hope THE Barton Spartans upset Turbulent. That creates a 7-7 tie for Central, decided by the league tiebreaker."
-    },
-    {
-      "team": "Redwood Murder",
-      "label": "CLINCHES WILDCARD WITH WIN OR ONE CHASER LOSS",
-      "detail": "Beat Eskimo Brothers and Redwood is 9-5 and safely in. Redwood also clinches if either Sullco or Off Boys loses. A Redwood loss plus wins by both chasers creates a three-team 8-6 tie for two wildcard spots."
-    },
-    {
-      "team": "Sullco MethMouths",
-      "label": "MUST WIN \u00b7 CLINCHES IF OFF BOYS LOSES",
-      "detail": "Beat Space Cadets to reach 8-6. If Off Boys loses, Sullco is in. If Off Boys also wins, Sullco enters an 8-6 tiebreaker for the final wildcard, or a three-team tiebreaker if Redwood loses."
-    },
-    {
-      "team": "Off Boys",
-      "label": "MUST WIN \u00b7 CLINCHES IF SULLCO LOSES",
-      "detail": "Beat California to reach 8-6. If Sullco loses, Off Boys is in. If Sullco also wins, Off Boys enters an 8-6 tiebreaker for the final wildcard, or a three-team tiebreaker if Redwood loses."
-    },
-    {
-      "team": "Eskimo Brothers",
-      "label": "SPOILER",
-      "detail": "Eliminated from the likely five-team field, but a win over Redwood can detonate the wildcard race."
-    },
-    {
-      "team": "Space Cadets",
-      "label": "SPOILER",
-      "detail": "Eliminated, but a win over Sullco can close one of the two remaining wildcard routes."
-    },
-    {
-      "team": "THE Barton Spartans",
-      "label": "CENTRAL CHAOS BUTTON",
-      "detail": "A win over Turbulent, paired with a Flint win, forces Central into a 7-7 tiebreaker."
-    },
-    {
-      "team": "Medford MountainMen",
-      "label": "SPOILER WITH MOMENTUM",
-      "detail": "Fresh off the league-high 144.56, Medford can end Flint\u2019s Central bid with another win."
-    },
-    {
-      "team": "Your Mom",
-      "label": "SEEDING SPOILER",
-      "detail": "A win over Simpson Sith can reshape the order of the three division winners entering the playoffs."
-    }
-  ],
+  "playoffScenarios": [],
   "week14Matchups": [
     {
       "away": "Turbulent Ticklesh!ts",

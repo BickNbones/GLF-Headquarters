@@ -1,9 +1,9 @@
 {
   "season": 2026,
   "year": 2026,
-  "throughWeek": 13,
-  "weeksComplete": 13,
-  "coverage": "ESPN displayed Top-3 performers through Week 13.",
+  "throughWeek": 14,
+  "weeksComplete": 14,
+  "coverage": "ESPN displayed Top-3 performers through Week 14; existing historical summaries remain Week 13 snapshots.",
   "teams": [
     "California Un-Named Team",
     "Eskimo Brothers",
@@ -100,12 +100,7 @@
       "supportingCastData": {
         "uniquePerformers": 17,
         "value": 17
-      },
-      "mostFrequentPerformer": "J. Burrow",
-      "mostFrequentAppearances": 10,
-      "mostFrequentNumberOne": "J. Burrow",
-      "mostNumberOneAppearances": 6,
-      "highestDisplayedPlayer": "J. Burrow"
+      }
     },
     {
       "team": "Eskimo Brothers",
@@ -174,12 +169,7 @@
       "supportingCastData": {
         "uniquePerformers": 16,
         "value": 16
-      },
-      "mostFrequentPerformer": "B. Bowers",
-      "mostFrequentAppearances": 5,
-      "mostFrequentNumberOne": "B. Bowers",
-      "mostNumberOneAppearances": 3,
-      "highestDisplayedPlayer": "R. Stevenson"
+      }
     },
     {
       "team": "Flint Tropics",
@@ -248,12 +238,7 @@
       "supportingCastData": {
         "uniquePerformers": 10,
         "value": 10
-      },
-      "mostFrequentPerformer": "B. Irving",
-      "mostFrequentAppearances": 9,
-      "mostFrequentNumberOne": "C. Lamb",
-      "mostNumberOneAppearances": 3,
-      "highestDisplayedPlayer": "C. Williams"
+      }
     },
     {
       "team": "Medford MountainMen",
@@ -322,12 +307,7 @@
       "supportingCastData": {
         "uniquePerformers": 16,
         "value": 16
-      },
-      "mostFrequentPerformer": "T. Lawrence",
-      "mostFrequentAppearances": 7,
-      "mostFrequentNumberOne": "J. Chase",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "J. Chase"
+      }
     },
     {
       "team": "Off Boys",
@@ -396,12 +376,7 @@
       "supportingCastData": {
         "uniquePerformers": 15,
         "value": 15
-      },
-      "mostFrequentPerformer": "J. Gibbs",
-      "mostFrequentAppearances": 10,
-      "mostFrequentNumberOne": "J. Gibbs",
-      "mostNumberOneAppearances": 9,
-      "highestDisplayedPlayer": "J. Gibbs"
+      }
     },
     {
       "team": "Redwood Murder",
@@ -470,12 +445,7 @@
       "supportingCastData": {
         "uniquePerformers": 12,
         "value": 12
-      },
-      "mostFrequentPerformer": "J. Goff",
-      "mostFrequentAppearances": 9,
-      "mostFrequentNumberOne": "J. Goff",
-      "mostNumberOneAppearances": 5,
-      "highestDisplayedPlayer": "J. Taylor"
+      }
     },
     {
       "team": "Simpson Sith",
@@ -544,12 +514,7 @@
       "supportingCastData": {
         "uniquePerformers": 15,
         "value": 15
-      },
-      "mostFrequentPerformer": "J. Smith-Njigba",
-      "mostFrequentAppearances": 9,
-      "mostFrequentNumberOne": "C. Hubbard",
-      "mostNumberOneAppearances": 5,
-      "highestDisplayedPlayer": "C. Hubbard"
+      }
     },
     {
       "team": "Space Cadets",
@@ -618,12 +583,7 @@
       "supportingCastData": {
         "uniquePerformers": 14,
         "value": 14
-      },
-      "mostFrequentPerformer": "J. Cook III",
-      "mostFrequentAppearances": 11,
-      "mostFrequentNumberOne": "J. Cook III",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "T. Higgins"
+      }
     },
     {
       "team": "Sullco MethMouths",
@@ -692,12 +652,7 @@
       "supportingCastData": {
         "uniquePerformers": 17,
         "value": 17
-      },
-      "mostFrequentPerformer": "J. Williams",
-      "mostFrequentAppearances": 8,
-      "mostFrequentNumberOne": "J. Williams",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "D. Maye"
+      }
     },
     {
       "team": "THE Barton Spartans",
@@ -766,12 +721,7 @@
       "supportingCastData": {
         "uniquePerformers": 13,
         "value": 13
-      },
-      "mostFrequentPerformer": "C. McCaffrey",
-      "mostFrequentAppearances": 10,
-      "mostFrequentNumberOne": "C. McCaffrey",
-      "mostNumberOneAppearances": 6,
-      "highestDisplayedPlayer": "C. McCaffrey"
+      }
     },
     {
       "team": "Turbulent Ticklesh!ts",
@@ -840,12 +790,7 @@
       "supportingCastData": {
         "uniquePerformers": 12,
         "value": 12
-      },
-      "mostFrequentPerformer": "J. Allen",
-      "mostFrequentAppearances": 8,
-      "mostFrequentNumberOne": "J. Allen",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "J. Allen"
+      }
     },
     {
       "team": "Your Mom",
@@ -914,12 +859,7 @@
       "supportingCastData": {
         "uniquePerformers": 19,
         "value": 19
-      },
-      "mostFrequentPerformer": "D. Swift",
-      "mostFrequentAppearances": 6,
-      "mostFrequentNumberOne": "D. Swift",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "J. Love"
+      }
     }
   ],
   "teamLeaders": [
@@ -990,12 +930,7 @@
       "supportingCastData": {
         "uniquePerformers": 17,
         "value": 17
-      },
-      "mostFrequentPerformer": "J. Burrow",
-      "mostFrequentAppearances": 10,
-      "mostFrequentNumberOne": "J. Burrow",
-      "mostNumberOneAppearances": 6,
-      "highestDisplayedPlayer": "J. Burrow"
+      }
     },
     {
       "team": "Eskimo Brothers",
@@ -1064,12 +999,7 @@
       "supportingCastData": {
         "uniquePerformers": 16,
         "value": 16
-      },
-      "mostFrequentPerformer": "B. Bowers",
-      "mostFrequentAppearances": 5,
-      "mostFrequentNumberOne": "B. Bowers",
-      "mostNumberOneAppearances": 3,
-      "highestDisplayedPlayer": "R. Stevenson"
+      }
     },
     {
       "team": "Flint Tropics",
@@ -1138,12 +1068,7 @@
       "supportingCastData": {
         "uniquePerformers": 10,
         "value": 10
-      },
-      "mostFrequentPerformer": "B. Irving",
-      "mostFrequentAppearances": 9,
-      "mostFrequentNumberOne": "C. Lamb",
-      "mostNumberOneAppearances": 3,
-      "highestDisplayedPlayer": "C. Williams"
+      }
     },
     {
       "team": "Medford MountainMen",
@@ -1212,12 +1137,7 @@
       "supportingCastData": {
         "uniquePerformers": 16,
         "value": 16
-      },
-      "mostFrequentPerformer": "T. Lawrence",
-      "mostFrequentAppearances": 7,
-      "mostFrequentNumberOne": "J. Chase",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "J. Chase"
+      }
     },
     {
       "team": "Off Boys",
@@ -1286,12 +1206,7 @@
       "supportingCastData": {
         "uniquePerformers": 15,
         "value": 15
-      },
-      "mostFrequentPerformer": "J. Gibbs",
-      "mostFrequentAppearances": 10,
-      "mostFrequentNumberOne": "J. Gibbs",
-      "mostNumberOneAppearances": 9,
-      "highestDisplayedPlayer": "J. Gibbs"
+      }
     },
     {
       "team": "Redwood Murder",
@@ -1360,12 +1275,7 @@
       "supportingCastData": {
         "uniquePerformers": 12,
         "value": 12
-      },
-      "mostFrequentPerformer": "J. Goff",
-      "mostFrequentAppearances": 9,
-      "mostFrequentNumberOne": "J. Goff",
-      "mostNumberOneAppearances": 5,
-      "highestDisplayedPlayer": "J. Taylor"
+      }
     },
     {
       "team": "Simpson Sith",
@@ -1434,12 +1344,7 @@
       "supportingCastData": {
         "uniquePerformers": 15,
         "value": 15
-      },
-      "mostFrequentPerformer": "J. Smith-Njigba",
-      "mostFrequentAppearances": 9,
-      "mostFrequentNumberOne": "C. Hubbard",
-      "mostNumberOneAppearances": 5,
-      "highestDisplayedPlayer": "C. Hubbard"
+      }
     },
     {
       "team": "Space Cadets",
@@ -1508,12 +1413,7 @@
       "supportingCastData": {
         "uniquePerformers": 14,
         "value": 14
-      },
-      "mostFrequentPerformer": "J. Cook III",
-      "mostFrequentAppearances": 11,
-      "mostFrequentNumberOne": "J. Cook III",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "T. Higgins"
+      }
     },
     {
       "team": "Sullco MethMouths",
@@ -1582,12 +1482,7 @@
       "supportingCastData": {
         "uniquePerformers": 17,
         "value": 17
-      },
-      "mostFrequentPerformer": "J. Williams",
-      "mostFrequentAppearances": 8,
-      "mostFrequentNumberOne": "J. Williams",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "D. Maye"
+      }
     },
     {
       "team": "THE Barton Spartans",
@@ -1656,12 +1551,7 @@
       "supportingCastData": {
         "uniquePerformers": 13,
         "value": 13
-      },
-      "mostFrequentPerformer": "C. McCaffrey",
-      "mostFrequentAppearances": 10,
-      "mostFrequentNumberOne": "C. McCaffrey",
-      "mostNumberOneAppearances": 6,
-      "highestDisplayedPlayer": "C. McCaffrey"
+      }
     },
     {
       "team": "Turbulent Ticklesh!ts",
@@ -1730,12 +1620,7 @@
       "supportingCastData": {
         "uniquePerformers": 12,
         "value": 12
-      },
-      "mostFrequentPerformer": "J. Allen",
-      "mostFrequentAppearances": 8,
-      "mostFrequentNumberOne": "J. Allen",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "J. Allen"
+      }
     },
     {
       "team": "Your Mom",
@@ -1804,12 +1689,7 @@
       "supportingCastData": {
         "uniquePerformers": 19,
         "value": 19
-      },
-      "mostFrequentPerformer": "D. Swift",
-      "mostFrequentAppearances": 6,
-      "mostFrequentNumberOne": "D. Swift",
-      "mostNumberOneAppearances": 4,
-      "highestDisplayedPlayer": "J. Love"
+      }
     }
   ],
   "leagueLeaders": [
@@ -3576,6 +3456,513 @@
       "rank": 3,
       "player": "A. Jones Sr.",
       "fantasyPoints": 15.8
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Eskimo Brothers",
+      "rank": 1,
+      "player": "C. Olave",
+      "fantasyPoints": 24.1
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Eskimo Brothers",
+      "rank": 2,
+      "player": "Z. Flowers",
+      "fantasyPoints": 16.8
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Eskimo Brothers",
+      "rank": 3,
+      "player": "L. Burden III",
+      "fantasyPoints": 13.1
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "fantasyPoints": 25.84
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Redwood Murder",
+      "rank": 2,
+      "player": "M. Golden",
+      "fantasyPoints": 23.4
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Redwood Murder",
+      "rank": 3,
+      "player": "J. Taylor",
+      "fantasyPoints": 21.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "J. Allen",
+      "fantasyPoints": 35.14
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "H. Fannin Jr.",
+      "fantasyPoints": 13.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "J. Coker",
+      "fantasyPoints": 13
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "THE Barton Spartans",
+      "rank": 1,
+      "player": "T. Kelce",
+      "fantasyPoints": 19.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "THE Barton Spartans",
+      "rank": 2,
+      "player": "T. McMillan",
+      "fantasyPoints": 15.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "THE Barton Spartans",
+      "rank": 3,
+      "player": "P. Mahomes",
+      "fantasyPoints": 13.92
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Sanders",
+      "fantasyPoints": 18
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Medford MountainMen",
+      "rank": 2,
+      "player": "B. Nix",
+      "fantasyPoints": 17.16
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Medford MountainMen",
+      "rank": 3,
+      "player": "Z. Charbonnet",
+      "fantasyPoints": 15.9
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Flint Tropics",
+      "rank": 1,
+      "player": "T. Pollard",
+      "fantasyPoints": 22.3
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Flint Tropics",
+      "rank": 2,
+      "player": "C. Brown",
+      "fantasyPoints": 19
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Williams",
+      "fantasyPoints": 16.88
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Your Mom",
+      "rank": 1,
+      "player": "J. Love",
+      "fantasyPoints": 29.28
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Your Mom",
+      "rank": 2,
+      "player": "J. Williams",
+      "fantasyPoints": 28.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Your Mom",
+      "rank": 3,
+      "player": "J. Jacobs",
+      "fantasyPoints": 16.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Simpson Sith",
+      "rank": 1,
+      "player": "J. Smith-Njigba",
+      "fantasyPoints": 38.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Simpson Sith",
+      "rank": 2,
+      "player": "C. Hubbard",
+      "fantasyPoints": 38.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Simpson Sith",
+      "rank": 3,
+      "player": "J. Meyers",
+      "fantasyPoints": 19.3
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Sullco MethMouths",
+      "rank": 1,
+      "player": "A. St. Brown",
+      "fantasyPoints": 20.2
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Sullco MethMouths",
+      "rank": 2,
+      "player": "B. Purdy",
+      "fantasyPoints": 19.48
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Sullco MethMouths",
+      "rank": 3,
+      "player": "L. McConkey",
+      "fantasyPoints": 15
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Space Cadets",
+      "rank": 1,
+      "player": "S. Darnold",
+      "fantasyPoints": 29.36
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Space Cadets",
+      "rank": 2,
+      "player": "J. Cook III",
+      "fantasyPoints": 25.2
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Space Cadets",
+      "rank": 3,
+      "player": "D. London",
+      "fantasyPoints": 22.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Off Boys",
+      "rank": 1,
+      "player": "B. Young",
+      "fantasyPoints": 28.18
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Off Boys",
+      "rank": 2,
+      "player": "G. Kittle",
+      "fantasyPoints": 9.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Off Boys",
+      "rank": 3,
+      "player": "A. Jones Sr.",
+      "fantasyPoints": 8.2
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "California Un-Named Team",
+      "rank": 1,
+      "player": "SEA D/ST",
+      "fantasyPoints": 17
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "California Un-Named Team",
+      "rank": 2,
+      "player": "K. Monangai",
+      "fantasyPoints": 15.7
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "California Un-Named Team",
+      "rank": 3,
+      "player": "J. Burrow",
+      "fantasyPoints": 14.68
     }
-  ]
+  ],
+  "week14": [
+    {
+      "week": 14,
+      "fantasyTeam": "Eskimo Brothers",
+      "rank": 1,
+      "player": "C. Olave",
+      "fantasyPoints": 24.1
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Eskimo Brothers",
+      "rank": 2,
+      "player": "Z. Flowers",
+      "fantasyPoints": 16.8
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Eskimo Brothers",
+      "rank": 3,
+      "player": "L. Burden III",
+      "fantasyPoints": 13.1
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Redwood Murder",
+      "rank": 1,
+      "player": "J. Goff",
+      "fantasyPoints": 25.84
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Redwood Murder",
+      "rank": 2,
+      "player": "M. Golden",
+      "fantasyPoints": 23.4
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Redwood Murder",
+      "rank": 3,
+      "player": "J. Taylor",
+      "fantasyPoints": 21.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Turbulent Ticklesh!ts",
+      "rank": 1,
+      "player": "J. Allen",
+      "fantasyPoints": 35.14
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Turbulent Ticklesh!ts",
+      "rank": 2,
+      "player": "H. Fannin Jr.",
+      "fantasyPoints": 13.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Turbulent Ticklesh!ts",
+      "rank": 3,
+      "player": "J. Coker",
+      "fantasyPoints": 13
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "THE Barton Spartans",
+      "rank": 1,
+      "player": "T. Kelce",
+      "fantasyPoints": 19.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "THE Barton Spartans",
+      "rank": 2,
+      "player": "T. McMillan",
+      "fantasyPoints": 15.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "THE Barton Spartans",
+      "rank": 3,
+      "player": "P. Mahomes",
+      "fantasyPoints": 13.92
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Medford MountainMen",
+      "rank": 1,
+      "player": "J. Sanders",
+      "fantasyPoints": 18
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Medford MountainMen",
+      "rank": 2,
+      "player": "B. Nix",
+      "fantasyPoints": 17.16
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Medford MountainMen",
+      "rank": 3,
+      "player": "Z. Charbonnet",
+      "fantasyPoints": 15.9
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Flint Tropics",
+      "rank": 1,
+      "player": "T. Pollard",
+      "fantasyPoints": 22.3
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Flint Tropics",
+      "rank": 2,
+      "player": "C. Brown",
+      "fantasyPoints": 19
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Flint Tropics",
+      "rank": 3,
+      "player": "C. Williams",
+      "fantasyPoints": 16.88
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Your Mom",
+      "rank": 1,
+      "player": "J. Love",
+      "fantasyPoints": 29.28
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Your Mom",
+      "rank": 2,
+      "player": "J. Williams",
+      "fantasyPoints": 28.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Your Mom",
+      "rank": 3,
+      "player": "J. Jacobs",
+      "fantasyPoints": 16.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Simpson Sith",
+      "rank": 1,
+      "player": "J. Smith-Njigba",
+      "fantasyPoints": 38.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Simpson Sith",
+      "rank": 2,
+      "player": "C. Hubbard",
+      "fantasyPoints": 38.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Simpson Sith",
+      "rank": 3,
+      "player": "J. Meyers",
+      "fantasyPoints": 19.3
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Sullco MethMouths",
+      "rank": 1,
+      "player": "A. St. Brown",
+      "fantasyPoints": 20.2
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Sullco MethMouths",
+      "rank": 2,
+      "player": "B. Purdy",
+      "fantasyPoints": 19.48
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Sullco MethMouths",
+      "rank": 3,
+      "player": "L. McConkey",
+      "fantasyPoints": 15
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Space Cadets",
+      "rank": 1,
+      "player": "S. Darnold",
+      "fantasyPoints": 29.36
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Space Cadets",
+      "rank": 2,
+      "player": "J. Cook III",
+      "fantasyPoints": 25.2
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Space Cadets",
+      "rank": 3,
+      "player": "D. London",
+      "fantasyPoints": 22.6
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Off Boys",
+      "rank": 1,
+      "player": "B. Young",
+      "fantasyPoints": 28.18
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Off Boys",
+      "rank": 2,
+      "player": "G. Kittle",
+      "fantasyPoints": 9.5
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "Off Boys",
+      "rank": 3,
+      "player": "A. Jones Sr.",
+      "fantasyPoints": 8.2
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "California Un-Named Team",
+      "rank": 1,
+      "player": "SEA D/ST",
+      "fantasyPoints": 17
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "California Un-Named Team",
+      "rank": 2,
+      "player": "K. Monangai",
+      "fantasyPoints": 15.7
+    },
+    {
+      "week": 14,
+      "fantasyTeam": "California Un-Named Team",
+      "rank": 3,
+      "player": "J. Burrow",
+      "fantasyPoints": 14.68
+    }
+  ],
+  "summaryThroughWeek": 13
 }
