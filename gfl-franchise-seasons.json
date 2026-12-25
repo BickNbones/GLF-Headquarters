@@ -1,0 +1,1856 @@
+{
+  "schema": "gfl-franchise-seasons-v1",
+  "source": "GFL_Master_V2_FINAL 3.xlsx / FRANCHISE HISTORY",
+  "managers": {
+    "tom-campbell": [
+      {
+        "year": 2012,
+        "team": "Barton Spartans",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1369.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "Unified"
+      },
+      {
+        "year": 2013,
+        "team": "Barton Spartans",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1226.0,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2014,
+        "team": "Barton Spartans",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1468.5,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2015,
+        "team": "Barton Spartans",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1283.5,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "Runner Up",
+        "division": "East"
+      },
+      {
+        "year": 2016,
+        "team": "Barton Spartans",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1349.5,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "Runner Up",
+        "division": "East"
+      },
+      {
+        "year": 2017,
+        "team": "Barton Spartans",
+        "wins": 1,
+        "losses": 12,
+        "ties": 0,
+        "pointsFor": 1054.5,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2018,
+        "team": "Barton Spartans",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1532.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2019,
+        "team": "Barton Spartans",
+        "wins": 3,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1159.0,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2020,
+        "team": "Barton Spartans",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1314.0,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2021,
+        "team": "Barton Spartans",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1278.0,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2022,
+        "team": "Monti Thunderbolts",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1337.1,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2023,
+        "team": "Monti Thunderbolts",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1599.04,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "East"
+      },
+      {
+        "year": 2024,
+        "team": "Monti Thunderbolts",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1429.7,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2025,
+        "team": "Monti Thunderbolts",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1464.66,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      }
+    ],
+    "collin-wilson": [
+      {
+        "year": 2012,
+        "team": "Topaz Lake Tyranny",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1267.0,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Runner Up",
+        "division": "Unified"
+      },
+      {
+        "year": 2013,
+        "team": "Tremper Trannys",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1269.5,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2014,
+        "team": "North Bay Tyranny",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1240.0,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2015,
+        "team": "North Bay Tyranny",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1251.5,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2016,
+        "team": "North Bay Tyranny",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1328.5,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2017,
+        "team": "North Bay Tyranny",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1092.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2018,
+        "team": "North Bay Tyranny",
+        "wins": 2,
+        "losses": 11,
+        "ties": 0,
+        "pointsFor": 1198.0,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2019,
+        "team": "Old Dominion Tyranny",
+        "wins": 5,
+        "losses": 7,
+        "ties": 1,
+        "pointsFor": 1320.5,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2020,
+        "team": "Tusten Tyranny",
+        "wins": 2,
+        "losses": 10,
+        "ties": 1,
+        "pointsFor": 1146.0,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2021,
+        "team": "Redwood Murders",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1338.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2022,
+        "team": "Redwood Murder",
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1600.4,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Champion",
+        "division": "West"
+      },
+      {
+        "year": 2023,
+        "team": "Redwood Murder",
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1555.22,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Runner Up",
+        "division": "West"
+      },
+      {
+        "year": 2024,
+        "team": "Redwood Murder",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1458.78,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2025,
+        "team": "Redwood Murder",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1439.1,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      }
+    ],
+    "joe-meyer": [
+      {
+        "year": 2012,
+        "team": "Average Joe's",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1218.0,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "Unified"
+      }
+    ],
+    "mike-morgan": [
+      {
+        "year": 2012,
+        "team": "Amish Rifle",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1148.0,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "1st Round",
+        "division": "Unified"
+      }
+    ],
+    "eric-hector": [
+      {
+        "year": 2012,
+        "team": "My Magic Johnson",
+        "wins": 2,
+        "losses": 11,
+        "ties": 0,
+        "pointsFor": 986.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "Unified"
+      }
+    ],
+    "danny-sattler": [
+      {
+        "year": 2012,
+        "team": "Benton Hollow Blue",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1289.0,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "Eliminated",
+        "division": "Unified"
+      },
+      {
+        "year": 2013,
+        "team": "Benton Hollow Blue",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1344.5,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2014,
+        "team": "Benton Hollow Blue",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1307.5,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2015,
+        "team": "Benton Hollow Blue",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1424.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2016,
+        "team": "Benton Hollow Blue",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1242.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2017,
+        "team": "NY Red Reapers",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1354.0,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2018,
+        "team": "NY Red Reapers",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1330.5,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2019,
+        "team": "NY Red Reapers",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1242.5,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2020,
+        "team": "NY Red Reapers",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1418.5,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "East"
+      },
+      {
+        "year": 2021,
+        "team": "Simpson Sith",
+        "wins": 10,
+        "losses": 3,
+        "ties": 1,
+        "pointsFor": 1544.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2022,
+        "team": "Simpson Sith",
+        "wins": 12,
+        "losses": 2,
+        "ties": 0,
+        "pointsFor": 1653.16,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2023,
+        "team": "Simpson Sith",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1511.94,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2024,
+        "team": "Simpson Sith",
+        "wins": 3,
+        "losses": 11,
+        "ties": 0,
+        "pointsFor": 1275.36,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2025,
+        "team": "Simpson Sith",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1424.6,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      }
+    ],
+    "greg-brewer": [
+      {
+        "year": 2012,
+        "team": "Morgan Post",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1197.0,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Unified"
+      }
+    ],
+    "will-o-brien": [
+      {
+        "year": 2012,
+        "team": "Storm'n Norman",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 985.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "Unified"
+      }
+    ],
+    "doug-meyer": [
+      {
+        "year": 2013,
+        "team": "Medford Mountainmen",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1473.5,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Champion",
+        "division": "West"
+      },
+      {
+        "year": 2014,
+        "team": "Medford Mountainmen",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1245.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2015,
+        "team": "Medford Mountainmen",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1152.0,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2016,
+        "team": "Medford Mountainmen",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1411.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "Central"
+      },
+      {
+        "year": 2017,
+        "team": "Medford Mountainmen",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1234.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2018,
+        "team": "Medford Mountainmen",
+        "wins": 12,
+        "losses": 1,
+        "ties": 0,
+        "pointsFor": 1540.5,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Runner Up",
+        "division": "Central"
+      },
+      {
+        "year": 2019,
+        "team": "Medford Mountainmen",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1344.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2020,
+        "team": "Medford Mountainmen",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1250.0,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2021,
+        "team": "Medford Mountainmen",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1376.0,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2022,
+        "team": "Medford Mountainmen",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1502.22,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "Central"
+      },
+      {
+        "year": 2023,
+        "team": "Medford Mountainmen",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1351.88,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2024,
+        "team": "Medford Mountainmen",
+        "wins": 3,
+        "losses": 11,
+        "ties": 0,
+        "pointsFor": 1405.34,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2025,
+        "team": "Medford Mountainmen",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1373.02,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      }
+    ],
+    "david-wilson": [
+      {
+        "year": 2013,
+        "team": "Cleveland Dawgs of War",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1349.5,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Runner Up",
+        "division": "Central"
+      },
+      {
+        "year": 2014,
+        "team": "Cleveland Dawgs of War",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1316.0,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2015,
+        "team": "Cleveland Dawgs of War",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1291.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2016,
+        "team": "Cleveland Dawgs of War",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1252.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2017,
+        "team": "Cleveland Dawgs of War",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1107.5,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2018,
+        "team": "Cleveland Dawgs of War",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1388.0,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2019,
+        "team": "Cleveland Dawgs of War",
+        "wins": 7,
+        "losses": 5,
+        "ties": 1,
+        "pointsFor": 1361.5,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2020,
+        "team": "Cleveland Dawgs of War",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1391.5,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2021,
+        "team": "Cleveland Dawgs of War",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1500.0,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Runner Up",
+        "division": "West"
+      },
+      {
+        "year": 2022,
+        "team": "Cleveland Dawgs of War",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1481.82,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      }
+    ],
+    "derek-baxter": [
+      {
+        "year": 2013,
+        "team": "Babyface Buckeye",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1321.5,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2014,
+        "team": "Babyface Buckeye",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1205.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2015,
+        "team": "Babyface Buckeye",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1243.5,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2016,
+        "team": "Babyface Buckeye",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1058.0,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2017,
+        "team": "Babyface Buckeye",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1262.0,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "1st Round",
+        "division": "East"
+      },
+      {
+        "year": 2018,
+        "team": "Babyface Buckeye",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1116.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2019,
+        "team": "Babyface Buckeye",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1252.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2020,
+        "team": "OH-IO",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1491.5,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Runner Up",
+        "division": "East"
+      },
+      {
+        "year": 2021,
+        "team": "OH-IO",
+        "wins": 11,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1533.0,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Champion",
+        "division": "East"
+      },
+      {
+        "year": 2022,
+        "team": "Terick Duggertuts",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1287.74,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2023,
+        "team": "Terick Duggertuts",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1376.42,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2024,
+        "team": "Terick Duggertuts",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1447.4,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2025,
+        "team": "Netherite Warriors",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1307.44,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      }
+    ],
+    "kyle-o-connell": [
+      {
+        "year": 2013,
+        "team": "Off Boys",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1384.5,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2014,
+        "team": "Off Boys",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1197.5,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2015,
+        "team": "Off Boys",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1326.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2016,
+        "team": "Off Boys",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1292.0,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2017,
+        "team": "Off Boys",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1129.0,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2018,
+        "team": "Off Boys",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1386.0,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Champion",
+        "division": "West"
+      },
+      {
+        "year": 2019,
+        "team": "Off Boys",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1356.5,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2020,
+        "team": "Off Boys",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1388.5,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2021,
+        "team": "Off Boys",
+        "wins": 6,
+        "losses": 7,
+        "ties": 1,
+        "pointsFor": 1509.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2022,
+        "team": "Off Boys",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1413.34,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "Runner Up",
+        "division": "West"
+      },
+      {
+        "year": 2023,
+        "team": "Off Boys",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1331.66,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2024,
+        "team": "Off Boys",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1606.18,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2025,
+        "team": "Off Boys",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1544.54,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      }
+    ],
+    "matt-kitson": [
+      {
+        "year": 2013,
+        "team": "Sark Manchez",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1218.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2014,
+        "team": "Sark Manchez",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1298.5,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "Runner Up",
+        "division": "Central"
+      },
+      {
+        "year": 2015,
+        "team": "Geno's Dentures",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1188.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2016,
+        "team": "Mangold Digger",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1322.0,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2017,
+        "team": "CTE Decisions!",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1189.5,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2018,
+        "team": "CTE Decisions!",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1421.0,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2019,
+        "team": "CTE Decisions!",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1280.5,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2020,
+        "team": "CTE Decisions!",
+        "wins": 7,
+        "losses": 5,
+        "ties": 1,
+        "pointsFor": 1280.5,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2021,
+        "team": "Broadway Joe Biden",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1496.5,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      },
+      {
+        "year": 2022,
+        "team": "The Barton Spartans",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1354.0,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2023,
+        "team": "The Barton Spartans",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1472.78,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2024,
+        "team": "The Barton Spartans",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1417.44,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      },
+      {
+        "year": 2025,
+        "team": "The Barton Spartans",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1590.26,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Runner Up",
+        "division": "Central"
+      }
+    ],
+    "kris-cappiello": [
+      {
+        "year": 2013,
+        "team": "Space Cadets",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1233.5,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2014,
+        "team": "Space Cadets",
+        "wins": 1,
+        "losses": 12,
+        "ties": 0,
+        "pointsFor": 1147.5,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2015,
+        "team": "Space Cadets",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1476.0,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      },
+      {
+        "year": 2016,
+        "team": "Space Cadets",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1156.0,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2017,
+        "team": "Space Cadets",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1266.5,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2018,
+        "team": "Space Cadets",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1438.5,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      },
+      {
+        "year": 2019,
+        "team": "Space Cadets",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1319.0,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2020,
+        "team": "Space Cadets",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1187.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      }
+    ],
+    "jon-moffett": [
+      {
+        "year": 2013,
+        "team": "NY Heart Eaters",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1284.5,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2014,
+        "team": "NY Heart Eaters",
+        "wins": 3,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1208.5,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      }
+    ],
+    "rob-ohlerich": [
+      {
+        "year": 2013,
+        "team": "Pennsyltucky Cocks'n'Glocks",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1310.0,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2014,
+        "team": "Pennsyltucky Cocks'n'Glocks",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1379.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      },
+      {
+        "year": 2015,
+        "team": "Pennsyltucky Cocks'n'Glocks",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1171.5,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2016,
+        "team": "Pennsyltucky Cocks'n'Glocks",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1440.5,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "2nd Round",
+        "division": "East"
+      }
+    ],
+    "aimee-baker": [
+      {
+        "year": 2013,
+        "team": "L'eggo My Eggo",
+        "wins": 3,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1134.5,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      }
+    ],
+    "tavis-tucker": [
+      {
+        "year": 2014,
+        "team": "California Un-Named Team",
+        "wins": 11,
+        "losses": 2,
+        "ties": 0,
+        "pointsFor": 1590.5,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Champion",
+        "division": "West"
+      },
+      {
+        "year": 2015,
+        "team": "California Un-Named Team",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1343.0,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2016,
+        "team": "California Un-Named Team",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1433.0,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2017,
+        "team": "California Un-Named Team",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1297.0,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2018,
+        "team": "California Un-Named Team",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1331.5,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2019,
+        "team": "Virginia Gentiles",
+        "wins": 11,
+        "losses": 2,
+        "ties": 0,
+        "pointsFor": 1534.5,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Runner Up",
+        "division": "West"
+      },
+      {
+        "year": 2020,
+        "team": "Virginia Gentiles",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1216.5,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2021,
+        "team": "California Un-Named Team",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1400.0,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "1st Round",
+        "division": "West"
+      },
+      {
+        "year": 2022,
+        "team": "California Un-Named Team",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1436.76,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2023,
+        "team": "California Un-Named Team",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1471.62,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2024,
+        "team": "California Un-Named Team",
+        "wins": 9,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1557.7,
+        "regularSeasonFinish": "4",
+        "playoffFinish": "2nd Round",
+        "division": "West"
+      },
+      {
+        "year": 2025,
+        "team": "California Un-Named Team",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1558.82,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "West"
+      }
+    ],
+    "stephen-davis": [
+      {
+        "year": 2015,
+        "team": "Atlas X-Men",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1405.0,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Champion",
+        "division": "Central"
+      },
+      {
+        "year": 2016,
+        "team": "Atlas X-Men",
+        "wins": 4,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1209.0,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2017,
+        "team": "Atlas X-Men",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1500.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "Central"
+      },
+      {
+        "year": 2018,
+        "team": "Atlas X-Men",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1356.0,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2019,
+        "team": "Atlas X-Men",
+        "wins": 5,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1250.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2020,
+        "team": "Atlas X-Men",
+        "wins": 2,
+        "losses": 11,
+        "ties": 0,
+        "pointsFor": 1168.5,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2021,
+        "team": "Atlas X-Men",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1476.5,
+        "regularSeasonFinish": "6",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2022,
+        "team": "Atlas X-Men",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1348.84,
+        "regularSeasonFinish": "11",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2023,
+        "team": "Flint Tropics",
+        "wins": 11,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1471.12,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      },
+      {
+        "year": 2024,
+        "team": "Flint Tropics",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1414.98,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2025,
+        "team": "Flint Tropics",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1246.02,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      }
+    ],
+    "josh-hickey": [
+      {
+        "year": 2017,
+        "team": "Northern IceBacks",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1298.0,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "Runner Up",
+        "division": "Central"
+      },
+      {
+        "year": 2018,
+        "team": "Northern IceBacks",
+        "wins": 2,
+        "losses": 11,
+        "ties": 0,
+        "pointsFor": 1084.0,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      }
+    ],
+    "tyler-shaver": [
+      {
+        "year": 2019,
+        "team": "Northern BTH Tigers",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1427.0,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "Central"
+      },
+      {
+        "year": 2020,
+        "team": "Northern BTH Tigers",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1303.5,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "Central"
+      },
+      {
+        "year": 2021,
+        "team": "Northern BTH Tigers",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1271.0,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2022,
+        "team": "Northern BTH Tigers",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "pointsFor": 1539.28,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      },
+      {
+        "year": 2023,
+        "team": "Turbulent Ticklesh!ts",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1467.74,
+        "regularSeasonFinish": "5",
+        "playoffFinish": "Champion",
+        "division": "Central"
+      },
+      {
+        "year": 2024,
+        "team": "Turbulent Ticklesh!ts",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1447.04,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "Central"
+      },
+      {
+        "year": 2025,
+        "team": "Turbulent Ticklesh!ts",
+        "wins": 8,
+        "losses": 6,
+        "ties": 0,
+        "pointsFor": 1462.88,
+        "regularSeasonFinish": "3",
+        "playoffFinish": "2nd Round",
+        "division": "Central"
+      }
+    ],
+    "owen-garritt": [
+      {
+        "year": 2021,
+        "team": "Prison Purse",
+        "wins": 4,
+        "losses": 10,
+        "ties": 0,
+        "pointsFor": 1222.0,
+        "regularSeasonFinish": "12",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2022,
+        "team": "Prison Purse",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1387.48,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2023,
+        "team": "Sullco MethMouths",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1384.48,
+        "regularSeasonFinish": "9",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      },
+      {
+        "year": 2024,
+        "team": "Sullco MethMouths",
+        "wins": 11,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1655.96,
+        "regularSeasonFinish": "2",
+        "playoffFinish": "Champion",
+        "division": "East"
+      },
+      {
+        "year": 2025,
+        "team": "Sullco MethMouths",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pointsFor": 1379.18,
+        "regularSeasonFinish": "8",
+        "playoffFinish": "Eliminated",
+        "division": "East"
+      }
+    ],
+    "sean-o-connell": [
+      {
+        "year": 2023,
+        "team": "Eskimo Brothers",
+        "wins": 5,
+        "losses": 9,
+        "ties": 0,
+        "pointsFor": 1353.5,
+        "regularSeasonFinish": "10",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      },
+      {
+        "year": 2024,
+        "team": "Eskimo Brothers",
+        "wins": 11,
+        "losses": 3,
+        "ties": 0,
+        "pointsFor": 1702.32,
+        "regularSeasonFinish": "1",
+        "playoffFinish": "Runner Up",
+        "division": "West"
+      },
+      {
+        "year": 2025,
+        "team": "Eskimo Brothers",
+        "wins": 7,
+        "losses": 7,
+        "ties": 0,
+        "pointsFor": 1380.76,
+        "regularSeasonFinish": "7",
+        "playoffFinish": "Eliminated",
+        "division": "West"
+      }
+    ]
+  }
+}
